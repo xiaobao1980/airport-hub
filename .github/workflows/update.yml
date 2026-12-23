@@ -1,0 +1,44 @@
+name: 聚合与测活
+
+on:
+  schedule:
+    - cron: "0 4,10,16,22 * * *"   # 每 6 小时一次，对齐 airport 频率
+  workflow_dispatch:
+
+jobs:
+  aggregate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 安装依赖
+        run: pip install -r requirements.txt
+
+      - name: 下载 mihomo
+        run: |
+          VER=$(curl -s https://api.github.com/repos/MetaCubeX/mihomo/releases/latest | jq -r .tag_name)
+          curl -sL "https://github.com/MetaCubeX/mihomo/releases/download/${VER}/mihomo-linux-amd64-${VER}.gz" \
+            | gunzip > mihomo
+          chmod +x mihomo
+          ./mihomo -v
+
+      - name: 聚合并测活
+        run: python3 aggregate.py
+
+      - name: 提交结果
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f subs
+          if git diff --cached --quiet; then
+            echo "无变化"
+          else
+            git commit -m "auto: 更新实测订阅 $(date -u +%F' '%T) UTC"
+            git push
+          fi

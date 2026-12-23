@@ -1,0 +1,635 @@
+# airport-hub 自动生成 | 2026-12-23 05:15:00 UTC | 4359 个节点（未经测活，仅去重）
+mixed-port: 7890
+ipv6: true
+allow-lan: true
+unified-delay: true
+tcp-concurrent: true
+external-controller: 127.0.0.1:9090
+geox-url:
+  geoip: https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.dat
+  geosite: https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat
+  mmdb: https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.metadb
+  asn: https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/GeoLite2-ASN.mmdb
+dns:
+  enable: true
+  listen: 0.0.0.0:1053
+  ipv6: false
+  use-system-hosts: false
+  cache-algorithm: arc
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+  - +.lan
+  - +.local
+  - +.msftconnecttest.com
+  - +.msftncsi.com
+  default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  - 1.1.1.1
+  - 8.8.8.8
+  nameserver:
+  - https://dns.alidns.com/dns-query
+  - https://doh.pub/dns-query
+  respect-rules: true
+  proxy-server-nameserver:
+  - https://dns.alidns.com/dns-query
+  - https://doh.pub/dns-query
+  nameserver-policy:
+    geosite:private,cn,geolocation-cn:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+    geosite:google,youtube,telegram,gfw,geolocation-!cn:
+    - https://1.1.1.1/dns-query
+    - https://1.0.0.1/dns-query
+    - https://208.67.222.222/dns-query
+    - https://208.67.220.220/dns-query
+sniffer:
+  enable: true
+  sniff:
+    HTTP:
+      ports:
+      - 80
+      - 8080-8880
+      override-destination: true
+    TLS:
+      ports:
+      - 443
+      - 8443
+    QUIC:
+      ports:
+      - 443
+      - 8443
+  skip-domain:
+  - Mijia Cloud
+  - +.push.apple.com
+rules:
+- GEOIP,lan,🎯 全局直连,no-resolve
+- GEOSITE,github,🚀 节点选择
+- GEOSITE,twitter,🚀 节点选择
+- GEOSITE,youtube,🚀 节点选择
+- GEOSITE,google,🚀 节点选择
+- GEOSITE,telegram,🚀 节点选择
+- GEOSITE,netflix,🚀 节点选择
+- GEOSITE,bilibili,🎯 全局直连
+- GEOSITE,bahamut,🚀 节点选择
+- GEOSITE,spotify,🚀 节点选择
+- GEOSITE,CN,🎯 全局直连
+- GEOSITE,geolocation-!cn,🐟 漏网之鱼
+- GEOIP,google,🚀 节点选择
+- GEOIP,netflix,🚀 节点选择
+- GEOIP,telegram,🚀 节点选择
+- GEOIP,twitter,🚀 节点选择
+- GEOIP,CN,🎯 全局直连
+- MATCH,🐟 漏网之鱼
+proxy-groups:
+- name: 🚀 节点选择
+  type: select
+  proxies:
+  - ♻️ 自动选择
+  - 🚑 故障转移
+  - DIRECT
+  - US美国(mibei77.com 米贝节点分享) (2)
+  - SG新加坡(mibei77.com 米贝节点分享) (4)
+  - SG新加坡(mibei77.com 米贝节点分享) (5)
+  - SG新加坡(mibei77.com 米贝节点分享) (6)
+  - 乌克兰(mibei77.com 米贝节点分享)
+  - 🇲🇽MX_1|646KB/s|B007-260618 [028d81cde1eb]
+  - 🇲🇽MX_2|753KB/s|K001-260618 [2a8655b3a148]
+  - 🇺🇸US_1251|527KB/s|K001-260618 [4bb4ba95d6b4]
+  - 🇺🇸US_436|701KB/s|R002-260618 [5b6c9bd77420]
+  - 🇺🇸US_45|604KB/s|B007-260618 [e53309b8fd08]
+  - 🇲🇽MX_4|813KB/s|K001-260618 [0f25484d5764]
+  - 🇲🇽MX_3|512KB/s|K001-260618 [17e6735e2dc7]
+  - 🇺🇸US_1605|881KB/s|S003-260618 [1bb62659ae4f]
+  - 🇺🇸US_13|1.2MB/s|K001-260618 [76d7ca7079d0]
+  - 🇲🇽MX_2|818KB/s|K001-260618 [9df15e913168]
+  - 🇯🇵JP_52|542KB/s|K001-260618 [e9b4da35faa1]
+  - 乌克兰(mibei77.com 米贝节点分享) (2)
+  - PL波兰(mibei77.com 米贝节点分享) (4)
+  - US美国(mibei77.com 米贝节点分享) (142)
+  - 🇲🇽MX_5|658KB/s|K001-260618 [0a66e197ea46]
+  - 🇹🇭TH_6|279KB/s|R002-260618 [118a406a66c2]
+  - 🇮🇩ID_2|280KB/s|R002-260618 [163214ed69db]
+  - 🇻🇳VN_4|308KB/s|R002-260618 [166a8b5fe289]
+  - 🇹🇭TH_10|270KB/s|R002-260618 [1db323e5be95]
+  - 🇮🇩ID_4|300KB/s|R002-260618 [26adb6fbb739]
+  - 🇹🇭TH_7|270KB/s|K001-260618 [2a8cde4f01d5]
+  - 🇺🇸US_200|753KB/s|R002-260618 [39cd18c31b38]
+  - 🇹🇭TH_5|274KB/s|R002-260618 [3c4ae817d9d6]
+  - 🇹🇭TH_1|287KB/s|K001-260618 [41fb69356ed9]
+  - 🇹🇭TH_31|284KB/s|R002-260618 [4331108f9d85]
+  - 🇮🇩ID_3|296KB/s|K001-260618 [4ca534e1dfaf]
+  - 🇹🇭TH_30|279KB/s|R002-260618 [57305182a87d]
+  - 🇹🇭TH_19|293KB/s|K001-260618 [5c094335c017]
+  - 🇹🇭TH_11|292KB/s|R002-260618 [5ed8ed33dc0c]
+  - 🇹🇭TH_28|293KB/s|K001-260618 [6bbe3d16a776]
+  - 🇹🇭TH_22|279KB/s|R002-260618 [75a14693ee2c]
+  - 🇹🇭TH_13|275KB/s|R002-260618 [75be6b3c6f1a]
+  - 🇹🇭TH_14|285KB/s|R002-260618 [7f8036484009]
+  - 🇹🇭TH_24|282KB/s|R002-260618 [8978ddc7c45e]
+  - 🇯🇵JP_15|474KB/s|R002-260618 [8a61af6b2be0]
+  - 🇲🇽MX_6|736KB/s|K001-260618 [8d3a41203416]
+  - 🇹🇭TH_2|284KB/s|K001-260618 [9167543437c6]
+  - 🇲🇽MX_4|832KB/s|K001-260618 [937bcf980c2e]
+  - 🇹🇭TH_12|270KB/s|R002-260618 [a0e032211639]
+  - 🇹🇭TH_23|284KB/s|R002-260618 [a2a1f8b49bd6]
+  - 🇹🇭TH_20|274KB/s|R002-260618 [c19f40d579b2]
+  - 🇭🇰HK_79|378KB/s|K001-260618 [cb9e8c4be39e]
+  - 🇮🇩ID_1|308KB/s|K001-260618 [cded8bb31215]
+  - 🇹🇭TH_16|292KB/s|B007-260618 [cf582bfdd600]
+  - 🇹🇭TH_17|285KB/s|K001-260618 [d6a973e5e774]
+  - 🇹🇭TH_4|278KB/s|R002-260618 [e0e79d4ab6cb]
+  - 🇹🇭TH_32|280KB/s|R002-260618 [e259b74ad263]
+  - 🇹🇭TH_15|267KB/s|R002-260618 [e63f14865c42]
+  - 🇹🇭TH_33|273KB/s|B006-260618 [ee0dd75845c1]
+  - 🇹🇭TH_18|297KB/s|R002-260618 [f37a5d80c16a]
+  - 🇯🇵JP_13|453KB/s|K001-260618 [f4e6c78cd3b0]
+  - 🇻🇳VN_3|294KB/s|R002-260618 [fb27bdde263e]
+- name: ♻️ 自动选择
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  lazy: true
+  interval: 180
+  timeout: 3000
+  tolerance: 200
+  proxies: &id001
+  - US美国(mibei77.com 米贝节点分享) (2)
+  - SG新加坡(mibei77.com 米贝节点分享) (4)
+  - SG新加坡(mibei77.com 米贝节点分享) (5)
+  - SG新加坡(mibei77.com 米贝节点分享) (6)
+  - 乌克兰(mibei77.com 米贝节点分享)
+  - 🇲🇽MX_1|646KB/s|B007-260618 [028d81cde1eb]
+  - 🇲🇽MX_2|753KB/s|K001-260618 [2a8655b3a148]
+  - 🇺🇸US_1251|527KB/s|K001-260618 [4bb4ba95d6b4]
+  - 🇺🇸US_436|701KB/s|R002-260618 [5b6c9bd77420]
+  - 🇺🇸US_45|604KB/s|B007-260618 [e53309b8fd08]
+  - 🇲🇽MX_4|813KB/s|K001-260618 [0f25484d5764]
+  - 🇲🇽MX_3|512KB/s|K001-260618 [17e6735e2dc7]
+  - 🇺🇸US_1605|881KB/s|S003-260618 [1bb62659ae4f]
+  - 🇺🇸US_13|1.2MB/s|K001-260618 [76d7ca7079d0]
+  - 🇲🇽MX_2|818KB/s|K001-260618 [9df15e913168]
+  - 🇯🇵JP_52|542KB/s|K001-260618 [e9b4da35faa1]
+  - 乌克兰(mibei77.com 米贝节点分享) (2)
+  - PL波兰(mibei77.com 米贝节点分享) (4)
+  - US美国(mibei77.com 米贝节点分享) (142)
+  - 🇲🇽MX_5|658KB/s|K001-260618 [0a66e197ea46]
+  - 🇹🇭TH_6|279KB/s|R002-260618 [118a406a66c2]
+  - 🇮🇩ID_2|280KB/s|R002-260618 [163214ed69db]
+  - 🇻🇳VN_4|308KB/s|R002-260618 [166a8b5fe289]
+  - 🇹🇭TH_10|270KB/s|R002-260618 [1db323e5be95]
+  - 🇮🇩ID_4|300KB/s|R002-260618 [26adb6fbb739]
+  - 🇹🇭TH_7|270KB/s|K001-260618 [2a8cde4f01d5]
+  - 🇺🇸US_200|753KB/s|R002-260618 [39cd18c31b38]
+  - 🇹🇭TH_5|274KB/s|R002-260618 [3c4ae817d9d6]
+  - 🇹🇭TH_1|287KB/s|K001-260618 [41fb69356ed9]
+  - 🇹🇭TH_31|284KB/s|R002-260618 [4331108f9d85]
+  - 🇮🇩ID_3|296KB/s|K001-260618 [4ca534e1dfaf]
+  - 🇹🇭TH_30|279KB/s|R002-260618 [57305182a87d]
+  - 🇹🇭TH_19|293KB/s|K001-260618 [5c094335c017]
+  - 🇹🇭TH_11|292KB/s|R002-260618 [5ed8ed33dc0c]
+  - 🇹🇭TH_28|293KB/s|K001-260618 [6bbe3d16a776]
+  - 🇹🇭TH_22|279KB/s|R002-260618 [75a14693ee2c]
+  - 🇹🇭TH_13|275KB/s|R002-260618 [75be6b3c6f1a]
+  - 🇹🇭TH_14|285KB/s|R002-260618 [7f8036484009]
+  - 🇹🇭TH_24|282KB/s|R002-260618 [8978ddc7c45e]
+  - 🇯🇵JP_15|474KB/s|R002-260618 [8a61af6b2be0]
+  - 🇲🇽MX_6|736KB/s|K001-260618 [8d3a41203416]
+  - 🇹🇭TH_2|284KB/s|K001-260618 [9167543437c6]
+  - 🇲🇽MX_4|832KB/s|K001-260618 [937bcf980c2e]
+  - 🇹🇭TH_12|270KB/s|R002-260618 [a0e032211639]
+  - 🇹🇭TH_23|284KB/s|R002-260618 [a2a1f8b49bd6]
+  - 🇹🇭TH_20|274KB/s|R002-260618 [c19f40d579b2]
+  - 🇭🇰HK_79|378KB/s|K001-260618 [cb9e8c4be39e]
+  - 🇮🇩ID_1|308KB/s|K001-260618 [cded8bb31215]
+  - 🇹🇭TH_16|292KB/s|B007-260618 [cf582bfdd600]
+  - 🇹🇭TH_17|285KB/s|K001-260618 [d6a973e5e774]
+  - 🇹🇭TH_4|278KB/s|R002-260618 [e0e79d4ab6cb]
+  - 🇹🇭TH_32|280KB/s|R002-260618 [e259b74ad263]
+  - 🇹🇭TH_15|267KB/s|R002-260618 [e63f14865c42]
+  - 🇹🇭TH_33|273KB/s|B006-260618 [ee0dd75845c1]
+  - 🇹🇭TH_18|297KB/s|R002-260618 [f37a5d80c16a]
+  - 🇯🇵JP_13|453KB/s|K001-260618 [f4e6c78cd3b0]
+  - 🇻🇳VN_3|294KB/s|R002-260618 [fb27bdde263e]
+- name: 🚑 故障转移
+  type: fallback
+  url: https://cp.cloudflare.com/generate_204
+  lazy: true
+  interval: 180
+  timeout: 3000
+  tolerance: 200
+  proxies: *id001
+- name: 🎯 全局直连
+  type: select
+  proxies:
+  - DIRECT
+  - 🚀 节点选择
+  - ♻️ 自动选择
+  - 🚑 故障转移
+- name: 🐟 漏网之鱼
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - ♻️ 自动选择
+  - 🚑 故障转移
+  - DIRECT
+proxies:
+- name: US美国(mibei77.com 米贝节点分享) (2)
+  server: 151.246.109.158
+  port: 42000
+  type: socks5
+  udp: true
+  username: QUozZDlnSnc6MXBCN0hWNnU
+  password: ''
+- name: SG新加坡(mibei77.com 米贝节点分享) (4)
+  server: 104.234.70.82
+  port: 42000
+  type: socks5
+  udp: true
+  username: cm50Mkw0WE86S1Q1aGlVOG8
+  password: ''
+- name: SG新加坡(mibei77.com 米贝节点分享) (5)
+  server: 87.84.49.140
+  port: 62000
+  type: socks5
+  udp: true
+  username: a3M4Nzg0NDkyNjBkOllsUm9XdkUwZExfY1VxUzk0d1BlS25BNA
+  password: ''
+- name: SG新加坡(mibei77.com 米贝节点分享) (6)
+  server: 66.80.2.252
+  port: 62000
+  type: socks5
+  udp: true
+  username: dXNlcmViN2Q6YzBhMzRh
+  password: ''
+- name: 乌克兰(mibei77.com 米贝节点分享)
+  server: 45.201.36.125
+  port: 62000
+  type: socks5
+  udp: true
+  username: eTJzdFRRbmY6d2oyc052RHU
+  password: ''
+- name: 🇲🇽MX_1|646KB/s|B007-260618 [028d81cde1eb]
+  server: 94.194.166.52
+  port: 42000
+  type: socks5
+  udp: true
+  username: dXNlckxSZ0s6S3NQQXhaR24=
+  password: ''
+- name: 🇲🇽MX_2|753KB/s|K001-260618 [2a8655b3a148]
+  server: 72.57.228.30
+  port: 62000
+  type: socks5
+  udp: true
+  username: VUJYaWNoMEs6VnZVQUZpMkU=
+  password: ''
+- name: 🇺🇸US_1251|527KB/s|K001-260618 [4bb4ba95d6b4]
+  server: 45.61.188.134
+  port: 44499
+  type: socks5
+  udp: true
+  username: Og==
+  password: ''
+- name: 🇺🇸US_436|701KB/s|R002-260618 [5b6c9bd77420]
+  server: disp.oxylabs.io
+  port: 8001
+  type: socks5
+  udp: true
+  username: dXNlci1kaXNwXzdiZmNlMWU1OkVseXNpYTIwMDA5PQ==
+  password: ''
+- name: 🇺🇸US_45|604KB/s|B007-260618 [e53309b8fd08]
+  server: 216.132.114.27
+  port: 62000
+  type: socks5
+  udp: true
+  username: Snp1ZmlKNjI6NzViUG9SY0I=
+  password: ''
+- name: 🇲🇽MX_4|813KB/s|K001-260618 [0f25484d5764]
+  server: 72.57.228.87
+  port: 62000
+  type: socks5
+  udp: true
+  username: VUJYaWNoMEs6VnZVQUZpMkU=
+  password: ''
+- name: 🇲🇽MX_3|512KB/s|K001-260618 [17e6735e2dc7]
+  server: 144.225.47.106
+  port: 42000
+  type: socks5
+  udp: true
+  username: REp5MVQwZHQ6c1puRDhHVHo=
+  password: ''
+- name: 🇺🇸US_1605|881KB/s|S003-260618 [1bb62659ae4f]
+  server: 20.83.154.79
+  port: 7070
+  type: socks5
+  udp: true
+  username: Og==
+  password: ''
+- name: 🇺🇸US_13|1.2MB/s|K001-260618 [76d7ca7079d0]
+  server: 23.230.200.136
+  port: 62000
+  type: socks5
+  udp: true
+  username: dXF5d2F3cno6dHRhMDlxM2I=
+  password: ''
+- name: 🇲🇽MX_2|818KB/s|K001-260618 [9df15e913168]
+  server: 144.225.47.8
+  port: 42000
+  type: socks5
+  udp: true
+  username: VGVrMng2YXY6REp5MVQwZHQ=
+  password: ''
+- name: 🇯🇵JP_52|542KB/s|K001-260618 [e9b4da35faa1]
+  server: 103.248.150.50
+  port: 42000
+  type: socks5
+  udp: true
+  username: cGFaRk4zSkE6RUdKRHk1S2c=
+  password: ''
+- name: 乌克兰(mibei77.com 米贝节点分享) (2)
+  server: 45.201.39.74
+  port: 62000
+  type: socks5
+  udp: true
+  username: eTJzdFRRbmY6d2oyc052RHU
+  password: ''
+- name: PL波兰(mibei77.com 米贝节点分享) (4)
+  server: 103.18.230.166
+  port: 42000
+  type: socks5
+  udp: true
+  username: dW0zdjh6a2w6anBtcXNjdGM
+  password: ''
+- name: US美国(mibei77.com 米贝节点分享) (142)
+  server: 47.243.225.10
+  port: 8888
+  type: socks5
+  udp: true
+  username: MTIzOjEyMw
+  password: ''
+- name: 🇲🇽MX_5|658KB/s|K001-260618 [0a66e197ea46]
+  server: 144.225.47.161
+  port: 42000
+  type: socks5
+  udp: true
+  username: VGVrMng2YXY6REp5MVQwZHQ=
+  password: ''
+- name: 🇹🇭TH_6|279KB/s|R002-260618 [118a406a66c2]
+  server: 87.84.49.206
+  port: 62000
+  type: socks5
+  udp: true
+  username: a3M4Nzg0NDkyNjBkOllsUm9XdkUwZExfY1VxUzk0d1BlS25BNA==
+  password: ''
+- name: 🇮🇩ID_2|280KB/s|R002-260618 [163214ed69db]
+  server: 198.87.102.86
+  port: 62000
+  type: socks5
+  udp: true
+  username: UTdyTjRkMlM6S3pMODJXM0U=
+  password: ''
+- name: 🇻🇳VN_4|308KB/s|R002-260618 [166a8b5fe289]
+  server: 221.133.22.51
+  port: 62000
+  type: socks5
+  udp: true
+  username: S1VzNHhSWGQ6NDgwdzBZeTQ=
+  password: ''
+- name: 🇹🇭TH_10|270KB/s|R002-260618 [1db323e5be95]
+  server: 87.83.236.186
+  port: 62000
+  type: socks5
+  udp: true
+  username: a3M4NzgzMjM2YzU5NzotRDNzMEdSZmhZY2Q5WjR2YUJ5MDRpbmE=
+  password: ''
+- name: 🇮🇩ID_4|300KB/s|R002-260618 [26adb6fbb739]
+  server: 202.155.99.119
+  port: 62000
+  type: socks5
+  udp: true
+  username: Z2ViSFRMRjY6QVBKN1JtWTk=
+  password: ''
+- name: 🇹🇭TH_7|270KB/s|K001-260618 [2a8cde4f01d5]
+  server: 168.222.8.4
+  port: 42000
+  type: socks5
+  udp: true
+  username: SlBqYXJwVzM6YW8zVzVaTUw=
+  password: ''
+- name: 🇺🇸US_200|753KB/s|R002-260618 [39cd18c31b38]
+  server: 23.158.200.158
+  port: 1080
+  type: socks5
+  udp: true
+  username: dGVzdDEyMzp0ZXN0MTIz
+  password: ''
+- name: 🇹🇭TH_5|274KB/s|R002-260618 [3c4ae817d9d6]
+  server: 103.13.213.185
+  port: 42000
+  type: socks5
+  udp: true
+  username: dXNlcmNkN2I6N2IyOTU4
+  password: ''
+- name: 🇹🇭TH_1|287KB/s|K001-260618 [41fb69356ed9]
+  server: 45.201.39.74
+  port: 62000
+  type: socks5
+  udp: true
+  username: eTJzdFRRbmY6d2oyc052RHU=
+  password: ''
+- name: 🇹🇭TH_31|284KB/s|R002-260618 [4331108f9d85]
+  server: 109.66.135.179
+  port: 62000
+  type: socks5
+  udp: true
+  username: QktFNnVpY3Q6aVBDZndPdXc=
+  password: ''
+- name: 🇮🇩ID_3|296KB/s|K001-260618 [4ca534e1dfaf]
+  server: 202.155.99.222
+  port: 62000
+  type: socks5
+  udp: true
+  username: Z2ViSFRMRjY6QVBKN1JtWTk=
+  password: ''
+- name: 🇹🇭TH_30|279KB/s|R002-260618 [57305182a87d]
+  server: 87.81.71.89
+  port: 42000
+  type: socks5
+  udp: true
+  username: dXNlcjkzNTM6S3NJSmRWMlU=
+  password: ''
+- name: 🇹🇭TH_19|293KB/s|K001-260618 [5c094335c017]
+  server: 104.234.70.82
+  port: 42000
+  type: socks5
+  udp: true
+  username: cm50Mkw0WE86S1Q1aGlVOG8=
+  password: ''
+- name: 🇹🇭TH_11|292KB/s|R002-260618 [5ed8ed33dc0c]
+  server: 87.81.70.250
+  port: 42000
+  type: socks5
+  udp: true
+  username: dXNlcjI1MjM6S3NuZXJ2dzI=
+  password: ''
+- name: 🇹🇭TH_28|293KB/s|K001-260618 [6bbe3d16a776]
+  server: 87.84.49.245
+  port: 62000
+  type: socks5
+  udp: true
+  username: a3M4Nzg0NDkyNjBkOllsUm9XdkUwZExfY1VxUzk0d1BlS25BNA==
+  password: ''
+- name: 🇹🇭TH_22|279KB/s|R002-260618 [75a14693ee2c]
+  server: 104.234.70.121
+  port: 42000
+  type: socks5
+  udp: true
+  username: cm50Mkw0WE86S1Q1aGlVOG8=
+  password: ''
+- name: 🇹🇭TH_13|275KB/s|R002-260618 [75be6b3c6f1a]
+  server: 82.47.154.22
+  port: 42000
+  type: socks5
+  udp: true
+  username: dXNlck1HRWo6S3N5U3ZDQVA=
+  password: ''
+- name: 🇹🇭TH_14|285KB/s|R002-260618 [7f8036484009]
+  server: 87.83.236.160
+  port: 62000
+  type: socks5
+  udp: true
+  username: a3M4NzgzMjM2YzU5NzotRDNzMEdSZmhZY2Q5WjR2YUJ5MDRpbmE=
+  password: ''
+- name: 🇹🇭TH_24|282KB/s|R002-260618 [8978ddc7c45e]
+  server: 87.81.70.239
+  port: 42000
+  type: socks5
+  udp: true
+  username: dXNlcjI1MjM6S3NuZXJ2dzI=
+  password: ''
+- name: 🇯🇵JP_15|474KB/s|R002-260618 [8a61af6b2be0]
+  server: 103.248.150.166
+  port: 42000
+  type: socks5
+  udp: true
+  username: eDBkTTFkVHc6WldDZEMzQzE=
+  password: ''
+- name: 🇲🇽MX_6|736KB/s|K001-260618 [8d3a41203416]
+  server: 144.225.47.68
+  port: 42000
+  type: socks5
+  udp: true
+  username: REp5MVQwZHQ6c1puRDhHVHo=
+  password: ''
+- name: 🇹🇭TH_2|284KB/s|K001-260618 [9167543437c6]
+  server: 103.14.164.202
+  port: 42000
+  type: socks5
+  udp: true
+  username: cm91dGUxNjRKSWEyQ0JQeGZ5OlZBd3lKUVgwaUtNSml5Q3c1VVZLOXdHSA==
+  password: ''
+- name: 🇲🇽MX_4|832KB/s|K001-260618 [937bcf980c2e]
+  server: 144.225.47.158
+  port: 42000
+  type: socks5
+  udp: true
+  username: REp5MVQwZHQ6c1puRDhHVHo=
+  password: ''
+- name: 🇹🇭TH_12|270KB/s|R002-260618 [a0e032211639]
+  server: 82.47.152.174
+  port: 42000
+  type: socks5
+  udp: true
+  username: dXNlckxqVkI6S3M0SWFiNDM=
+  password: ''
+- name: 🇹🇭TH_23|284KB/s|R002-260618 [a2a1f8b49bd6]
+  server: 82.47.152.44
+  port: 42000
+  type: socks5
+  udp: true
+  username: dXNlckxqVkI6S3M0SWFiNDM=
+  password: ''
+- name: 🇹🇭TH_20|274KB/s|R002-260618 [c19f40d579b2]
+  server: 151.246.108.20
+  port: 42000
+  type: socks5
+  udp: true
+  username: aDg3NTI3ako6ZkFnRTJqcUs=
+  password: ''
+- name: 🇭🇰HK_79|378KB/s|K001-260618 [cb9e8c4be39e]
+  server: 2.26.204.46
+  port: 31003
+  type: socks5
+  udp: true
+  username: c29ja3M6cExCZ1oybU9XRG9wdlRJNkNVV3U1WmtJ
+  password: ''
+- name: 🇮🇩ID_1|308KB/s|K001-260618 [cded8bb31215]
+  server: 203.84.138.59
+  port: 62000
+  type: socks5
+  udp: true
+  username: OXRjakxwMlc6UlJXdFg2WFA=
+  password: ''
+- name: 🇹🇭TH_16|292KB/s|B007-260618 [cf582bfdd600]
+  server: 103.14.164.30
+  port: 42000
+  type: socks5
+  udp: true
+  username: cm91dGUxNjRKSWEyQ0JQeGZ5OlZBd3lKUVgwaUtNSml5Q3c1VVZLOXdHSA==
+  password: ''
+- name: 🇹🇭TH_17|285KB/s|K001-260618 [d6a973e5e774]
+  server: 151.246.109.158
+  port: 42000
+  type: socks5
+  udp: true
+  username: QUozZDlnSnc6MXBCN0hWNnU=
+  password: ''
+- name: 🇹🇭TH_4|278KB/s|R002-260618 [e0e79d4ab6cb]
+  server: 102.129.139.224
+  port: 42000
+  type: socks5
+  udp: true
+  username: NnltRmhMZ0I6d0pFRGRyMDg=
+  password: ''
+- name: 🇹🇭TH_32|280KB/s|R002-260618 [e259b74ad263]
+  server: 151.246.90.253
+  port: 42000
+  type: socks5
+  udp: true
+  username: cTBMQjBqakY6emt1M1o3TEQ=
+  password: ''
+- name: 🇹🇭TH_15|267KB/s|R002-260618 [e63f14865c42]
+  server: 45.201.36.125
+  port: 62000
+  type: socks5
+  udp: true
+  username: eTJzdFRRbmY6d2oyc052RHU=
+  password: ''
+- name: 🇹🇭TH_33|273KB/s|B006-260618 [ee0dd75845c1]
+  server: 168.222.8.66
+  port: 42000
+  type: socks5
+  udp: true
+  username: SlBqYXJwVzM6YW8zVzVaTUw=
+  password: ''
+- name: 🇹🇭TH_18|297KB/s|R002-260618 [f37a5d80c16a]
+  server: 103.14.164.126
+  port: 42000
+  type: socks5
+  udp: true
+  username: cm91dGUxNjRKSWEyQ0JQeGZ5OlZBd3lKUVgwaUtNSml5Q3c1VVZLOXdHSA==
+  password: ''
+- name: 🇯🇵JP_13|453KB/s|K001-260618 [f4e6c78cd3b0]
+  server: 103.248.150.238
+  port: 42000
+  type: socks5
+  udp: true
+  username: dEI0dk43cVA6SjVyTTJ4TDk=
+  password: ''
+- name: 🇻🇳VN_3|294KB/s|R002-260618 [fb27bdde263e]
+  server: 221.133.22.195
+  port: 62000
+  type: socks5
+  udp: true
+  username: S1VzNHhSWGQ6NDgwdzBZeTQ=
+  password: ''

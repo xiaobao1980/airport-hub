@@ -1,0 +1,26 @@
+# airport-hub 聚合配置
+# 节点来源：公开免费节点仓库的成品订阅（txt 链接列表或 yaml 配置均可）
+sources:
+  - name: freenodes-merged
+    url: https://gh-proxy.com/raw.githubusercontent.com/Barabama/FreeNodes/refs/heads/main/nodes/merged.txt
+  # 可按需追加更多公开源，例如其他聚合仓库的 merged.yaml / all.txt
+  # - name: another
+  #   url: https://raw.githubusercontent.com/xxx/yyy/main/nodes/merged.yaml
+
+# 测活参数（对齐 dongchengjie/airport 的策略：真实转发测试 + 1000ms 阈值）
+test:
+  max_delay_ms: 1000      # 超过此延迟的节点剔除
+  timeout_ms: 5000        # 单节点探测超时
+  concurrency: 64         # 并发测活线程数
+  url: http://www.gstatic.com/generate_204
+  sample_limit: 0         # >0 时仅随机测一部分（本地调试用），0 表示全量
+
+output:
+  dir: subs/merged
+  template: template.yaml
+  prefix: tested_within   # 产出 tested_within.yaml 与 tested_within_<协议>.yaml
+
+mihomo:
+  binary: mihomo          # 可执行文件路径，CI 中由 workflow 下载到仓库根目录
+  controller: 127.0.0.1:9097
+  rundir: .mihomo-run

@@ -1,0 +1,3158 @@
+# airport-hub 自动生成 | 2026-12-23 05:15:00 UTC | 4359 个节点（未经测活，仅去重）
+mixed-port: 7890
+ipv6: true
+allow-lan: true
+unified-delay: true
+tcp-concurrent: true
+external-controller: 127.0.0.1:9090
+geox-url:
+  geoip: https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.dat
+  geosite: https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat
+  mmdb: https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.metadb
+  asn: https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/GeoLite2-ASN.mmdb
+dns:
+  enable: true
+  listen: 0.0.0.0:1053
+  ipv6: false
+  use-system-hosts: false
+  cache-algorithm: arc
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+  - +.lan
+  - +.local
+  - +.msftconnecttest.com
+  - +.msftncsi.com
+  default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  - 1.1.1.1
+  - 8.8.8.8
+  nameserver:
+  - https://dns.alidns.com/dns-query
+  - https://doh.pub/dns-query
+  respect-rules: true
+  proxy-server-nameserver:
+  - https://dns.alidns.com/dns-query
+  - https://doh.pub/dns-query
+  nameserver-policy:
+    geosite:private,cn,geolocation-cn:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+    geosite:google,youtube,telegram,gfw,geolocation-!cn:
+    - https://1.1.1.1/dns-query
+    - https://1.0.0.1/dns-query
+    - https://208.67.222.222/dns-query
+    - https://208.67.220.220/dns-query
+sniffer:
+  enable: true
+  sniff:
+    HTTP:
+      ports:
+      - 80
+      - 8080-8880
+      override-destination: true
+    TLS:
+      ports:
+      - 443
+      - 8443
+    QUIC:
+      ports:
+      - 443
+      - 8443
+  skip-domain:
+  - Mijia Cloud
+  - +.push.apple.com
+rules:
+- GEOIP,lan,🎯 全局直连,no-resolve
+- GEOSITE,github,🚀 节点选择
+- GEOSITE,twitter,🚀 节点选择
+- GEOSITE,youtube,🚀 节点选择
+- GEOSITE,google,🚀 节点选择
+- GEOSITE,telegram,🚀 节点选择
+- GEOSITE,netflix,🚀 节点选择
+- GEOSITE,bilibili,🎯 全局直连
+- GEOSITE,bahamut,🚀 节点选择
+- GEOSITE,spotify,🚀 节点选择
+- GEOSITE,CN,🎯 全局直连
+- GEOSITE,geolocation-!cn,🐟 漏网之鱼
+- GEOIP,google,🚀 节点选择
+- GEOIP,netflix,🚀 节点选择
+- GEOIP,telegram,🚀 节点选择
+- GEOIP,twitter,🚀 节点选择
+- GEOIP,CN,🎯 全局直连
+- MATCH,🐟 漏网之鱼
+proxy-groups:
+- name: 🚀 节点选择
+  type: select
+  proxies:
+  - ♻️ 自动选择
+  - 🚑 故障转移
+  - DIRECT
+  - 🇺🇸_US_美国_IPV4 (6)
+  - 🇫🇷_FR_法国_IPV6
+  - 🇫🇷_FR_法国_IPV6 (2)
+  - 🇫🇷_FR_法国_IPV6 (3)
+  - 🇫🇷_FR_法国_IPV6 (4)
+  - 🇫🇷_FR_法国_IPV6 (5)
+  - 🇫🇷_FR_法国_IPV6 (6)
+  - 🇫🇷_FR_法国_IPV6 (7)
+  - 🇯🇵JP_22|829KB/s|A004-260618 [024b02e011a0]
+  - 🇯🇵JP_12|831KB/s|A004-260618 [04783567230b]
+  - 🇩🇪DE_28|580KB/s|A004-260618 [0b05aabe9543]
+  - 🇰🇷KR_26|601KB/s|B004-260618 [0b5a7c86d312]
+  - 🇺🇸US_779|2.7MB/s|M003-260806 [0d36b5aec7f4]
+  - 🇰🇷KR_27|596KB/s|B004-260618 [118404ad00db]
+  - 🇩🇪DE_30|612KB/s|A004-260618 [11e521e1f63c]
+  - 🇯🇵JP_74|815KB/s|A004-260618 [171541c5baf1]
+  - 🇯🇵JP_30|792KB/s|A004-260618 [1b2255918512]
+  - 🇰🇷KR_28|562KB/s|B004-260618 [1bb94dbbc24f]
+  - 🇩🇪DE_97|601KB/s|M003-260806 [1d92e3ab808e]
+  - 🇩🇪DE_13|569KB/s|M003-260806 [1fff910e93d1]
+  - 🇫🇮FI_1|551KB/s|B007-260618 [224dd7ea659e]
+  - 🇰🇷KR_10|653KB/s|A004-260618 [3050fb8c8268]
+  - 🇳🇱NL_56|598KB/s|M003-260806 [374069c4ea6a]
+  - 🇰🇷KR_9|648KB/s|A004-260618 [3918e56afad7]
+  - 🇯🇵JP_16|787KB/s|M003-260806 [3f90a910911d]
+  - 🇺🇸US_140|920KB/s|A004-260618 [44f2dcb68db6]
+  - 🇰🇷KR_12|669KB/s|A004-260618 [46ac75a75768]
+  - 🇰🇷KR_22|592KB/s|A004-260618 [47147296451d]
+  - 🇳🇱NL_89|529KB/s|M003-260806 [471b475fab0c]
+  - 🇯🇵JP_33|819KB/s|M003-260806 [4c01377bd068]
+  - 🇯🇵JP_63|788KB/s|A004-260618 [4c09f811834a]
+  - 🇯🇵JP_62|827KB/s|A004-260618 [4e864c99449c]
+  - 🇰🇷KR_25|596KB/s|A004-260618 [4fac14f8dca2]
+  - 🇺🇸US_22|901KB/s|A004-260618 [5065b13d13f8]
+  - 🇳🇱NL_59|570KB/s|A001-260618 [52c2a5965bdb]
+  - 🇩🇪DE_132|603KB/s|M003-260806 [5376ef97b13c]
+  - 🇰🇷KR_1|583KB/s|M003-260806 [540c4fee2340]
+  - 🇩🇪DE_11|598KB/s|M003-260806 [542fb928bb61]
+  - 🇸🇬SG_1|532KB/s|A004-260618 [54304560eba2]
+  - 🇳🇱NL_44|608KB/s|A001-260618 [54448850fd51]
+  - 🇰🇷KR_29|609KB/s|B004-260618 [56ab1c8cc375]
+  - 🇯🇵JP_39|830KB/s|A004-260618 [56f5250d905f]
+  - 🇳🇱NL_31|546KB/s|K001-260618 [57a746ddefe1]
+  - 🇺🇸US_21|1.4MB/s|M003-260806 [5b10639fa27c]
+  - 🇰🇷KR_24|552KB/s|A004-260618 [60192dc9bc4f]
+  - 🇩🇪DE_34|581KB/s|M003-260806 [61de1990f5a2]
+  - 🇩🇪DE_16|611KB/s|A004-260618 [62277441acbd]
+  - 🇳🇱NL_57|597KB/s|A001-260618 [6259eaa1715c]
+  - 🇩🇪DE_15|581KB/s|M003-260806 [68c78ee0309a]
+  - 🇩🇪DE_10|560KB/s|M003-260806 [6c157877e8f8]
+  - 🇰🇷KR_17|565KB/s|A004-260618 [6f6a3bf77554]
+  - 🇩🇪DE_9|607KB/s|M003-260806 [76719b88905e]
+  - 🇸🇬SG_5|534KB/s|M003-260806 [7794e4a6f5fa]
+  - 🇳🇱NL_71|547KB/s|A001-260618 [7a3115099da2]
+  - 🇩🇪DE_19|614KB/s|A004-260618 [7df0d041bc02]
+  - 🇯🇵JP_4|808KB/s|A004-260618 [82edaadef767]
+  - 🇳🇱NL_65|605KB/s|M003-260806 [834328c3e35b]
+  - 🇸🇬SG_4|554KB/s|M003-260806 [8553143f5ad5]
+  - 🇩🇪DE_25|586KB/s|M003-260806 [86cea40609bb]
+  - 🇯🇵JP_7|829KB/s|A004-260618 [8c1444fb985b]
+  - 🇺🇸US_107|2.5MB/s|A004-260618 [8de2e7e17e56]
+  - 🇰🇷KR_23|625KB/s|B004-260618 [93ef08880f72]
+  - 🇰🇷KR_16|678KB/s|M003-260806 [94b8a8fcfb4c]
+  - 🇸🇬SG_7|530KB/s|A004-260618 [97a75a6e7650]
+  - 🇸🇬SG_8|540KB/s|A004-260618 [9b0efb439137]
+  - 🇩🇪DE_133|589KB/s|M003-260806 [9c4bc1eb59c2]
+  - 🇯🇵JP_9|746KB/s|A004-260618 [9cabbf573f5d]
+  - 🇯🇵JP_29|703KB/s|A004-260618 [9d660f062952]
+  - 🇯🇵JP_28|822KB/s|M003-260806 [9f28a6c3ef85]
+  - 🇩🇪DE_39|570KB/s|A001-260618 [a3a2cd359142]
+  - 🇺🇸US_518|2.7MB/s|A004-260618 [a4120bc20477]
+  - 🇳🇱NL_74|611KB/s|B004-260618 [a67a75f373f1]
+  - 🇩🇪DE_33|564KB/s|M003-260806 [a67f6c980f88]
+  - 🇭🇰HK_2|535KB/s|M003-260806 [a8b5543c4582]
+  - 🇫🇷FR_9|626KB/s|M003-260806 [aa8c93cc87e1]
+  - 🇸🇬SG_6|534KB/s|A001-260618 [aea28355e6c2]
+  - 🇰🇷KR_7|517KB/s|A004-260618 [af3579b024c8]
+  - 🇩🇪DE_5|588KB/s|A004-260618 [b09a84026f54]
+  - 🇩🇪DE_14|609KB/s|B006-260618 [b0fa7f8afd03]
+  - 🇰🇷KR_30|610KB/s|B004-260618 [b209d36eb5d7]
+  - 🇯🇵JP_10|829KB/s|M003-260806 [b4d83bf0c0b7]
+  - 🇳🇱NL_66|607KB/s|M003-260806 [ba00cd851103]
+  - 🇺🇸US_59|1.4MB/s|A004-260618 [badca2551b38]
+  - 🇩🇪DE_52|614KB/s|M003-260806 [bc2e92fc73a6]
+  - 🇯🇵JP_38|780KB/s|A004-260618 [bfde01d6b57f]
+  - 🇯🇵JP_1|838KB/s|A004-260618 [c0806c797e80]
+  - 🇩🇪DE_24|576KB/s|M003-260806 [c1336d88b208]
+  - 🇯🇵JP_45|799KB/s|A004-260618 [c93bba95a5ca]
+  - 🇯🇵JP_19|785KB/s|A004-260618 [ca877d2bf190]
+  - 🇰🇷KR_8|634KB/s|M003-260806 [cb31b82c1656]
+  - 🇳🇱NL_60|586KB/s|A004-260618 [cc787a316f2a]
+  - 🇰🇷KR_18|597KB/s|A004-260618 [d2c6d8b842a3]
+  - 🇰🇷KR_34|532KB/s|A004-260618 [d5f4621ba03f]
+  - 🇯🇵JP_71|738KB/s|A004-260618 [daa9046c1eb0]
+  - 🇯🇵JP_24|798KB/s|M003-260806 [dc2987529b8c]
+  - 🇭🇰HK_1|542KB/s|B006-260618 [dda284cec5da]
+  - 🇩🇪DE_108|557KB/s|B007-260618 [ddbbb3018986]
+  - 🇩🇪DE_22|586KB/s|M003-260806 [ddeea1d686b3]
+  - 🇰🇷KR_2|593KB/s|A004-260618 [e0384dd57019]
+  - 🇩🇪DE_18|582KB/s|K001-260618 [e379d3370aa4]
+  - 🇩🇪DE_20|586KB/s|A004-260618 [e58c9461d305]
+  - 🇯🇵JP_48|790KB/s|A004-260618 [e8b4c26528c8]
+  - 🇩🇪DE_35|579KB/s|M003-260806 [ec8f4eabe5d6]
+  - 🇰🇷KR_11|567KB/s|A004-260618 [f3ef417a6acf]
+  - 🇩🇪DE_4|616KB/s|M003-260806 [f81e15641be8]
+  - 🇰🇷KR_5|557KB/s|A004-260618 [f93d03f31300]
+  - 🇳🇱NL_38|592KB/s|A004-260618 [fa0c58b3f335]
+  - 🇯🇵JP_40|821KB/s|A004-260618 [fbada8ab7b76]
+  - 🇯🇵JP_58|730KB/s|M003-260806 [fe92cddec19e]
+  - 🇰🇷KR_6|543KB/s|M003-260806 [0bf56bba541b]
+  - 🇩🇪DE_6|592KB/s|M003-260806 [0cc0abfa27c3]
+  - 🇯🇵JP_86|776KB/s|A004-260618 [123e86b72065]
+  - 🇦🇺AU_1|531KB/s|M003-260806 [12be51a11c7f]
+  - 🇯🇵JP_81|807KB/s|A004-260618 [2d80f26687f2]
+  - 🇯🇵JP_87|768KB/s|A004-260618 [33a78b13f6ee]
+  - 🇩🇪DE_50|557KB/s|M003-260806 [4211c8ab91ab]
+  - 🇯🇵JP_84|802KB/s|A004-260618 [4290bbf9a134]
+  - 🇺🇸US_1877|963KB/s|A004-260618 [528640898f5d]
+  - 🇯🇵JP_93|688KB/s|M003-260806 [747c8e8097e3]
+  - 🇯🇵JP_88|832KB/s|A004-260618 [9cd7c7a65b19]
+  - 🇩🇪DE_142|593KB/s|M003-260806 [a96a924ae448]
+  - 🇨🇭CH_2|517KB/s|M003-260806 [de611f4de80c]
+  - 🇯🇵JP_80|811KB/s|A004-260618 [ff718c4abe28]
+  - 🇭🇰HK_140|417KB/s|A004-260618 [001194d056a4]
+  - 🇭🇰HK_51|430KB/s|M003-260806 [00157acdedbe]
+  - 🇭🇰HK_81|402KB/s|A004-260618 [013cec64c460]
+  - 🇭🇰HK_85|424KB/s|M003-260806 [01de5f3e2e5d]
+  - 🇹🇼TW_12|373KB/s|A004-260618 [021cc6dd2b40]
+  - 🇹🇼TW_9|403KB/s|A004-260618 [062845624291]
+  - 🇹🇼TW_44|371KB/s|A004-260618 [072f5d227fc1]
+  - 🇭🇰HK_54|350KB/s|A004-260618 [0860d7709700]
+  - 🇫🇷FR_20|496KB/s|M003-260806 [0a8fc0ed736e]
+  - 🇱🇻LV_1|482KB/s|M003-260806 [0aaded7d7f57]
+  - 🇭🇰HK_36|447KB/s|M003-260806 [0b84590ad668]
+  - 🇭🇰HK_25|447KB/s|A004-260618 [0c47bf31dd3c]
+  - 🇹🇼TW_26|390KB/s|M003-260806 [0c5623f0889d]
+  - 🇭🇰HK_111|434KB/s|A004-260618 [0c573617e7a9]
+  - 🇭🇰HK_60|420KB/s|A004-260618 [0f606cdb5a57]
+  - 🇭🇰HK_17|425KB/s|A004-260618 [0fec9456f221]
+  - 🇯🇵JP_32|343KB/s|M003-260806 [126897f193a6]
+  - ❓Other_1|404KB/s|A004-260618 [12f0393b8f12]
+  - 🇹🇼TW_36|396KB/s|A004-260618 [13ede8f5c557]
+  - 🇭🇰HK_78|425KB/s|A004-260618 [1557b16c417b]
+  - 🇹🇼TW_41|406KB/s|A004-260618 [157631c439d6]
+  - 🇮🇹IT_42|531KB/s|M003-260806 [1cbdd620ab09]
+  - 🇯🇵JP_58|317KB/s|A004-260618 [1cc201e5a969]
+  - 🇫🇷FR_40|442KB/s|M003-260806 [1dade36b1b8c]
+  - 🇭🇰HK_31|438KB/s|B004-260618 [1fb8df5a4896]
+  - 🇹🇼TW_49|361KB/s|A004-260618 [20570b23fb56]
+  - 🇳🇱NL_170|459KB/s|M003-260806 [218c0d599044]
+  - 🇭🇰HK_114|418KB/s|A004-260618 [22b8931ddd12]
+  - 🇭🇰HK_21|437KB/s|A004-260618 [23df7a347298]
+  - 🇭🇰HK_133|414KB/s|A004-260618 [2421a214aa89]
+  - 🇸🇪SE_20|374KB/s|M003-260806 [2497ed0f696c]
+  - 🇭🇰HK_123|431KB/s|M003-260806 [253313669396]
+  - 🇭🇰HK_65|281KB/s|A004-260618 [2640ca11eece]
+  - 🇭🇰HK_52|414KB/s|M003-260806 [2669b0c6b264]
+  - 🇭🇰HK_131|426KB/s|M003-260806 [2a6e067247a1]
+  - 🇹🇼TW_11|392KB/s|A004-260618 [2bba6a9fa1cf]
+  - 🇭🇰HK_93|417KB/s|A004-260618 [2bd75340fe3e]
+  - 🇭🇰HK_46|436KB/s|M003-260806 [2c8208f2b21f]
+  - 🇭🇰HK_126|417KB/s|M003-260806 [2ca39693707e]
+  - 🇭🇰HK_35|433KB/s|M003-260806 [2d5b699bed27]
+  - 🇭🇰HK_136|326KB/s|A004-260618 [2d81f6765d28]
+  - 🇭🇰HK_108|406KB/s|A004-260618 [2dc51bfe8058]
+  - 🇫🇷FR_81|473KB/s|M003-260806 [2f6d6a340e36]
+  - 🇭🇰HK_2|401KB/s|A004-260618 [2fca5cb384f6]
+  - 🇭🇰HK_29|432KB/s|A004-260618 [2fe171e3d4c8]
+  - 🇭🇰HK_104|422KB/s|A004-260618 [303a8822f8ae]
+  - 🇭🇰HK_38|445KB/s|A004-260618 [30bce564e6fc]
+  - 🇭🇰HK_87|429KB/s|M003-260806 [3499f30e3f4d]
+  - 🇭🇰HK_56|428KB/s|M003-260806 [350ecc2eb0df]
+  - 🇯🇵JP_71|316KB/s|M003-260806 [3514d182b9c7]
+  - 🇭🇰HK_34|446KB/s|M003-260806 [357b24c8f489]
+  - 🇭🇰HK_37|307KB/s|A004-260618 [35d9bf174b0c]
+  - 🇭🇰HK_43|438KB/s|A004-260618 [37039e1f681c]
+  - 🇭🇰HK_41|432KB/s|A004-260618 [39391bc63d99]
+  - 🇭🇰HK_63|416KB/s|A004-260618 [3953dcb5c53a]
+  - 🇭🇰HK_77|406KB/s|A004-260618 [3a66819c8d46]
+  - 🇭🇰HK_117|401KB/s|A004-260618 [3abceb565adf]
+  - 🇭🇰HK_124|370KB/s|M003-260806 [3b14ff524e92]
+  - 🇹🇼TW_16|383KB/s|A004-260618 [3bcea90ab7b1]
+  - 🇭🇰HK_55|441KB/s|M003-260806 [3e7645a35bbd]
+  - 🇭🇰HK_127|438KB/s|A004-260618 [3eb6ea473306]
+  - 🇸🇬SG_33|433KB/s|M003-260806 [3f242b3ed069]
+  - 🇭🇰HK_7|423KB/s|A004-260618 [419a43519059]
+  - 🇭🇰HK_118|425KB/s|A004-260618 [448944c4a458]
+  - 🇹🇼TW_2|413KB/s|A004-260618 [458650543d95]
+  - 🇭🇰HK_94|427KB/s|A004-260618 [465526552013]
+  - 🇭🇰HK_61|418KB/s|A004-260618 [46797daa5017]
+  - 🇹🇼TW_23|378KB/s|A004-260618 [4995872485a4]
+  - 🇭🇰HK_132|421KB/s|M003-260806 [4affacedaa79]
+  - 🇷🇴RO_18|486KB/s|M003-260806 [4bc6106a6640]
+  - 🇹🇼TW_6|385KB/s|A004-260618 [4f4c7734ac06]
+  - 🇹🇼TW_24|376KB/s|A004-260618 [4f9d395b10fc]
+  - 🇸🇬SG_25|416KB/s|A004-260618 [50e03991d09f]
+  - 🇭🇰HK_62|426KB/s|A004-260618 [51559cae1fd5]
+  - 🇭🇰HK_58|413KB/s|A004-260618 [51cd43fadfd4]
+  - 🇹🇼TW_13|386KB/s|A004-260618 [51f8a6dc3257]
+  - 🇭🇰HK_109|415KB/s|A004-260618 [52fcd7c30b6e]
+  - 🇭🇰HK_135|431KB/s|A004-260618 [540ef5e3ac54]
+  - 🇭🇰HK_1|410KB/s|A004-260618 [55bdff3eb3d5]
+  - 🇭🇰HK_115|398KB/s|A004-260618 [595cb423808b]
+  - 🇳🇱NL_195|303KB/s|M003-260806 [5bc30a577262]
+  - 🇹🇼TW_40|386KB/s|A004-260618 [5e48adc4ec07]
+  - 🇭🇰HK_10|426KB/s|A004-260618 [60e129fee61b]
+  - 🇭🇰HK_139|420KB/s|A004-260618 [61202d3c3f77]
+  - 🇭🇰HK_22|428KB/s|A004-260618 [61bd3856bb08]
+  - 🇭🇰HK_50|434KB/s|M003-260806 [61e33b5128af]
+  - 🇭🇰HK_67|425KB/s|A004-260618 [6337af3e1ba2]
+  - 🇹🇼TW_20|395KB/s|A004-260618 [648b71d7dc8e]
+  - 🇭🇰HK_15|419KB/s|A004-260618 [65835fe99b74]
+  - 🇭🇰HK_27|456KB/s|A004-260618 [65d9bdd0d147]
+  - 🇭🇰HK_138|402KB/s|A004-260618 [66ffcdc53f28]
+  - 🇭🇰HK_103|407KB/s|A004-260618 [67a32772ab69]
+  - 🇭🇰HK_26|439KB/s|A004-260618 [67cf660c0735]
+  - 🇭🇰HK_19|438KB/s|A004-260618 [69f8500c5cf2]
+  - 🇭🇰HK_88|440KB/s|A004-260618 [6bb08e206e21]
+  - 🇭🇰HK_70|428KB/s|A004-260618 [6cbfd620ce1a]
+  - 🇭🇰HK_42|426KB/s|A004-260618 [6d8af762bd74]
+  - 🇭🇰HK_33|429KB/s|M003-260806 [6ee52b41e200]
+  - 🇭🇰HK_66|421KB/s|A004-260618 [6f14da674b4a]
+  - 🇹🇼TW_18|407KB/s|A004-260618 [6fcc7eeb8f47]
+  - 🇭🇰HK_100|404KB/s|A004-260618 [710c9f5bd36f]
+  - 🇹🇼TW_14|386KB/s|A004-260618 [7467b4cd4290]
+  - 🇭🇰HK_44|418KB/s|A004-260618 [74a276b8789d]
+  - 🇭🇰HK_72|411KB/s|M003-260806 [752531a1d508]
+  - 🇭🇰HK_68|437KB/s|A004-260618 [77fc55c0ae46]
+  - 🇭🇰HK_8|409KB/s|A004-260618 [782bda9fb117]
+  - 🇹🇼TW_10|386KB/s|A004-260618 [7a11525aaa22]
+  - 🇭🇰HK_30|422KB/s|A004-260618 [7ac2e33507f1]
+  - 🇭🇰HK_73|452KB/s|M003-260806 [7f44b09b73fe]
+  - 🇸🇬SG_44|408KB/s|A004-260618 [8113f3b99cff]
+  - 🇹🇼TW_4|387KB/s|A004-260618 [813db2384c86]
+  - 🇭🇰HK_116|394KB/s|A004-260618 [84778c188c16]
+  - 🇫🇷FR_79|463KB/s|M003-260806 [8a03c0e4f920]
+  - 🇩🇪DE_387|527KB/s|M003-260806 [91fe22c5aab4]
+  - 🇭🇰HK_110|379KB/s|A004-260618 [920033f971cd]
+  - 🇳🇱NL_40|476KB/s|A001-260618 [922cdc357ae7]
+  - 🇭🇰HK_71|436KB/s|M003-260806 [9c1e6d1b9e0d]
+  - 🇹🇼TW_45|388KB/s|B004-260618 [9f8000bfcd5d]
+  - 🇫🇷FR_1|494KB/s|M003-260806 [a10543a9b706]
+  - 🇹🇼TW_21|397KB/s|A004-260618 [a1c4fa613355]
+  - 🇹🇼TW_15|389KB/s|A004-260618 [a52c808727ab]
+  - 🇹🇼TW_48|360KB/s|A004-260618 [a54b0bcb6c3c]
+  - 🇭🇰HK_89|363KB/s|M003-260806 [a74ea1efe85b]
+  - 🇭🇰HK_13|386KB/s|A004-260618 [ad1931cd267e]
+  - 🇹🇼TW_8|378KB/s|A004-260618 [ae6063e8a798]
+  - 🇭🇰HK_95|432KB/s|A004-260618 [aed316e9337b]
+  - 🇭🇰HK_130|440KB/s|A004-260618 [af22d528c01c]
+  - 🇹🇼TW_5|389KB/s|M003-260806 [b1a9719c06dc]
+  - 🇫🇷FR_82|471KB/s|B004-260618 [b1eda14184f1]
+  - 🇭🇰HK_11|359KB/s|M003-260806 [b3006ae7e9ec]
+  - 🇭🇰HK_6|434KB/s|M003-260806 [b73df6aeb667]
+  - 🇭🇰HK_28|331KB/s|A004-260618 [b95f1c1f9863]
+  - 🇹🇼TW_17|397KB/s|A004-260618 [bc1a78dd9ecd]
+  - 🇭🇰HK_96|388KB/s|M003-260806 [bc490944b18f]
+  - 🇹🇼TW_25|387KB/s|M003-260806 [bdfdf27395ae]
+  - 🇭🇰HK_23|446KB/s|A004-260618 [bf646b8946ae]
+  - 🇯🇵JP_53|305KB/s|A004-260618 [bffd640ead68]
+  - 🇭🇰HK_106|407KB/s|A004-260618 [c2775e4389ec]
+  - 🇭🇰HK_4|334KB/s|A004-260618 [c2c02c448bdf]
+  - 🇸🇬SG_13|485KB/s|A001-260618 [c4be878f670a]
+  - 🇹🇼TW_3|397KB/s|A004-260618 [c4d75c56e380]
+  - 🇹🇼TW_46|387KB/s|M003-260806 [c5cf08f1fcfc]
+  - 🇭🇰HK_9|392KB/s|A004-260618 [c62bf65ad9f2]
+  - 🇭🇰HK_80|431KB/s|A004-260618 [c70fa55db2e8]
+  - 🇭🇰HK_113|431KB/s|A004-260618 [c7b0361680db]
+  - 🇭🇰HK_120|439KB/s|B004-260618 [c7cdff0ce8c6]
+  - 🇭🇰HK_137|442KB/s|A004-260618 [c9090cbc738f]
+  - 🇭🇰HK_76|438KB/s|A004-260618 [ca26d4e5a3c4]
+  - 🇹🇼TW_51|397KB/s|A004-260618 [ca3fd839eadf]
+  - 🇭🇰HK_5|440KB/s|M003-260806 [cb158e5ec3d9]
+  - 🇭🇰HK_40|427KB/s|A004-260618 [cb79dd74eede]
+  - 🇹🇼TW_27|384KB/s|M003-260806 [d0346dd14534]
+  - 🇭🇰HK_121|403KB/s|B004-260618 [d05a07109c94]
+  - 🇭🇰HK_3|431KB/s|A004-260618 [d2d5384934ad]
+  - 🇭🇰HK_69|402KB/s|A004-260618 [d45b20642937]
+  - 🇹🇼TW_22|362KB/s|A004-260618 [d803eb900fe2]
+  - 🇭🇰HK_129|436KB/s|A004-260618 [dd42f65b1713]
+  - 🇹🇼TW_30|377KB/s|M003-260806 [e0e01836d2a2]
+  - 🇭🇰HK_12|413KB/s|A004-260618 [e1fef9ff8020]
+  - 🇭🇰HK_142|431KB/s|A004-260618 [e6fefb866b0f]
+  - 🇹🇼TW_34|385KB/s|B007-260618 [e703cf5c36bb]
+  - 🇭🇰HK_128|390KB/s|A004-260618 [e890415d1e9a]
+  - 🇭🇰HK_74|452KB/s|M003-260806 [ea5ea26827d7]
+  - 🇮🇱IL_2|368KB/s|A001-260618 [ec87b3b9cab1]
+  - 🇭🇰HK_24|430KB/s|A004-260618 [ecf4b36a1b6a]
+  - 🇹🇼TW_1|380KB/s|M003-260806 [ee8bcb56d6d6]
+  - 🇹🇼TW_38|377KB/s|A004-260618 [f07bbd9c886b]
+  - 🇨🇭CH_8|522KB/s|A004-260618 [f0839a8dc417]
+  - 🇭🇰HK_112|428KB/s|A004-260618 [f0f33fdd2a6b]
+  - 🇭🇰HK_134|432KB/s|A004-260618 [f2530e42e7a7]
+  - 🇹🇼TW_33|375KB/s|A004-260618 [f531d39f9c59]
+  - 🇫🇷FR_120|458KB/s|B004-260618 [f5f49eca0175]
+  - 🇭🇰HK_59|359KB/s|A004-260618 [f6f6b36777dc]
+  - 🇭🇰HK_64|401KB/s|A004-260618 [f81d318c19d4]
+  - 🇭🇰HK_45|431KB/s|M003-260806 [f8fbe8ed0f5b]
+  - 🇳🇱NL_118|461KB/s|M003-260806 [f9ec71e2b693]
+  - 🇭🇰HK_16|439KB/s|A004-260618 [fd1ac14385e1]
+  - 🇭🇰HK_53|411KB/s|M003-260806 [febef345eb68]
+  - 🇭🇰HK_48|436KB/s|M003-260806 [ff8a34143b68]
+- name: ♻️ 自动选择
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  lazy: true
+  interval: 180
+  timeout: 3000
+  tolerance: 200
+  proxies: &id001
+  - 🇺🇸_US_美国_IPV4 (6)
+  - 🇫🇷_FR_法国_IPV6
+  - 🇫🇷_FR_法国_IPV6 (2)
+  - 🇫🇷_FR_法国_IPV6 (3)
+  - 🇫🇷_FR_法国_IPV6 (4)
+  - 🇫🇷_FR_法国_IPV6 (5)
+  - 🇫🇷_FR_法国_IPV6 (6)
+  - 🇫🇷_FR_法国_IPV6 (7)
+  - 🇯🇵JP_22|829KB/s|A004-260618 [024b02e011a0]
+  - 🇯🇵JP_12|831KB/s|A004-260618 [04783567230b]
+  - 🇩🇪DE_28|580KB/s|A004-260618 [0b05aabe9543]
+  - 🇰🇷KR_26|601KB/s|B004-260618 [0b5a7c86d312]
+  - 🇺🇸US_779|2.7MB/s|M003-260806 [0d36b5aec7f4]
+  - 🇰🇷KR_27|596KB/s|B004-260618 [118404ad00db]
+  - 🇩🇪DE_30|612KB/s|A004-260618 [11e521e1f63c]
+  - 🇯🇵JP_74|815KB/s|A004-260618 [171541c5baf1]
+  - 🇯🇵JP_30|792KB/s|A004-260618 [1b2255918512]
+  - 🇰🇷KR_28|562KB/s|B004-260618 [1bb94dbbc24f]
+  - 🇩🇪DE_97|601KB/s|M003-260806 [1d92e3ab808e]
+  - 🇩🇪DE_13|569KB/s|M003-260806 [1fff910e93d1]
+  - 🇫🇮FI_1|551KB/s|B007-260618 [224dd7ea659e]
+  - 🇰🇷KR_10|653KB/s|A004-260618 [3050fb8c8268]
+  - 🇳🇱NL_56|598KB/s|M003-260806 [374069c4ea6a]
+  - 🇰🇷KR_9|648KB/s|A004-260618 [3918e56afad7]
+  - 🇯🇵JP_16|787KB/s|M003-260806 [3f90a910911d]
+  - 🇺🇸US_140|920KB/s|A004-260618 [44f2dcb68db6]
+  - 🇰🇷KR_12|669KB/s|A004-260618 [46ac75a75768]
+  - 🇰🇷KR_22|592KB/s|A004-260618 [47147296451d]
+  - 🇳🇱NL_89|529KB/s|M003-260806 [471b475fab0c]
+  - 🇯🇵JP_33|819KB/s|M003-260806 [4c01377bd068]
+  - 🇯🇵JP_63|788KB/s|A004-260618 [4c09f811834a]
+  - 🇯🇵JP_62|827KB/s|A004-260618 [4e864c99449c]
+  - 🇰🇷KR_25|596KB/s|A004-260618 [4fac14f8dca2]
+  - 🇺🇸US_22|901KB/s|A004-260618 [5065b13d13f8]
+  - 🇳🇱NL_59|570KB/s|A001-260618 [52c2a5965bdb]
+  - 🇩🇪DE_132|603KB/s|M003-260806 [5376ef97b13c]
+  - 🇰🇷KR_1|583KB/s|M003-260806 [540c4fee2340]
+  - 🇩🇪DE_11|598KB/s|M003-260806 [542fb928bb61]
+  - 🇸🇬SG_1|532KB/s|A004-260618 [54304560eba2]
+  - 🇳🇱NL_44|608KB/s|A001-260618 [54448850fd51]
+  - 🇰🇷KR_29|609KB/s|B004-260618 [56ab1c8cc375]
+  - 🇯🇵JP_39|830KB/s|A004-260618 [56f5250d905f]
+  - 🇳🇱NL_31|546KB/s|K001-260618 [57a746ddefe1]
+  - 🇺🇸US_21|1.4MB/s|M003-260806 [5b10639fa27c]
+  - 🇰🇷KR_24|552KB/s|A004-260618 [60192dc9bc4f]
+  - 🇩🇪DE_34|581KB/s|M003-260806 [61de1990f5a2]
+  - 🇩🇪DE_16|611KB/s|A004-260618 [62277441acbd]
+  - 🇳🇱NL_57|597KB/s|A001-260618 [6259eaa1715c]
+  - 🇩🇪DE_15|581KB/s|M003-260806 [68c78ee0309a]
+  - 🇩🇪DE_10|560KB/s|M003-260806 [6c157877e8f8]
+  - 🇰🇷KR_17|565KB/s|A004-260618 [6f6a3bf77554]
+  - 🇩🇪DE_9|607KB/s|M003-260806 [76719b88905e]
+  - 🇸🇬SG_5|534KB/s|M003-260806 [7794e4a6f5fa]
+  - 🇳🇱NL_71|547KB/s|A001-260618 [7a3115099da2]
+  - 🇩🇪DE_19|614KB/s|A004-260618 [7df0d041bc02]
+  - 🇯🇵JP_4|808KB/s|A004-260618 [82edaadef767]
+  - 🇳🇱NL_65|605KB/s|M003-260806 [834328c3e35b]
+  - 🇸🇬SG_4|554KB/s|M003-260806 [8553143f5ad5]
+  - 🇩🇪DE_25|586KB/s|M003-260806 [86cea40609bb]
+  - 🇯🇵JP_7|829KB/s|A004-260618 [8c1444fb985b]
+  - 🇺🇸US_107|2.5MB/s|A004-260618 [8de2e7e17e56]
+  - 🇰🇷KR_23|625KB/s|B004-260618 [93ef08880f72]
+  - 🇰🇷KR_16|678KB/s|M003-260806 [94b8a8fcfb4c]
+  - 🇸🇬SG_7|530KB/s|A004-260618 [97a75a6e7650]
+  - 🇸🇬SG_8|540KB/s|A004-260618 [9b0efb439137]
+  - 🇩🇪DE_133|589KB/s|M003-260806 [9c4bc1eb59c2]
+  - 🇯🇵JP_9|746KB/s|A004-260618 [9cabbf573f5d]
+  - 🇯🇵JP_29|703KB/s|A004-260618 [9d660f062952]
+  - 🇯🇵JP_28|822KB/s|M003-260806 [9f28a6c3ef85]
+  - 🇩🇪DE_39|570KB/s|A001-260618 [a3a2cd359142]
+  - 🇺🇸US_518|2.7MB/s|A004-260618 [a4120bc20477]
+  - 🇳🇱NL_74|611KB/s|B004-260618 [a67a75f373f1]
+  - 🇩🇪DE_33|564KB/s|M003-260806 [a67f6c980f88]
+  - 🇭🇰HK_2|535KB/s|M003-260806 [a8b5543c4582]
+  - 🇫🇷FR_9|626KB/s|M003-260806 [aa8c93cc87e1]
+  - 🇸🇬SG_6|534KB/s|A001-260618 [aea28355e6c2]
+  - 🇰🇷KR_7|517KB/s|A004-260618 [af3579b024c8]
+  - 🇩🇪DE_5|588KB/s|A004-260618 [b09a84026f54]
+  - 🇩🇪DE_14|609KB/s|B006-260618 [b0fa7f8afd03]
+  - 🇰🇷KR_30|610KB/s|B004-260618 [b209d36eb5d7]
+  - 🇯🇵JP_10|829KB/s|M003-260806 [b4d83bf0c0b7]
+  - 🇳🇱NL_66|607KB/s|M003-260806 [ba00cd851103]
+  - 🇺🇸US_59|1.4MB/s|A004-260618 [badca2551b38]
+  - 🇩🇪DE_52|614KB/s|M003-260806 [bc2e92fc73a6]
+  - 🇯🇵JP_38|780KB/s|A004-260618 [bfde01d6b57f]
+  - 🇯🇵JP_1|838KB/s|A004-260618 [c0806c797e80]
+  - 🇩🇪DE_24|576KB/s|M003-260806 [c1336d88b208]
+  - 🇯🇵JP_45|799KB/s|A004-260618 [c93bba95a5ca]
+  - 🇯🇵JP_19|785KB/s|A004-260618 [ca877d2bf190]
+  - 🇰🇷KR_8|634KB/s|M003-260806 [cb31b82c1656]
+  - 🇳🇱NL_60|586KB/s|A004-260618 [cc787a316f2a]
+  - 🇰🇷KR_18|597KB/s|A004-260618 [d2c6d8b842a3]
+  - 🇰🇷KR_34|532KB/s|A004-260618 [d5f4621ba03f]
+  - 🇯🇵JP_71|738KB/s|A004-260618 [daa9046c1eb0]
+  - 🇯🇵JP_24|798KB/s|M003-260806 [dc2987529b8c]
+  - 🇭🇰HK_1|542KB/s|B006-260618 [dda284cec5da]
+  - 🇩🇪DE_108|557KB/s|B007-260618 [ddbbb3018986]
+  - 🇩🇪DE_22|586KB/s|M003-260806 [ddeea1d686b3]
+  - 🇰🇷KR_2|593KB/s|A004-260618 [e0384dd57019]
+  - 🇩🇪DE_18|582KB/s|K001-260618 [e379d3370aa4]
+  - 🇩🇪DE_20|586KB/s|A004-260618 [e58c9461d305]
+  - 🇯🇵JP_48|790KB/s|A004-260618 [e8b4c26528c8]
+  - 🇩🇪DE_35|579KB/s|M003-260806 [ec8f4eabe5d6]
+  - 🇰🇷KR_11|567KB/s|A004-260618 [f3ef417a6acf]
+  - 🇩🇪DE_4|616KB/s|M003-260806 [f81e15641be8]
+  - 🇰🇷KR_5|557KB/s|A004-260618 [f93d03f31300]
+  - 🇳🇱NL_38|592KB/s|A004-260618 [fa0c58b3f335]
+  - 🇯🇵JP_40|821KB/s|A004-260618 [fbada8ab7b76]
+  - 🇯🇵JP_58|730KB/s|M003-260806 [fe92cddec19e]
+  - 🇰🇷KR_6|543KB/s|M003-260806 [0bf56bba541b]
+  - 🇩🇪DE_6|592KB/s|M003-260806 [0cc0abfa27c3]
+  - 🇯🇵JP_86|776KB/s|A004-260618 [123e86b72065]
+  - 🇦🇺AU_1|531KB/s|M003-260806 [12be51a11c7f]
+  - 🇯🇵JP_81|807KB/s|A004-260618 [2d80f26687f2]
+  - 🇯🇵JP_87|768KB/s|A004-260618 [33a78b13f6ee]
+  - 🇩🇪DE_50|557KB/s|M003-260806 [4211c8ab91ab]
+  - 🇯🇵JP_84|802KB/s|A004-260618 [4290bbf9a134]
+  - 🇺🇸US_1877|963KB/s|A004-260618 [528640898f5d]
+  - 🇯🇵JP_93|688KB/s|M003-260806 [747c8e8097e3]
+  - 🇯🇵JP_88|832KB/s|A004-260618 [9cd7c7a65b19]
+  - 🇩🇪DE_142|593KB/s|M003-260806 [a96a924ae448]
+  - 🇨🇭CH_2|517KB/s|M003-260806 [de611f4de80c]
+  - 🇯🇵JP_80|811KB/s|A004-260618 [ff718c4abe28]
+  - 🇭🇰HK_140|417KB/s|A004-260618 [001194d056a4]
+  - 🇭🇰HK_51|430KB/s|M003-260806 [00157acdedbe]
+  - 🇭🇰HK_81|402KB/s|A004-260618 [013cec64c460]
+  - 🇭🇰HK_85|424KB/s|M003-260806 [01de5f3e2e5d]
+  - 🇹🇼TW_12|373KB/s|A004-260618 [021cc6dd2b40]
+  - 🇹🇼TW_9|403KB/s|A004-260618 [062845624291]
+  - 🇹🇼TW_44|371KB/s|A004-260618 [072f5d227fc1]
+  - 🇭🇰HK_54|350KB/s|A004-260618 [0860d7709700]
+  - 🇫🇷FR_20|496KB/s|M003-260806 [0a8fc0ed736e]
+  - 🇱🇻LV_1|482KB/s|M003-260806 [0aaded7d7f57]
+  - 🇭🇰HK_36|447KB/s|M003-260806 [0b84590ad668]
+  - 🇭🇰HK_25|447KB/s|A004-260618 [0c47bf31dd3c]
+  - 🇹🇼TW_26|390KB/s|M003-260806 [0c5623f0889d]
+  - 🇭🇰HK_111|434KB/s|A004-260618 [0c573617e7a9]
+  - 🇭🇰HK_60|420KB/s|A004-260618 [0f606cdb5a57]
+  - 🇭🇰HK_17|425KB/s|A004-260618 [0fec9456f221]
+  - 🇯🇵JP_32|343KB/s|M003-260806 [126897f193a6]
+  - ❓Other_1|404KB/s|A004-260618 [12f0393b8f12]
+  - 🇹🇼TW_36|396KB/s|A004-260618 [13ede8f5c557]
+  - 🇭🇰HK_78|425KB/s|A004-260618 [1557b16c417b]
+  - 🇹🇼TW_41|406KB/s|A004-260618 [157631c439d6]
+  - 🇮🇹IT_42|531KB/s|M003-260806 [1cbdd620ab09]
+  - 🇯🇵JP_58|317KB/s|A004-260618 [1cc201e5a969]
+  - 🇫🇷FR_40|442KB/s|M003-260806 [1dade36b1b8c]
+  - 🇭🇰HK_31|438KB/s|B004-260618 [1fb8df5a4896]
+  - 🇹🇼TW_49|361KB/s|A004-260618 [20570b23fb56]
+  - 🇳🇱NL_170|459KB/s|M003-260806 [218c0d599044]
+  - 🇭🇰HK_114|418KB/s|A004-260618 [22b8931ddd12]
+  - 🇭🇰HK_21|437KB/s|A004-260618 [23df7a347298]
+  - 🇭🇰HK_133|414KB/s|A004-260618 [2421a214aa89]
+  - 🇸🇪SE_20|374KB/s|M003-260806 [2497ed0f696c]
+  - 🇭🇰HK_123|431KB/s|M003-260806 [253313669396]
+  - 🇭🇰HK_65|281KB/s|A004-260618 [2640ca11eece]
+  - 🇭🇰HK_52|414KB/s|M003-260806 [2669b0c6b264]
+  - 🇭🇰HK_131|426KB/s|M003-260806 [2a6e067247a1]
+  - 🇹🇼TW_11|392KB/s|A004-260618 [2bba6a9fa1cf]
+  - 🇭🇰HK_93|417KB/s|A004-260618 [2bd75340fe3e]
+  - 🇭🇰HK_46|436KB/s|M003-260806 [2c8208f2b21f]
+  - 🇭🇰HK_126|417KB/s|M003-260806 [2ca39693707e]
+  - 🇭🇰HK_35|433KB/s|M003-260806 [2d5b699bed27]
+  - 🇭🇰HK_136|326KB/s|A004-260618 [2d81f6765d28]
+  - 🇭🇰HK_108|406KB/s|A004-260618 [2dc51bfe8058]
+  - 🇫🇷FR_81|473KB/s|M003-260806 [2f6d6a340e36]
+  - 🇭🇰HK_2|401KB/s|A004-260618 [2fca5cb384f6]
+  - 🇭🇰HK_29|432KB/s|A004-260618 [2fe171e3d4c8]
+  - 🇭🇰HK_104|422KB/s|A004-260618 [303a8822f8ae]
+  - 🇭🇰HK_38|445KB/s|A004-260618 [30bce564e6fc]
+  - 🇭🇰HK_87|429KB/s|M003-260806 [3499f30e3f4d]
+  - 🇭🇰HK_56|428KB/s|M003-260806 [350ecc2eb0df]
+  - 🇯🇵JP_71|316KB/s|M003-260806 [3514d182b9c7]
+  - 🇭🇰HK_34|446KB/s|M003-260806 [357b24c8f489]
+  - 🇭🇰HK_37|307KB/s|A004-260618 [35d9bf174b0c]
+  - 🇭🇰HK_43|438KB/s|A004-260618 [37039e1f681c]
+  - 🇭🇰HK_41|432KB/s|A004-260618 [39391bc63d99]
+  - 🇭🇰HK_63|416KB/s|A004-260618 [3953dcb5c53a]
+  - 🇭🇰HK_77|406KB/s|A004-260618 [3a66819c8d46]
+  - 🇭🇰HK_117|401KB/s|A004-260618 [3abceb565adf]
+  - 🇭🇰HK_124|370KB/s|M003-260806 [3b14ff524e92]
+  - 🇹🇼TW_16|383KB/s|A004-260618 [3bcea90ab7b1]
+  - 🇭🇰HK_55|441KB/s|M003-260806 [3e7645a35bbd]
+  - 🇭🇰HK_127|438KB/s|A004-260618 [3eb6ea473306]
+  - 🇸🇬SG_33|433KB/s|M003-260806 [3f242b3ed069]
+  - 🇭🇰HK_7|423KB/s|A004-260618 [419a43519059]
+  - 🇭🇰HK_118|425KB/s|A004-260618 [448944c4a458]
+  - 🇹🇼TW_2|413KB/s|A004-260618 [458650543d95]
+  - 🇭🇰HK_94|427KB/s|A004-260618 [465526552013]
+  - 🇭🇰HK_61|418KB/s|A004-260618 [46797daa5017]
+  - 🇹🇼TW_23|378KB/s|A004-260618 [4995872485a4]
+  - 🇭🇰HK_132|421KB/s|M003-260806 [4affacedaa79]
+  - 🇷🇴RO_18|486KB/s|M003-260806 [4bc6106a6640]
+  - 🇹🇼TW_6|385KB/s|A004-260618 [4f4c7734ac06]
+  - 🇹🇼TW_24|376KB/s|A004-260618 [4f9d395b10fc]
+  - 🇸🇬SG_25|416KB/s|A004-260618 [50e03991d09f]
+  - 🇭🇰HK_62|426KB/s|A004-260618 [51559cae1fd5]
+  - 🇭🇰HK_58|413KB/s|A004-260618 [51cd43fadfd4]
+  - 🇹🇼TW_13|386KB/s|A004-260618 [51f8a6dc3257]
+  - 🇭🇰HK_109|415KB/s|A004-260618 [52fcd7c30b6e]
+  - 🇭🇰HK_135|431KB/s|A004-260618 [540ef5e3ac54]
+  - 🇭🇰HK_1|410KB/s|A004-260618 [55bdff3eb3d5]
+  - 🇭🇰HK_115|398KB/s|A004-260618 [595cb423808b]
+  - 🇳🇱NL_195|303KB/s|M003-260806 [5bc30a577262]
+  - 🇹🇼TW_40|386KB/s|A004-260618 [5e48adc4ec07]
+  - 🇭🇰HK_10|426KB/s|A004-260618 [60e129fee61b]
+  - 🇭🇰HK_139|420KB/s|A004-260618 [61202d3c3f77]
+  - 🇭🇰HK_22|428KB/s|A004-260618 [61bd3856bb08]
+  - 🇭🇰HK_50|434KB/s|M003-260806 [61e33b5128af]
+  - 🇭🇰HK_67|425KB/s|A004-260618 [6337af3e1ba2]
+  - 🇹🇼TW_20|395KB/s|A004-260618 [648b71d7dc8e]
+  - 🇭🇰HK_15|419KB/s|A004-260618 [65835fe99b74]
+  - 🇭🇰HK_27|456KB/s|A004-260618 [65d9bdd0d147]
+  - 🇭🇰HK_138|402KB/s|A004-260618 [66ffcdc53f28]
+  - 🇭🇰HK_103|407KB/s|A004-260618 [67a32772ab69]
+  - 🇭🇰HK_26|439KB/s|A004-260618 [67cf660c0735]
+  - 🇭🇰HK_19|438KB/s|A004-260618 [69f8500c5cf2]
+  - 🇭🇰HK_88|440KB/s|A004-260618 [6bb08e206e21]
+  - 🇭🇰HK_70|428KB/s|A004-260618 [6cbfd620ce1a]
+  - 🇭🇰HK_42|426KB/s|A004-260618 [6d8af762bd74]
+  - 🇭🇰HK_33|429KB/s|M003-260806 [6ee52b41e200]
+  - 🇭🇰HK_66|421KB/s|A004-260618 [6f14da674b4a]
+  - 🇹🇼TW_18|407KB/s|A004-260618 [6fcc7eeb8f47]
+  - 🇭🇰HK_100|404KB/s|A004-260618 [710c9f5bd36f]
+  - 🇹🇼TW_14|386KB/s|A004-260618 [7467b4cd4290]
+  - 🇭🇰HK_44|418KB/s|A004-260618 [74a276b8789d]
+  - 🇭🇰HK_72|411KB/s|M003-260806 [752531a1d508]
+  - 🇭🇰HK_68|437KB/s|A004-260618 [77fc55c0ae46]
+  - 🇭🇰HK_8|409KB/s|A004-260618 [782bda9fb117]
+  - 🇹🇼TW_10|386KB/s|A004-260618 [7a11525aaa22]
+  - 🇭🇰HK_30|422KB/s|A004-260618 [7ac2e33507f1]
+  - 🇭🇰HK_73|452KB/s|M003-260806 [7f44b09b73fe]
+  - 🇸🇬SG_44|408KB/s|A004-260618 [8113f3b99cff]
+  - 🇹🇼TW_4|387KB/s|A004-260618 [813db2384c86]
+  - 🇭🇰HK_116|394KB/s|A004-260618 [84778c188c16]
+  - 🇫🇷FR_79|463KB/s|M003-260806 [8a03c0e4f920]
+  - 🇩🇪DE_387|527KB/s|M003-260806 [91fe22c5aab4]
+  - 🇭🇰HK_110|379KB/s|A004-260618 [920033f971cd]
+  - 🇳🇱NL_40|476KB/s|A001-260618 [922cdc357ae7]
+  - 🇭🇰HK_71|436KB/s|M003-260806 [9c1e6d1b9e0d]
+  - 🇹🇼TW_45|388KB/s|B004-260618 [9f8000bfcd5d]
+  - 🇫🇷FR_1|494KB/s|M003-260806 [a10543a9b706]
+  - 🇹🇼TW_21|397KB/s|A004-260618 [a1c4fa613355]
+  - 🇹🇼TW_15|389KB/s|A004-260618 [a52c808727ab]
+  - 🇹🇼TW_48|360KB/s|A004-260618 [a54b0bcb6c3c]
+  - 🇭🇰HK_89|363KB/s|M003-260806 [a74ea1efe85b]
+  - 🇭🇰HK_13|386KB/s|A004-260618 [ad1931cd267e]
+  - 🇹🇼TW_8|378KB/s|A004-260618 [ae6063e8a798]
+  - 🇭🇰HK_95|432KB/s|A004-260618 [aed316e9337b]
+  - 🇭🇰HK_130|440KB/s|A004-260618 [af22d528c01c]
+  - 🇹🇼TW_5|389KB/s|M003-260806 [b1a9719c06dc]
+  - 🇫🇷FR_82|471KB/s|B004-260618 [b1eda14184f1]
+  - 🇭🇰HK_11|359KB/s|M003-260806 [b3006ae7e9ec]
+  - 🇭🇰HK_6|434KB/s|M003-260806 [b73df6aeb667]
+  - 🇭🇰HK_28|331KB/s|A004-260618 [b95f1c1f9863]
+  - 🇹🇼TW_17|397KB/s|A004-260618 [bc1a78dd9ecd]
+  - 🇭🇰HK_96|388KB/s|M003-260806 [bc490944b18f]
+  - 🇹🇼TW_25|387KB/s|M003-260806 [bdfdf27395ae]
+  - 🇭🇰HK_23|446KB/s|A004-260618 [bf646b8946ae]
+  - 🇯🇵JP_53|305KB/s|A004-260618 [bffd640ead68]
+  - 🇭🇰HK_106|407KB/s|A004-260618 [c2775e4389ec]
+  - 🇭🇰HK_4|334KB/s|A004-260618 [c2c02c448bdf]
+  - 🇸🇬SG_13|485KB/s|A001-260618 [c4be878f670a]
+  - 🇹🇼TW_3|397KB/s|A004-260618 [c4d75c56e380]
+  - 🇹🇼TW_46|387KB/s|M003-260806 [c5cf08f1fcfc]
+  - 🇭🇰HK_9|392KB/s|A004-260618 [c62bf65ad9f2]
+  - 🇭🇰HK_80|431KB/s|A004-260618 [c70fa55db2e8]
+  - 🇭🇰HK_113|431KB/s|A004-260618 [c7b0361680db]
+  - 🇭🇰HK_120|439KB/s|B004-260618 [c7cdff0ce8c6]
+  - 🇭🇰HK_137|442KB/s|A004-260618 [c9090cbc738f]
+  - 🇭🇰HK_76|438KB/s|A004-260618 [ca26d4e5a3c4]
+  - 🇹🇼TW_51|397KB/s|A004-260618 [ca3fd839eadf]
+  - 🇭🇰HK_5|440KB/s|M003-260806 [cb158e5ec3d9]
+  - 🇭🇰HK_40|427KB/s|A004-260618 [cb79dd74eede]
+  - 🇹🇼TW_27|384KB/s|M003-260806 [d0346dd14534]
+  - 🇭🇰HK_121|403KB/s|B004-260618 [d05a07109c94]
+  - 🇭🇰HK_3|431KB/s|A004-260618 [d2d5384934ad]
+  - 🇭🇰HK_69|402KB/s|A004-260618 [d45b20642937]
+  - 🇹🇼TW_22|362KB/s|A004-260618 [d803eb900fe2]
+  - 🇭🇰HK_129|436KB/s|A004-260618 [dd42f65b1713]
+  - 🇹🇼TW_30|377KB/s|M003-260806 [e0e01836d2a2]
+  - 🇭🇰HK_12|413KB/s|A004-260618 [e1fef9ff8020]
+  - 🇭🇰HK_142|431KB/s|A004-260618 [e6fefb866b0f]
+  - 🇹🇼TW_34|385KB/s|B007-260618 [e703cf5c36bb]
+  - 🇭🇰HK_128|390KB/s|A004-260618 [e890415d1e9a]
+  - 🇭🇰HK_74|452KB/s|M003-260806 [ea5ea26827d7]
+  - 🇮🇱IL_2|368KB/s|A001-260618 [ec87b3b9cab1]
+  - 🇭🇰HK_24|430KB/s|A004-260618 [ecf4b36a1b6a]
+  - 🇹🇼TW_1|380KB/s|M003-260806 [ee8bcb56d6d6]
+  - 🇹🇼TW_38|377KB/s|A004-260618 [f07bbd9c886b]
+  - 🇨🇭CH_8|522KB/s|A004-260618 [f0839a8dc417]
+  - 🇭🇰HK_112|428KB/s|A004-260618 [f0f33fdd2a6b]
+  - 🇭🇰HK_134|432KB/s|A004-260618 [f2530e42e7a7]
+  - 🇹🇼TW_33|375KB/s|A004-260618 [f531d39f9c59]
+  - 🇫🇷FR_120|458KB/s|B004-260618 [f5f49eca0175]
+  - 🇭🇰HK_59|359KB/s|A004-260618 [f6f6b36777dc]
+  - 🇭🇰HK_64|401KB/s|A004-260618 [f81d318c19d4]
+  - 🇭🇰HK_45|431KB/s|M003-260806 [f8fbe8ed0f5b]
+  - 🇳🇱NL_118|461KB/s|M003-260806 [f9ec71e2b693]
+  - 🇭🇰HK_16|439KB/s|A004-260618 [fd1ac14385e1]
+  - 🇭🇰HK_53|411KB/s|M003-260806 [febef345eb68]
+  - 🇭🇰HK_48|436KB/s|M003-260806 [ff8a34143b68]
+- name: 🚑 故障转移
+  type: fallback
+  url: https://cp.cloudflare.com/generate_204
+  lazy: true
+  interval: 180
+  timeout: 3000
+  tolerance: 200
+  proxies: *id001
+- name: 🎯 全局直连
+  type: select
+  proxies:
+  - DIRECT
+  - 🚀 节点选择
+  - ♻️ 自动选择
+  - 🚑 故障转移
+- name: 🐟 漏网之鱼
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - ♻️ 自动选择
+  - 🚑 故障转移
+  - DIRECT
+proxies:
+- name: 🇺🇸_US_美国_IPV4 (6)
+  server: 132.145.137.155
+  port: 51000
+  type: hysteria2
+  password: fa7b6d8d-ace2-4721-ada4-520dec6d21b4
+  udp: true
+  sni: cn.cremedelamer.com
+  skip-cert-verify: true
+- name: 🇫🇷_FR_法国_IPV6
+  server: 2001:bc8:32d7:17b::6
+  port: 22000
+  type: hysteria2
+  password: dongtaiwang.com
+  udp: true
+  sni: www.microsoft.com
+  skip-cert-verify: true
+- name: 🇫🇷_FR_法国_IPV6 (2)
+  server: 2001:bc8:32d7:17b::5
+  port: 22000
+  type: hysteria2
+  password: dongtaiwang.com
+  udp: true
+  sni: www.microsoft.com
+  skip-cert-verify: true
+- name: 🇫🇷_FR_法国_IPV6 (3)
+  server: 2001:bc8:32d7:17b::11
+  port: 22000
+  type: hysteria2
+  password: dongtaiwang.com
+  udp: true
+  sni: www.microsoft.com
+  skip-cert-verify: true
+- name: 🇫🇷_FR_法国_IPV6 (4)
+  server: 2001:bc8:32d7:17b::13
+  port: 22000
+  type: hysteria2
+  password: dongtaiwang.com
+  udp: true
+  sni: www.microsoft.com
+  skip-cert-verify: true
+- name: 🇫🇷_FR_法国_IPV6 (5)
+  server: 2001:bc8:32d7:17b::4
+  port: 22000
+  type: hysteria2
+  password: dongtaiwang.com
+  udp: true
+  sni: www.microsoft.com
+  skip-cert-verify: true
+- name: 🇫🇷_FR_法国_IPV6 (6)
+  server: 2001:bc8:32d7:17b::12
+  port: 22000
+  type: hysteria2
+  password: dongtaiwang.com
+  udp: true
+  sni: www.microsoft.com
+  skip-cert-verify: true
+- name: 🇫🇷_FR_法国_IPV6 (7)
+  server: 2001:bc8:32d7:17b::14
+  port: 22000
+  type: hysteria2
+  password: dongtaiwang.com
+  udp: true
+  sni: www.microsoft.com
+  skip-cert-verify: true
+- name: 🇯🇵JP_22|829KB/s|A004-260618 [024b02e011a0]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: bing.com,jp
+  skip-cert-verify: true
+- name: 🇯🇵JP_12|831KB/s|A004-260618 [04783567230b]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: bing.com,jp,jp
+  skip-cert-verify: true
+- name: 🇩🇪DE_28|580KB/s|A004-260618 [0b05aabe9543]
+  server: 128.254.186.82
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: 🇰🇷KR_26|601KB/s|B004-260618 [0b5a7c86d312]
+  server: 152-69-231-175.liao.kdns.fr
+  port: 50160
+  type: hysteria2
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  udp: true
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: 🇺🇸US_779|2.7MB/s|M003-260806 [0d36b5aec7f4]
+  server: 129.153.220.80
+  port: 443
+  type: hysteria2
+  password: a1af96a453698e684a4837a5112cb1b2
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇰🇷KR_27|596KB/s|B004-260618 [118404ad00db]
+  server: 152.69.231.175
+  port: 50160
+  type: hysteria2
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  udp: true
+  sni: off,kr
+  skip-cert-verify: true
+- name: 🇩🇪DE_30|612KB/s|A004-260618 [11e521e1f63c]
+  server: 128.254.186.163
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: mother-earth.fyi#
+  skip-cert-verify: true
+- name: 🇯🇵JP_74|815KB/s|A004-260618 [171541c5baf1]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: 129.225.181.46%2cjp%2cjp
+  skip-cert-verify: true
+- name: 🇯🇵JP_30|792KB/s|A004-260618 [1b2255918512]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: bing.com%2cjp
+  skip-cert-verify: true
+- name: 🇰🇷KR_28|562KB/s|B004-260618 [1bb94dbbc24f]
+  server: 152.69.231.175
+  port: 50160
+  type: hysteria2
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  udp: true
+  sni: 152-69-231-175.liao.kdns.fr
+  skip-cert-verify: true
+- name: 🇩🇪DE_97|601KB/s|M003-260806 [1d92e3ab808e]
+  server: 187.7.206.116
+  port: 8444
+  type: hysteria2
+  password: fuONZkOyTqFgecj0pfrlpP12
+  udp: true
+  sni: app.cdninkerov.ru
+- name: 🇩🇪DE_13|569KB/s|M003-260806 [1fff910e93d1]
+  server: 128.254.186.213
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: mother-earth.fyi#
+  skip-cert-verify: true
+- name: 🇫🇮FI_1|551KB/s|B007-260618 [224dd7ea659e]
+  server: 95.216.27.15
+  port: 8444
+  type: hysteria2
+  password: capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO
+  udp: true
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: RdUhzis2KPCYxV3y
+- name: 🇰🇷KR_10|653KB/s|A004-260618 [3050fb8c8268]
+  server: 132.226.226.189
+  port: 50160
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  udp: true
+  sni: www.bing.com,kr
+  skip-cert-verify: true
+- name: 🇳🇱NL_56|598KB/s|M003-260806 [374069c4ea6a]
+  server: 146.103.102.187
+  port: 443
+  type: hysteria2
+  password: 9acefc01-f649-42f8-a09e-9d62414f140b
+  udp: true
+  sni: docs.blog-forme.ru
+- name: 🇰🇷KR_9|648KB/s|A004-260618 [3918e56afad7]
+  server: 152.67.200.82
+  port: 50160
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  udp: true
+  sni: 152-67-200-82.liao.kdns.fr
+  skip-cert-verify: true
+- name: 🇯🇵JP_16|787KB/s|M003-260806 [3f90a910911d]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: bing.com
+  skip-cert-verify: true
+- name: 🇺🇸US_140|920KB/s|A004-260618 [44f2dcb68db6]
+  server: 3.16.50.88
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: vpn-us-004.fastervpn.world
+  skip-cert-verify: true
+- name: 🇰🇷KR_12|669KB/s|A004-260618 [46ac75a75768]
+  server: 152.67.200.82
+  port: 50160
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  udp: true
+  sni: vk.com
+  skip-cert-verify: true
+- name: 🇰🇷KR_22|592KB/s|A004-260618 [47147296451d]
+  server: 132.226.226.189
+  port: 50160
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  udp: true
+  sni: www.bing.com,kr,kr
+  skip-cert-verify: true
+- name: 🇳🇱NL_89|529KB/s|M003-260806 [471b475fab0c]
+  server: 31.58.118.183
+  port: 443
+  type: hysteria2
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  udp: true
+  sni: dc1.evilnet.lat,nl
+  skip-cert-verify: true
+- name: 🇯🇵JP_33|819KB/s|M003-260806 [4c01377bd068]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: off%2cjp
+  skip-cert-verify: true
+- name: 🇯🇵JP_63|788KB/s|A004-260618 [4c09f811834a]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: off%2cjp%2cjp
+  skip-cert-verify: true
+- name: 🇯🇵JP_62|827KB/s|A004-260618 [4e864c99449c]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: bing.com%2cjp%2cjp
+  skip-cert-verify: true
+- name: 🇰🇷KR_25|596KB/s|A004-260618 [4fac14f8dca2]
+  server: 132.226.226.189
+  port: 50160
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  udp: true
+  sni: 132.226.226.189%2ckr%2ckr
+  skip-cert-verify: true
+- name: 🇺🇸US_22|901KB/s|A004-260618 [5065b13d13f8]
+  server: 3.16.50.88
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: 3.16.50.88
+  skip-cert-verify: true
+- name: 🇳🇱NL_59|570KB/s|A001-260618 [52c2a5965bdb]
+  server: 217.60.94.247
+  port: 443
+  type: hysteria2
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  udp: true
+  sni: dc1.evilnet.lat
+- name: 🇩🇪DE_132|603KB/s|M003-260806 [5376ef97b13c]
+  server: 128.254.186.222
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: mother-earth.fyi
+  skip-cert-verify: true
+- name: 🇰🇷KR_1|583KB/s|M003-260806 [540c4fee2340]
+  server: 152.67.200.82
+  port: 50160
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  udp: true
+  sni: whatsapp.com
+  skip-cert-verify: true
+- name: 🇩🇪DE_11|598KB/s|M003-260806 [542fb928bb61]
+  server: 128.254.186.82
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: 128.254.186.82
+  skip-cert-verify: true
+- name: 🇸🇬SG_1|532KB/s|A004-260618 [54304560eba2]
+  server: 138.2.73.238
+  port: 50160
+  type: hysteria2
+  password: f87376e17da040ed04c9665ce8972930
+  udp: true
+  sni: 138.2.73.238
+  skip-cert-verify: true
+- name: 🇳🇱NL_44|608KB/s|A001-260618 [54448850fd51]
+  server: 50.7.38.243
+  port: 443
+  type: hysteria2
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  udp: true
+  sni: promo.betust.net
+- name: 🇰🇷KR_29|609KB/s|B004-260618 [56ab1c8cc375]
+  server: 152.69.231.175
+  port: 50160
+  type: hysteria2
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  udp: true
+  sni: 152.69.231.175,kr
+  skip-cert-verify: true
+- name: 🇯🇵JP_39|830KB/s|A004-260618 [56f5250d905f]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: 129.225.181.46%2cjp
+  skip-cert-verify: true
+- name: 🇳🇱NL_31|546KB/s|K001-260618 [57a746ddefe1]
+  server: dc1.evilnet.lat
+  port: 443
+  type: hysteria2
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  udp: true
+  sni: 127.0.0.1
+- name: 🇺🇸US_21|1.4MB/s|M003-260806 [5b10639fa27c]
+  server: 198.247.124.187
+  port: 23456
+  type: hysteria2
+  password: dongtaiwang.com
+  udp: true
+  sni: 198.247.124.187
+  skip-cert-verify: true
+- name: 🇰🇷KR_24|552KB/s|A004-260618 [60192dc9bc4f]
+  server: 132.226.226.189
+  port: 50160
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  udp: true
+  sni: 132.226.226.189,kr,kr,kr
+  skip-cert-verify: true
+- name: 🇩🇪DE_34|581KB/s|M003-260806 [61de1990f5a2]
+  server: 128.254.186.190
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: mother-earth.fyi
+  skip-cert-verify: true
+- name: 🇩🇪DE_16|611KB/s|A004-260618 [62277441acbd]
+  server: 128.254.186.38
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: 128.254.186.38
+  skip-cert-verify: true
+- name: 🇳🇱NL_57|597KB/s|A001-260618 [6259eaa1715c]
+  server: dc1.evilnet.lat
+  port: 443
+  type: hysteria2
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  udp: true
+  sni: dc1.evilnet.lat
+- name: 🇩🇪DE_15|581KB/s|M003-260806 [68c78ee0309a]
+  server: 128.254.186.163
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: mother-earth.fyi%23
+  skip-cert-verify: true
+- name: 🇩🇪DE_10|560KB/s|M003-260806 [6c157877e8f8]
+  server: 128.254.186.82
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: uk-tube-01.stre4m.net
+  skip-cert-verify: true
+- name: 🇰🇷KR_17|565KB/s|A004-260618 [6f6a3bf77554]
+  server: 132.226.226.189
+  port: 50160
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  udp: true
+  sni: 132.226.226.189%2ckr
+  skip-cert-verify: true
+- name: 🇩🇪DE_9|607KB/s|M003-260806 [76719b88905e]
+  server: 128.254.186.163
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: 128.254.186.163
+  skip-cert-verify: true
+- name: 🇸🇬SG_5|534KB/s|M003-260806 [7794e4a6f5fa]
+  server: 138.2.73.238
+  port: 50160
+  type: hysteria2
+  password: f87376e17da040ed04c9665ce8972930
+  udp: true
+  sni: www.bing.com,sg
+  skip-cert-verify: true
+- name: 🇳🇱NL_71|547KB/s|A001-260618 [7a3115099da2]
+  server: 31.58.118.183
+  port: 443
+  type: hysteria2
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  udp: true
+  sni: dc1.evilnet.lat
+- name: 🇩🇪DE_19|614KB/s|A004-260618 [7df0d041bc02]
+  server: uk-tube-01.stre4m.net
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: 🇯🇵JP_4|808KB/s|A004-260618 [82edaadef767]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: off%2525252cjp
+  skip-cert-verify: true
+- name: 🇳🇱NL_65|605KB/s|M003-260806 [834328c3e35b]
+  server: promo.betust.net
+  port: 443
+  type: hysteria2
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  udp: true
+  sni: 127.0.0.1
+- name: 🇸🇬SG_4|554KB/s|M003-260806 [8553143f5ad5]
+  server: 138.2.73.238
+  port: 50160
+  type: hysteria2
+  password: f87376e17da040ed04c9665ce8972930
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇩🇪DE_25|586KB/s|M003-260806 [86cea40609bb]
+  server: 128.254.186.80
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: uk-tube-01.stre4m.net
+  skip-cert-verify: true
+- name: 🇯🇵JP_7|829KB/s|A004-260618 [8c1444fb985b]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: off,jp,jp
+  skip-cert-verify: true
+- name: 🇺🇸US_107|2.5MB/s|A004-260618 [8de2e7e17e56]
+  server: 129.153.202.120
+  port: 443
+  type: hysteria2
+  password: 7afc60e328294e377a62701d4678e4d0
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇰🇷KR_23|625KB/s|B004-260618 [93ef08880f72]
+  server: 152-69-231-175.liao.kdns.fr
+  port: 50160
+  type: hysteria2
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  udp: true
+  sni: 152-69-231-175.liao.kdns.fr
+  skip-cert-verify: true
+- name: 🇰🇷KR_16|678KB/s|M003-260806 [94b8a8fcfb4c]
+  server: 132.226.226.189
+  port: 50160
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  udp: true
+  sni: 132.226.226.189,kr
+  skip-cert-verify: true
+- name: 🇸🇬SG_7|530KB/s|A004-260618 [97a75a6e7650]
+  server: 138.2.73.238
+  port: 50160
+  type: hysteria2
+  password: f87376e17da040ed04c9665ce8972930
+  udp: true
+  sni: www.bing.com%2csg
+  skip-cert-verify: true
+- name: 🇸🇬SG_8|540KB/s|A004-260618 [9b0efb439137]
+  server: 138.2.73.238
+  port: 50160
+  type: hysteria2
+  password: f87376e17da040ed04c9665ce8972930
+  udp: true
+  sni: 138.2.73.238,sg
+  skip-cert-verify: true
+- name: 🇩🇪DE_133|589KB/s|M003-260806 [9c4bc1eb59c2]
+  server: uk-tube-01.stre4m.net
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: mother-earth.fyi
+  skip-cert-verify: true
+- name: 🇯🇵JP_9|746KB/s|A004-260618 [9cabbf573f5d]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: bing.com%25252cjp
+  skip-cert-verify: true
+- name: 🇯🇵JP_29|703KB/s|A004-260618 [9d660f062952]
+  server: 185.184.223.135
+  port: 443
+  type: hysteria2
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
+  udp: true
+  sni: bing.com
+  skip-cert-verify: true
+- name: 🇯🇵JP_28|822KB/s|M003-260806 [9f28a6c3ef85]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: off,jp
+  skip-cert-verify: true
+- name: 🇩🇪DE_39|570KB/s|A001-260618 [a3a2cd359142]
+  server: 128.254.186.163
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: mother-earth.fyi
+  skip-cert-verify: true
+- name: 🇺🇸US_518|2.7MB/s|A004-260618 [a4120bc20477]
+  server: 129.146.93.145
+  port: 443
+  type: hysteria2
+  password: 2621ab20b7e37eedec887eb440063566
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇳🇱NL_74|611KB/s|B004-260618 [a67a75f373f1]
+  server: 171.22.183.158
+  port: 42848
+  type: hysteria2
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  udp: true
+  sni: 171.22.183.158
+- name: 🇩🇪DE_33|564KB/s|M003-260806 [a67f6c980f88]
+  server: 128.254.186.146
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: 🇭🇰HK_2|535KB/s|M003-260806 [a8b5543c4582]
+  server: 152.32.254.68
+  port: 5010
+  type: hysteria2
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  udp: true
+  sni: 127.0.0.1
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+- name: 🇫🇷FR_9|626KB/s|M003-260806 [aa8c93cc87e1]
+  server: 62.210.124.146
+  port: 22000
+  type: hysteria2
+  password: dongtaiwang.com
+  udp: true
+  sni: www.microsoft.com
+  skip-cert-verify: true
+- name: 🇸🇬SG_6|534KB/s|A001-260618 [aea28355e6c2]
+  server: 66.42.62.253
+  port: 443
+  type: hysteria2
+  password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
+  udp: true
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
+- name: 🇰🇷KR_7|517KB/s|A004-260618 [af3579b024c8]
+  server: 132.226.226.189
+  port: 50160
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  udp: true
+  sni: www.bing.com%2ckr
+  skip-cert-verify: true
+- name: 🇩🇪DE_5|588KB/s|A004-260618 [b09a84026f54]
+  server: 128.254.186.213
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: mother-earth.fyi%23
+  skip-cert-verify: true
+- name: 🇩🇪DE_14|609KB/s|B006-260618 [b0fa7f8afd03]
+  server: 128.254.186.38
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: mother-earth.fyi
+  skip-cert-verify: true
+- name: 🇰🇷KR_30|610KB/s|B004-260618 [b209d36eb5d7]
+  server: 152.69.231.175
+  port: 50160
+  type: hysteria2
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  udp: true
+  sni: 152.69.231.175
+  skip-cert-verify: true
+- name: 🇯🇵JP_10|829KB/s|M003-260806 [b4d83bf0c0b7]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: off%252cjp
+  skip-cert-verify: true
+- name: 🇳🇱NL_66|607KB/s|M003-260806 [ba00cd851103]
+  server: promo.betust.net
+  port: 443
+  type: hysteria2
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  udp: true
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: 🇺🇸US_59|1.4MB/s|A004-260618 [badca2551b38]
+  server: 198.247.124.187
+  port: 23456
+  type: hysteria2
+  password: dongtaiwang.com
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇩🇪DE_52|614KB/s|M003-260806 [bc2e92fc73a6]
+  server: 128.254.186.82
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: 127.0.0.1#%f0%9f%93%b212@oneclickvpnkeysss://ywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0@79.127.184.75:19999
+  skip-cert-verify: true
+- name: 🇯🇵JP_38|780KB/s|A004-260618 [bfde01d6b57f]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: 129.225.181.46,jp,jp
+  skip-cert-verify: true
+- name: 🇯🇵JP_1|838KB/s|A004-260618 [c0806c797e80]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: off%25252cjp
+  skip-cert-verify: true
+- name: 🇩🇪DE_24|576KB/s|M003-260806 [c1336d88b208]
+  server: 128.254.186.38
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: 🇯🇵JP_45|799KB/s|A004-260618 [c93bba95a5ca]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: 129.225.181.46,jp
+  skip-cert-verify: true
+- name: 🇯🇵JP_19|785KB/s|A004-260618 [ca877d2bf190]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: 129.225.181.46
+  skip-cert-verify: true
+- name: 🇰🇷KR_8|634KB/s|M003-260806 [cb31b82c1656]
+  server: 152.67.200.82
+  port: 50160
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇳🇱NL_60|586KB/s|A004-260618 [cc787a316f2a]
+  server: promo.betust.net
+  port: 443
+  type: hysteria2
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  udp: true
+  sni: promo.betust.net
+- name: 🇰🇷KR_18|597KB/s|A004-260618 [d2c6d8b842a3]
+  server: 132.226.226.189
+  port: 50160
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  udp: true
+  sni: 132.226.226.189,kr,kr
+  skip-cert-verify: true
+- name: 🇰🇷KR_34|532KB/s|A004-260618 [d5f4621ba03f]
+  server: 152.67.200.82
+  port: 50160
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  udp: true
+  sni: speedtest.tinkoff.ru
+  skip-cert-verify: true
+- name: 🇯🇵JP_71|738KB/s|A004-260618 [daa9046c1eb0]
+  server: 185.184.223.135
+  port: 443
+  type: hysteria2
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
+  udp: true
+  sni: 185.184.223.135
+  skip-cert-verify: true
+- name: 🇯🇵JP_24|798KB/s|M003-260806 [dc2987529b8c]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: bing.com%252cjp
+  skip-cert-verify: true
+- name: 🇭🇰HK_1|542KB/s|B006-260618 [dda284cec5da]
+  server: 152.32.254.68
+  port: 5010
+  type: hysteria2
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  udp: true
+  sni: 152.32.254.68
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+- name: 🇩🇪DE_108|557KB/s|B007-260618 [ddbbb3018986]
+  server: 179.61.138.145
+  port: 36264
+  type: hysteria2
+  password: vpNJEY
+  udp: true
+  sni: de2.jey.cc.cd
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+- name: 🇩🇪DE_22|586KB/s|M003-260806 [ddeea1d686b3]
+  server: 128.254.186.146
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: 128.254.186.146
+  skip-cert-verify: true
+- name: 🇰🇷KR_2|593KB/s|A004-260618 [e0384dd57019]
+  server: 132.226.226.189
+  port: 50160
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  udp: true
+  sni: 132.226.226.189
+  skip-cert-verify: true
+- name: 🇩🇪DE_18|582KB/s|K001-260618 [e379d3370aa4]
+  server: 128.254.186.113
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: mother-earth.fyi
+  skip-cert-verify: true
+- name: 🇩🇪DE_20|586KB/s|A004-260618 [e58c9461d305]
+  server: 128.254.186.213
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: 128.254.186.213
+  skip-cert-verify: true
+- name: 🇯🇵JP_48|790KB/s|A004-260618 [e8b4c26528c8]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: off%252525252cjp
+  skip-cert-verify: true
+- name: 🇩🇪DE_35|579KB/s|M003-260806 [ec8f4eabe5d6]
+  server: 128.254.186.57
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: mother-earth.fyi
+  skip-cert-verify: true
+- name: 🇰🇷KR_11|567KB/s|A004-260618 [f3ef417a6acf]
+  server: 152.67.200.82
+  port: 50160
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  udp: true
+  sni: 152.67.200.82
+  skip-cert-verify: true
+- name: 🇩🇪DE_4|616KB/s|M003-260806 [f81e15641be8]
+  server: 128.254.186.146
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: mother-earth.fyi
+  skip-cert-verify: true
+- name: 🇰🇷KR_5|557KB/s|A004-260618 [f93d03f31300]
+  server: 152.67.200.82
+  port: 50160
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  udp: true
+  sni: t.me
+  skip-cert-verify: true
+- name: 🇳🇱NL_38|592KB/s|A004-260618 [fa0c58b3f335]
+  server: 171.22.183.158
+  port: 42848
+  type: hysteria2
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  udp: true
+  sni: 171.22.183.158
+  skip-cert-verify: true
+- name: 🇯🇵JP_40|821KB/s|A004-260618 [fbada8ab7b76]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: bing.com%2525252cjp
+  skip-cert-verify: true
+- name: 🇯🇵JP_58|730KB/s|M003-260806 [fe92cddec19e]
+  server: 8.211.175.236
+  port: 8443
+  type: hysteria2
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  udp: true
+  sni: off,jp,jp
+  skip-cert-verify: true
+- name: 🇰🇷KR_6|543KB/s|M003-260806 [0bf56bba541b]
+  server: 132.226.226.189
+  port: 50160
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇩🇪DE_6|592KB/s|M003-260806 [0cc0abfa27c3]
+  server: uk-tube-01.stre4m.net
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: uk-tube-01.stre4m.net
+  skip-cert-verify: true
+- name: 🇯🇵JP_86|776KB/s|A004-260618 [123e86b72065]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: off%25252525252cjp
+  skip-cert-verify: true
+- name: 🇦🇺AU_1|531KB/s|M003-260806 [12be51a11c7f]
+  server: 159.13.55.48
+  port: 20000
+  type: hysteria2
+  password: b42d90fa667942aebc734d60
+  udp: true
+  sni: hy2-au2.whuiy.xyz
+  obfs: salamander
+  obfs-password: b42d90fa667942aebc734d60
+- name: 🇯🇵JP_81|807KB/s|A004-260618 [2d80f26687f2]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: 129.225.181.46%252cjp
+  skip-cert-verify: true
+- name: 🇯🇵JP_87|768KB/s|A004-260618 [33a78b13f6ee]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: 129.225.181.46%252cjp%252cjp
+  skip-cert-verify: true
+- name: 🇩🇪DE_50|557KB/s|M003-260806 [4211c8ab91ab]
+  server: 128.254.186.163
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: mother-earth.fyi%2523
+  skip-cert-verify: true
+- name: 🇯🇵JP_84|802KB/s|A004-260618 [4290bbf9a134]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: bing.com%252525252cjp
+  skip-cert-verify: true
+- name: 🇺🇸US_1877|963KB/s|A004-260618 [528640898f5d]
+  server: 3.16.50.88
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: off,us
+  skip-cert-verify: true
+- name: 🇯🇵JP_93|688KB/s|M003-260806 [747c8e8097e3]
+  server: 8.209.247.109
+  port: 443
+  type: hysteria2
+  password: usqmqUKJFIlCmvkCNSY64L3k
+  udp: true
+  sni: 8.209.247.109
+  skip-cert-verify: true
+- name: 🇯🇵JP_88|832KB/s|A004-260618 [9cd7c7a65b19]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: bing.com,jp,jp,jp
+  skip-cert-verify: true
+- name: 🇩🇪DE_142|593KB/s|M003-260806 [a96a924ae448]
+  server: 128.254.186.213
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: mother-earth.fyi
+  skip-cert-verify: true
+- name: 🇨🇭CH_2|517KB/s|M003-260806 [de611f4de80c]
+  server: 140.238.213.114
+  port: 50160
+  type: hysteria2
+  password: 84a506ca5aca505696a454d828420b3f
+  udp: true
+  sni: 140.238.213.114
+  skip-cert-verify: true
+- name: 🇯🇵JP_80|811KB/s|A004-260618 [ff718c4abe28]
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  udp: true
+  sni: bing.com%252cjp%252cjp
+  skip-cert-verify: true
+- name: 🇭🇰HK_140|417KB/s|A004-260618 [001194d056a4]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%2525253a%2525252f%2525252ft.me%2525252fwangcai2%252525d1%25252580%252525d2%252525b9%252525d2%252525af%252525d1%25252591%252525d1%25252580%252525d2%252525b9%252525d2%252525af%252525d1%25252596
+  skip-cert-verify: true
+- name: 🇭🇰HK_51|430KB/s|M003-260806 [00157acdedbe]
+  server: 202.146.222.89
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: vk.com
+  skip-cert-verify: true
+- name: 🇭🇰HK_81|402KB/s|A004-260618 [013cec64c460]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25bc%25c3%25a1
+  skip-cert-verify: true
+- name: 🇭🇰HK_85|424KB/s|M003-260806 [01de5f3e2e5d]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2ⁿß«ⁿß
+  skip-cert-verify: true
+- name: 🇹🇼TW_12|373KB/s|A004-260618 [021cc6dd2b40]
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: vk.com
+  skip-cert-verify: true
+- name: 🇹🇼TW_9|403KB/s|A004-260618 [062845624291]
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: css.rbxcdn.com
+  skip-cert-verify: true
+- name: 🇹🇼TW_44|371KB/s|A004-260618 [072f5d227fc1]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: 'https:'
+  skip-cert-verify: true
+- name: 🇭🇰HK_54|350KB/s|A004-260618 [0860d7709700]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: speedtest.tinkoff.ru
+  skip-cert-verify: true
+- name: 🇫🇷FR_20|496KB/s|M003-260806 [0a8fc0ed736e]
+  server: 13.36.234.11
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: vpn-fr-001.fastervpn.world
+  skip-cert-verify: true
+- name: 🇱🇻LV_1|482KB/s|M003-260806 [0aaded7d7f57]
+  server: 104.165.205.42
+  port: 8443
+  type: hysteria2
+  password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
+  udp: true
+  sni: speedtestmark.com
+  skip-cert-verify: true
+- name: 🇭🇰HK_36|447KB/s|M003-260806 [0b84590ad668]
+  server: 202.146.222.89
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: vk.com"
+  skip-cert-verify: true
+- name: 🇭🇰HK_25|447KB/s|A004-260618 [0c47bf31dd3c]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%a3%bf%c3%bc%c3%a1"
+  skip-cert-verify: true
+- name: 🇹🇼TW_26|390KB/s|M003-260806 [0c5623f0889d]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: t.me
+  skip-cert-verify: true
+- name: 🇭🇰HK_111|434KB/s|A004-260618 [0c573617e7a9]
+  server: 202.146.222.89
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fclashv8%255cu0001f1e8%255cu0001f1f3
+  skip-cert-verify: true
+- name: 🇭🇰HK_60|420KB/s|A004-260618 [0f606cdb5a57]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2рҹүҹү
+  skip-cert-verify: true
+- name: 🇭🇰HK_17|425KB/s|A004-260618 [0fec9456f221]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%c3%bc%c3%a1%c2%ae%c3%bc%c3%a1
+  skip-cert-verify: true
+- name: 🇯🇵JP_32|343KB/s|M003-260806 [126897f193a6]
+  server: 8.211.175.236
+  port: 8443
+  type: hysteria2
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  udp: true
+  sni: 8.211.175.236
+  skip-cert-verify: true
+- name: ❓Other_1|404KB/s|A004-260618 [12f0393b8f12]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: whatsapp.com
+  skip-cert-verify: true
+- name: 🇹🇼TW_36|396KB/s|A004-260618 [13ede8f5c557]
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇭🇰HK_78|425KB/s|A004-260618 [1557b16c417b]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%c3%b0%c2%a8%c3%b0%c2%b3
+  skip-cert-verify: true
+- name: 🇹🇼TW_41|406KB/s|A004-260618 [157631c439d6]
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: vpn-tw-002.fastervpn.world%25255cu0026insecure%25253d1%25255cu0026allowinsecure%25253d1
+  skip-cert-verify: true
+- name: 🇮🇹IT_42|531KB/s|M003-260806 [1cbdd620ab09]
+  server: 143.246.139.172
+  port: 7272
+  type: hysteria2
+  password: NS7FURzCx_K7nfa50vG69q3qEUjgj5jy
+  udp: true
+  sni: italyannkkk.lahey.one
+- name: 🇯🇵JP_58|317KB/s|A004-260618 [1cc201e5a969]
+  server: 8.211.175.236
+  port: 8443
+  type: hysteria2
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  udp: true
+  sni: off%2cjp
+  skip-cert-verify: true
+- name: 🇫🇷FR_40|442KB/s|M003-260806 [1dade36b1b8c]
+  server: 51.15.19.206
+  port: 8443
+  type: hysteria2
+  password: HowdyHysteria2023w0W
+  udp: true
+  sni: hysteria.udpgw.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: HysteriaHowdy
+- name: 🇭🇰HK_31|438KB/s|B004-260618 [1fb8df5a4896]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%c3%b0%5cx9f%5cx87%c2%a8%c3%b0%5cx9f%5cx87%c2%b3
+  skip-cert-verify: true
+- name: 🇹🇼TW_49|361KB/s|A004-260618 [20570b23fb56]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%25253a%25252f%25252ft.me%25252fwangcai2
+  skip-cert-verify: true
+- name: 🇳🇱NL_170|459KB/s|M003-260806 [218c0d599044]
+  server: 51.15.19.206
+  port: 8443
+  type: hysteria2
+  password: HowdyHysteria2023w0W
+  udp: true
+  sni: vk.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: HysteriaHowdy
+- name: 🇭🇰HK_114|418KB/s|A004-260618 [22b8931ddd12]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25d1%2580%25d2%25b9%25d2%25af%25d2%25b9%25d2%25af
+  skip-cert-verify: true
+- name: 🇭🇰HK_21|437KB/s|A004-260618 [23df7a347298]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: 202.146.222.29
+  skip-cert-verify: true
+- name: 🇭🇰HK_133|414KB/s|A004-260618 [2421a214aa89]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2ôøωôøωôøωôøω
+  skip-cert-verify: true
+- name: 🇸🇪SE_20|374KB/s|M003-260806 [2497ed0f696c]
+  server: 48.102.166.185
+  port: 443
+  type: hysteria2
+  password: aa1277571258a76e3274aa6bb30e38aa
+  udp: true
+  sni: 48.102.166.185
+  obfs: salamander
+  obfs-password: da46afcd70aee39439c6bfdafa387235
+- name: 🇭🇰HK_123|431KB/s|M003-260806 [253313669396]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525c3%2525b0%2525c2%25259f%2525c2%252587%2525c2%2525a8%2525c3%2525b0%2525c2%25259f%2525c2%252587%2525c2%2525b3
+  skip-cert-verify: true
+- name: 🇭🇰HK_65|281KB/s|A004-260618 [2640ca11eece]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25e2%2589%25a1%25c6%2592%25c3%25a7
+  skip-cert-verify: true
+- name: 🇭🇰HK_52|414KB/s|M003-260806 [2669b0c6b264]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2ⁿß
+  skip-cert-verify: true
+- name: 🇭🇰HK_131|426KB/s|M003-260806 [2a6e067247a1]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%bf%bd%ef%bf%bd%ef%bf%bd%ef%bf%bd
+  skip-cert-verify: true
+- name: 🇹🇼TW_11|392KB/s|A004-260618 [2bba6a9fa1cf]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2🇨🇳
+  skip-cert-verify: true
+- name: 🇭🇰HK_93|417KB/s|A004-260618 [2bd75340fe3e]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25bc%25c3%25a1%25c2%25ae%25c3%25bc%25c3%25a1
+  skip-cert-verify: true
+- name: 🇭🇰HK_46|436KB/s|M003-260806 [2c8208f2b21f]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2🇨🇳
+  skip-cert-verify: true
+- name: 🇭🇰HK_126|417KB/s|M003-260806 [2ca39693707e]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3A%2F%2Ft.me%2Fwangcai2
+  skip-cert-verify: true
+- name: 🇭🇰HK_35|433KB/s|M003-260806 [2d5b699bed27]
+  server: 202.146.222.89
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/clashv8🇨🇳
+  skip-cert-verify: true
+- name: 🇭🇰HK_136|326KB/s|A004-260618 [2d81f6765d28]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25e2%2589%25a1%25c6%2592%25c3%25a7%25c2%25bf%25e2%2589%25a1%25c6%2592%25c3%25a7%25e2%2594%2582
+  skip-cert-verify: true
+- name: 🇭🇰HK_108|406KB/s|A004-260618 [2dc51bfe8058]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2üá®üá≥
+  skip-cert-verify: true
+- name: 🇫🇷FR_81|473KB/s|M003-260806 [2f6d6a340e36]
+  server: hysteria.udpgw.com
+  port: 8443
+  type: hysteria2
+  password: HowdyHysteria2023w0W
+  udp: true
+  sni: hysteria.udpgw.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: HysteriaHowdy
+- name: 🇭🇰HK_2|401KB/s|A004-260618 [2fca5cb384f6]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%c3%b0%c2%9f%c2%87%c2%a8%c3%b0%c2%9f%c2%87%c2%b3
+  skip-cert-verify: true
+- name: 🇭🇰HK_29|432KB/s|A004-260618 [2fe171e3d4c8]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af%d1%91%d1%80%d2%b9%d2%af%d1%96
+  skip-cert-verify: true
+- name: 🇭🇰HK_104|422KB/s|A004-260618 [303a8822f8ae]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25ef%25a3%25bf%25c3%25bc%25c3%25a1%25c2%25ae%25ef%25a3%25bf%25c3%25bc%25c3%25a1%25e2%2589%25a5
+  skip-cert-verify: true
+- name: 🇭🇰HK_38|445KB/s|A004-260618 [30bce564e6fc]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525d1%252580%2525d2%2525b9%2525d2%2525af%2525d1%252591%2525d1%252580%2525d2%2525b9%2525d2%2525af%2525d1%252596
+  skip-cert-verify: true
+- name: 🇭🇰HK_87|429KB/s|M003-260806 [3499f30e3f4d]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af
+  skip-cert-verify: true
+- name: 🇭🇰HK_56|428KB/s|M003-260806 [350ecc2eb0df]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3A%2F%2Ft.me%2Fwangcai2%EF%A3%BF%C3%BC%C3%A1%EF%A3%BF%C3%BC%C3%A1
+  skip-cert-verify: true
+- name: 🇯🇵JP_71|316KB/s|M003-260806 [3514d182b9c7]
+  server: 8.211.175.236
+  port: 8443
+  type: hysteria2
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  udp: true
+  sni: 8.211.175.236,jp
+  skip-cert-verify: true
+- name: 🇭🇰HK_34|446KB/s|M003-260806 [357b24c8f489]
+  server: 202.146.222.54
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: 🇭🇰HK_37|307KB/s|A004-260618 [35d9bf174b0c]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%5cx9f%5cx87%5cx9f%5cx87
+  skip-cert-verify: true
+- name: 🇭🇰HK_43|438KB/s|A004-260618 [37039e1f681c]
+  server: 202.146.222.89
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fclashv8%25f0%259f%2587%25a8%25f0%259f%2587%25b3
+  skip-cert-verify: true
+- name: 🇭🇰HK_41|432KB/s|A004-260618 [39391bc63d99]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%c3%b0%c2%9f%c2%87
+  skip-cert-verify: true
+- name: 🇭🇰HK_63|416KB/s|A004-260618 [3953dcb5c53a]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2üá
+  skip-cert-verify: true
+- name: 🇭🇰HK_77|406KB/s|A004-260618 [3a66819c8d46]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525ef%2525a3%2525bf%2525c3%2525bc%2525c3%2525a1
+  skip-cert-verify: true
+- name: 🇭🇰HK_117|401KB/s|A004-260618 [3abceb565adf]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525e2%252581%2525bf%2525c3%25259f%2525c2%2525ab%2525e2%252581%2525bf%2525c3%25259f
+  skip-cert-verify: true
+- name: 🇭🇰HK_124|370KB/s|M003-260806 [3b14ff524e92]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25ef%25bf%25bd
+  skip-cert-verify: true
+- name: 🇹🇼TW_16|383KB/s|A004-260618 [3bcea90ab7b1]
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: vpn-tw-002.fastervpn.world%255cu0026insecure%253d1%255cu0026allowinsecure%253d1
+  skip-cert-verify: true
+- name: 🇭🇰HK_55|441KB/s|M003-260806 [3e7645a35bbd]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2����
+  skip-cert-verify: true
+- name: 🇭🇰HK_127|438KB/s|A004-260618 [3eb6ea473306]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2üáüá
+  skip-cert-verify: true
+- name: 🇸🇬SG_33|433KB/s|M003-260806 [3f242b3ed069]
+  server: 18.143.172.78
+  port: 443
+  type: hysteria2
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  udp: true
+  sni: vpn-sg-001.fastervpn.world
+  skip-cert-verify: true
+- name: 🇭🇰HK_7|423KB/s|A004-260618 [419a43519059]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: "https://t.me/wangcai2ð\x9F\x87ð\x9F\x87"
+  skip-cert-verify: true
+- name: 🇭🇰HK_118|425KB/s|A004-260618 [448944c4a458]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25ef%25a3%25bf%25c3%25bc%25c3%25a1
+  skip-cert-verify: true
+- name: 🇹🇼TW_2|413KB/s|A004-260618 [458650543d95]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%25253a
+  skip-cert-verify: true
+- name: 🇭🇰HK_94|427KB/s|A004-260618 [465526552013]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525d1%252580%2525d2%2525b9%2525d2%2525af
+  skip-cert-verify: true
+- name: 🇭🇰HK_61|418KB/s|A004-260618 [46797daa5017]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇹🇼TW_23|378KB/s|A004-260618 [4995872485a4]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252foneclickvpnkeys
+  skip-cert-verify: true
+- name: 🇭🇰HK_132|421KB/s|M003-260806 [4affacedaa79]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2
+  skip-cert-verify: true
+- name: 🇷🇴RO_18|486KB/s|M003-260806 [4bc6106a6640]
+  server: 185.156.44.99
+  port: 443
+  type: hysteria2
+  password: gf1:gfhysteria2024
+  udp: true
+  sni: 185.156.44.99
+  skip-cert-verify: true
+- name: 🇹🇼TW_6|385KB/s|A004-260618 [4f4c7734ac06]
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: 🇹🇼TW_24|376KB/s|A004-260618 [4f9d395b10fc]
+  server: 160.187.100.109
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: 🇸🇬SG_25|416KB/s|A004-260618 [50e03991d09f]
+  server: 13.212.215.138
+  port: 443
+  type: hysteria2
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  udp: true
+  sni: vpn-sg-001.fastervpn.world
+  skip-cert-verify: true
+- name: 🇭🇰HK_62|426KB/s|A004-260618 [51559cae1fd5]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af%d1%80%d2%b9%d2%af
+  skip-cert-verify: true
+- name: 🇭🇰HK_58|413KB/s|A004-260618 [51cd43fadfd4]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25e2%2581%25bf%25c3%259f
+  skip-cert-verify: true
+- name: 🇹🇼TW_13|386KB/s|A004-260618 [51f8a6dc3257]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2foneclickvpnkeys
+  skip-cert-verify: true
+- name: 🇭🇰HK_109|415KB/s|A004-260618 [52fcd7c30b6e]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25b0%25c2%25a8%25c3%25b0%25c2%25b3
+  skip-cert-verify: true
+- name: 🇭🇰HK_135|431KB/s|A004-260618 [540ef5e3ac54]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%255cx9f%255cx87%255cx9f%255cx87
+  skip-cert-verify: true
+- name: 🇭🇰HK_1|410KB/s|A004-260618 [55bdff3eb3d5]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2≡ƒç
+  skip-cert-verify: true
+- name: 🇭🇰HK_115|398KB/s|A004-260618 [595cb423808b]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25d1%2580%25d2%25b9%25d2%25af%25d1%2591%25d1%2580%25d2%25b9%25d2%25af%25d1%2596
+  skip-cert-verify: true
+- name: 🇳🇱NL_195|303KB/s|M003-260806 [5bc30a577262]
+  server: 51.15.19.206
+  port: 8443
+  type: hysteria2
+  password: HowdyHysteria2023w0W
+  udp: true
+  sni: vkvd127.mycdn.me
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: HysteriaHowdy
+- name: 🇹🇼TW_40|386KB/s|A004-260618 [5e48adc4ec07]
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: speedtest.tinkoff.ru
+  skip-cert-verify: true
+- name: 🇭🇰HK_10|426KB/s|A004-260618 [60e129fee61b]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%e2%89%a1%c6%92%c3%a7
+  skip-cert-verify: true
+- name: 🇭🇰HK_139|420KB/s|A004-260618 [61202d3c3f77]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525ef%2525a3%2525bf%2525c3%2525bc%2525c3%2525a1%2525ef%2525a3%2525bf%2525c3%2525bc%2525c3%2525a1
+  skip-cert-verify: true
+- name: 🇭🇰HK_22|428KB/s|A004-260618 [61bd3856bb08]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: google.com
+  skip-cert-verify: true
+- name: 🇭🇰HK_50|434KB/s|M003-260806 [61e33b5128af]
+  server: 202.146.222.89
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: t.me
+  skip-cert-verify: true
+- name: 🇭🇰HK_67|425KB/s|A004-260618 [6337af3e1ba2]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2≡ƒç¿≡ƒç│
+  skip-cert-verify: true
+- name: 🇹🇼TW_20|395KB/s|A004-260618 [648b71d7dc8e]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2
+  skip-cert-verify: true
+- name: 🇭🇰HK_15|419KB/s|A004-260618 [65835fe99b74]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%a3%bf%c3%bc%c3%a1
+  skip-cert-verify: true
+- name: 🇭🇰HK_27|456KB/s|A004-260618 [65d9bdd0d147]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%f0%9f%87%a8%f0%9f%87%b3
+  skip-cert-verify: true
+- name: 🇭🇰HK_138|402KB/s|A004-260618 [66ffcdc53f28]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25b0%25c2%259f%25c2%2587
+  skip-cert-verify: true
+- name: 🇭🇰HK_103|407KB/s|A004-260618 [67a32772ab69]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525e2%252581%2525bf%2525c3%25259f
+  skip-cert-verify: true
+- name: 🇭🇰HK_26|439KB/s|A004-260618 [67cf660c0735]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25d1%2580%25d2%25b9%25d2%25af%25d1%2580%25d2%25b9%25d2%25af
+  skip-cert-verify: true
+- name: 🇭🇰HK_19|438KB/s|A004-260618 [69f8500c5cf2]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%a3%bf%c3%bc%c3%a1%c2%ae%ef%a3%bf%c3%bc%c3%a1%e2%89%a5
+  skip-cert-verify: true
+- name: 🇭🇰HK_88|440KB/s|A004-260618 [6bb08e206e21]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: "https://t.me/wangcai2ð\x9F\x87"
+  skip-cert-verify: true
+- name: 🇭🇰HK_70|428KB/s|A004-260618 [6cbfd620ce1a]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2
+  skip-cert-verify: true
+- name: 🇭🇰HK_42|426KB/s|A004-260618 [6d8af762bd74]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25f0%259f%2587%25a8%25f0%259f%2587%25b3
+  skip-cert-verify: true
+- name: 🇭🇰HK_33|429KB/s|M003-260806 [6ee52b41e200]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%e2%81%bf%c3%9f
+  skip-cert-verify: true
+- name: 🇭🇰HK_66|421KB/s|A004-260618 [6f14da674b4a]
+  server: 202.146.222.89
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fclashv8%5cu0001f1e8%5cu0001f1f3
+  skip-cert-verify: true
+- name: 🇹🇼TW_18|407KB/s|A004-260618 [6fcc7eeb8f47]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: 103.115.109.49
+  skip-cert-verify: true
+- name: 🇭🇰HK_100|404KB/s|A004-260618 [710c9f5bd36f]
+  server: 202.146.222.89
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fclashv8
+  skip-cert-verify: true
+- name: 🇹🇼TW_14|386KB/s|A004-260618 [7467b4cd4290]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a
+  skip-cert-verify: true
+- name: 🇭🇰HK_44|418KB/s|A004-260618 [74a276b8789d]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%a3%bf%c3%bc%c3%a1%ef%a3%bf%c3%bc%c3%a1
+  skip-cert-verify: true
+- name: 🇭🇰HK_72|411KB/s|M003-260806 [752531a1d508]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2рҹү
+  skip-cert-verify: true
+- name: 🇭🇰HK_68|437KB/s|A004-260618 [77fc55c0ae46]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25d1%2580%25d2%25b9%25d2%25af
+  skip-cert-verify: true
+- name: 🇭🇰HK_8|409KB/s|A004-260618 [782bda9fb117]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https3a2f2ft.me2fwangcai2efa3bfc3bcc3a1
+  skip-cert-verify: true
+- name: 🇹🇼TW_10|386KB/s|A004-260618 [7a11525aaa22]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2
+  skip-cert-verify: true
+- name: 🇭🇰HK_30|422KB/s|A004-260618 [7ac2e33507f1]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%e2%81%bf%c3%9f%c2%ab%e2%81%bf%c3%9f
+  skip-cert-verify: true
+- name: 🇭🇰HK_73|452KB/s|M003-260806 [7f44b09b73fe]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: t.me
+  skip-cert-verify: true
+- name: 🇸🇬SG_44|408KB/s|A004-260618 [8113f3b99cff]
+  server: 13.212.58.68
+  port: 443
+  type: hysteria2
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  udp: true
+  sni: vpn-sg-001.fastervpn.world
+  skip-cert-verify: true
+- name: 🇹🇼TW_4|387KB/s|A004-260618 [813db2384c86]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a
+  skip-cert-verify: true
+- name: 🇭🇰HK_116|394KB/s|A004-260618 [84778c188c16]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%2525253a%2525252f%2525252ft.me%2525252fwangcai2%252525e2%25252589%252525a1%252525c6%25252592%252525c3%252525a7
+  skip-cert-verify: true
+- name: 🇫🇷FR_79|463KB/s|M003-260806 [8a03c0e4f920]
+  server: 51.15.19.206
+  port: 8443
+  type: hysteria2
+  password: HowdyHysteria2023w0W
+  udp: true
+  sni: t.me
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: HysteriaHowdy
+- name: 🇩🇪DE_387|527KB/s|M003-260806 [91fe22c5aab4]
+  server: 48.102.141.39
+  port: 443
+  type: hysteria2
+  password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
+  udp: true
+  sni: hhhhh.apruxdomain.lol
+  obfs: salamander
+  obfs-password: qtcRpbf5MPDoZwa2cjpDv5c3
+- name: 🇭🇰HK_110|379KB/s|A004-260618 [920033f971cd]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2
+  skip-cert-verify: true
+- name: 🇳🇱NL_40|476KB/s|A001-260618 [922cdc357ae7]
+  server: 91.211.27.231
+  port: 42848
+  type: hysteria2
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  udp: true
+  sni: 91.211.27.231
+- name: 🇭🇰HK_71|436KB/s|M003-260806 [9c1e6d1b9e0d]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2ð¨ð³
+  skip-cert-verify: true
+- name: 🇹🇼TW_45|388KB/s|B004-260618 [9f8000bfcd5d]
+  server: 160.187.100.109
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+- name: 🇫🇷FR_1|494KB/s|M003-260806 [a10543a9b706]
+  server: 13.36.234.11
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: 13.36.234.11
+  skip-cert-verify: true
+- name: 🇹🇼TW_21|397KB/s|A004-260618 [a1c4fa613355]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2
+  skip-cert-verify: true
+- name: 🇹🇼TW_15|389KB/s|A004-260618 [a52c808727ab]
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: google.com
+  skip-cert-verify: true
+- name: 🇹🇼TW_48|360KB/s|A004-260618 [a54b0bcb6c3c]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: off,tw
+  skip-cert-verify: true
+- name: 🇭🇰HK_89|363KB/s|M003-260806 [a74ea1efe85b]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25ef%25a3%25bf%25c3%25bc%25c3%25a1%25ef%25a3%25bf%25c3%25bc%25c3%25a1
+  skip-cert-verify: true
+- name: 🇭🇰HK_13|386KB/s|A004-260618 [ad1931cd267e]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: vk.com
+  skip-cert-verify: true
+- name: 🇹🇼TW_8|378KB/s|A004-260618 [ae6063e8a798]
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: t.me
+  skip-cert-verify: true
+- name: 🇭🇰HK_95|432KB/s|A004-260618 [aed316e9337b]
+  server: 202.146.222.89
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%25253a%25252f%25252ft.me%25252fclashv8%2525f0%25259f%252587%2525a8%2525f0%25259f%252587%2525b3
+  skip-cert-verify: true
+- name: 🇭🇰HK_130|440KB/s|A004-260618 [af22d528c01c]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525e2%252589%2525a1%2525c6%252592%2525c3%2525a7
+  skip-cert-verify: true
+- name: 🇹🇼TW_5|389KB/s|M003-260806 [b1a9719c06dc]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3A
+  skip-cert-verify: true
+- name: 🇫🇷FR_82|471KB/s|B004-260618 [b1eda14184f1]
+  server: hysteria.udpgw.com
+  port: 8443
+  type: hysteria2
+  password: HowdyHysteria2023w0W
+  udp: true
+  sni: sni-here.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: HysteriaHowdy
+- name: 🇭🇰HK_11|359KB/s|M003-260806 [b3006ae7e9ec]
+  server: vpn-hk-004.fastervpn.world
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: 🇭🇰HK_6|434KB/s|M003-260806 [b73df6aeb667]
+  server: 24.233.8.109
+  port: 443
+  type: hysteria2
+  password: 8294f130408299df8cab08c80bf6f819
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: c8827ab99e316c5bd414e21afa915ddf
+- name: 🇭🇰HK_28|331KB/s|A004-260618 [b95f1c1f9863]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: css.rbxcdn.com
+  skip-cert-verify: true
+- name: 🇹🇼TW_17|397KB/s|A004-260618 [bc1a78dd9ecd]
+  server: 160.187.100.109
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: 160.187.100.109
+  skip-cert-verify: true
+- name: 🇭🇰HK_96|388KB/s|M003-260806 [bc490944b18f]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25ef%25a3%25bf%25c3%25bc%25c3%25a1%22
+  skip-cert-verify: true
+- name: 🇹🇼TW_25|387KB/s|M003-260806 [bdfdf27395ae]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%f0%9f%87%a8%f0%9f%87%b3
+  skip-cert-verify: true
+- name: 🇭🇰HK_23|446KB/s|A004-260618 [bf646b8946ae]
+  server: 202.146.222.89
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fclashv8
+  skip-cert-verify: true
+- name: 🇯🇵JP_53|305KB/s|A004-260618 [bffd640ead68]
+  server: 8.211.175.236
+  port: 8443
+  type: hysteria2
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  udp: true
+  sni: off,jp,jp,jp
+  skip-cert-verify: true
+- name: 🇭🇰HK_106|407KB/s|A004-260618 [c2775e4389ec]
+  server: 202.146.222.89
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: vk.com%22
+  skip-cert-verify: true
+- name: 🇭🇰HK_4|334KB/s|A004-260618 [c2c02c448bdf]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: "https://t.me/wangcai2ð\x9F\x87¨ð\x9F\x87³"
+  skip-cert-verify: true
+- name: 🇸🇬SG_13|485KB/s|A001-260618 [c4be878f670a]
+  server: 66.90.116.144
+  port: 443
+  type: hysteria2
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+  udp: true
+  sni: app.streamru30.net
+- name: 🇹🇼TW_3|397KB/s|A004-260618 [c4d75c56e380]
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+- name: 🇹🇼TW_46|387KB/s|M003-260806 [c5cf08f1fcfc]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https
+  skip-cert-verify: true
+- name: 🇭🇰HK_9|392KB/s|A004-260618 [c62bf65ad9f2]
+  server: 202.146.222.89
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fclashv8%f0%9f%87%a8%f0%9f%87%b3
+  skip-cert-verify: true
+- name: 🇭🇰HK_80|431KB/s|A004-260618 [c70fa55db2e8]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%c3%b4%c3%b8%cf%89%c3%b4%c3%b8%cf%89%c3%b4%c3%b8%cf%89%c3%b4%c3%b8%cf%89
+  skip-cert-verify: true
+- name: 🇭🇰HK_113|431KB/s|A004-260618 [c7b0361680db]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25b0%25c2%259f%25c2%2587%25c2%25a8%25c3%25b0%25c2%259f%25c2%2587%25c2%25b3
+  skip-cert-verify: true
+- name: 🇭🇰HK_120|439KB/s|B004-260618 [c7cdff0ce8c6]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: httpst.mewangcai2
+  skip-cert-verify: true
+- name: 🇭🇰HK_137|442KB/s|A004-260618 [c9090cbc738f]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25b0%25c2%259f%25c2%2587%25c3%25b0%25c2%259f%25c2%2587
+  skip-cert-verify: true
+- name: 🇭🇰HK_76|438KB/s|A004-260618 [ca26d4e5a3c4]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2рҹүёрҹүі
+  skip-cert-verify: true
+- name: 🇹🇼TW_51|397KB/s|A004-260618 [ca3fd839eadf]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%2525253a
+  skip-cert-verify: true
+- name: 🇭🇰HK_5|440KB/s|M003-260806 [cb158e5ec3d9]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25e2%2581%25bf%25c3%259f%25c2%25ab%25e2%2581%25bf%25c3%259f
+  skip-cert-verify: true
+- name: 🇭🇰HK_40|427KB/s|A004-260618 [cb79dd74eede]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2�
+  skip-cert-verify: true
+- name: 🇹🇼TW_27|384KB/s|M003-260806 [d0346dd14534]
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: vpn-tw-002.fastervpn.world\u0026insecure=1\u0026allowinsecure=1
+  skip-cert-verify: true
+- name: 🇭🇰HK_121|403KB/s|B004-260618 [d05a07109c94]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%e2%89%a1%c6%92%c3%a7%c2%bf%e2%89%a1%c6%92%c3%a7%e2%94%82
+  skip-cert-verify: true
+- name: 🇭🇰HK_3|431KB/s|A004-260618 [d2d5384934ad]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%c3%bc%c3%a1
+  skip-cert-verify: true
+- name: 🇭🇰HK_69|402KB/s|A004-260618 [d45b20642937]
+  server: 202.146.222.89
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/clashv8
+  skip-cert-verify: true
+- name: 🇹🇼TW_22|362KB/s|A004-260618 [d803eb900fe2]
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: whatsapp.com
+  skip-cert-verify: true
+- name: 🇭🇰HK_129|436KB/s|A004-260618 [dd42f65b1713]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2üá
+  skip-cert-verify: true
+- name: 🇹🇼TW_30|377KB/s|M003-260806 [e0e01836d2a2]
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: vpn-tw-002.fastervpn.world%5cu0026insecure%3d1%5cu0026allowinsecure%3d1
+  skip-cert-verify: true
+- name: 🇭🇰HK_12|413KB/s|A004-260618 [e1fef9ff8020]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25b0%255cx9f%255cx87%25c2%25a8%25c3%25b0%255cx9f%255cx87%25c2%25b3
+  skip-cert-verify: true
+- name: 🇭🇰HK_142|431KB/s|A004-260618 [e6fefb866b0f]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%bf%bd%ef%bf%bd
+  skip-cert-verify: true
+- name: 🇹🇼TW_34|385KB/s|B007-260618 [e703cf5c36bb]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/oneclickvpnkeys
+  skip-cert-verify: true
+- name: 🇭🇰HK_128|390KB/s|A004-260618 [e890415d1e9a]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2üá®üá
+  skip-cert-verify: true
+- name: 🇭🇰HK_74|452KB/s|M003-260806 [ea5ea26827d7]
+  server: 202.146.222.89
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/clashv8\u0001f1e8\u0001f1f3
+  skip-cert-verify: true
+- name: 🇮🇱IL_2|368KB/s|A001-260618 [ec87b3b9cab1]
+  server: 129.159.156.109
+  port: 50160
+  type: hysteria2
+  password: f25f19f29ce3fb53a35bf1b35b452a43
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇭🇰HK_24|430KB/s|A004-260618 [ecf4b36a1b6a]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%c3%b0%c2%9f%c2%87%c3%b0%c2%9f%c2%87
+  skip-cert-verify: true
+- name: 🇹🇼TW_1|380KB/s|M003-260806 [ee8bcb56d6d6]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/WangCai2🇨🇳
+  skip-cert-verify: true
+- name: 🇹🇼TW_38|377KB/s|A004-260618 [f07bbd9c886b]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525f0%25259f%252587%2525a8%2525f0%25259f%252587%2525b3
+  skip-cert-verify: true
+- name: 🇨🇭CH_8|522KB/s|A004-260618 [f0839a8dc417]
+  server: 140.238.213.114
+  port: 50160
+  type: hysteria2
+  password: 84a506ca5aca505696a454d828420b3f
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇭🇰HK_112|428KB/s|A004-260618 [f0f33fdd2a6b]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2рҹүрҹү
+  skip-cert-verify: true
+- name: 🇭🇰HK_134|432KB/s|A004-260618 [f2530e42e7a7]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af%d2%b9%d2%af
+  skip-cert-verify: true
+- name: 🇹🇼TW_33|375KB/s|A004-260618 [f531d39f9c59]
+  server: 103.115.109.49
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25f0%259f%2587%25a8%25f0%259f%2587%25b3
+  skip-cert-verify: true
+- name: 🇫🇷FR_120|458KB/s|B004-260618 [f5f49eca0175]
+  server: 51.15.19.206
+  port: 8443
+  type: hysteria2
+  password: HowdyHysteria2023w0W
+  udp: true
+  sni: hysteria.udpgw.co
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: HysteriaHowdy
+- name: 🇭🇰HK_59|359KB/s|A004-260618 [f6f6b36777dc]
+  server: 192.253.229.199
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: 🇭🇰HK_64|401KB/s|A004-260618 [f81d318c19d4]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525c3%2525b0%25255cx9f%25255cx87%2525c2%2525a8%2525c3%2525b0%25255cx9f%25255cx87%2525c2%2525b3
+  skip-cert-verify: true
+- name: 🇭🇰HK_45|431KB/s|M003-260806 [f8fbe8ed0f5b]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2��
+  skip-cert-verify: true
+- name: 🇳🇱NL_118|461KB/s|M003-260806 [f9ec71e2b693]
+  server: 91.211.27.231
+  port: 42848
+  type: hysteria2
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  udp: true
+  sni: 171.22.183.158
+  skip-cert-verify: true
+- name: 🇭🇰HK_16|439KB/s|A004-260618 [fd1ac14385e1]
+  server: 202.146.222.89
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: 202.146.222.89
+  skip-cert-verify: true
+- name: 🇭🇰HK_53|411KB/s|M003-260806 [febef345eb68]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%bf%bd
+  skip-cert-verify: true
+- name: 🇭🇰HK_48|436KB/s|M003-260806 [ff8a34143b68]
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2ð\x9f\x87¨ð\x9f\x87³
+  skip-cert-verify: true

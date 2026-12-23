@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.mihomo-run/
+mihomo
+mihomo.exe
+.DS_Store
