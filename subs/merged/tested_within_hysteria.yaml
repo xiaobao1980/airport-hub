@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2026-12-23 05:15:00 UTC | 4359 个节点（未经测活，仅去重）
+# airport-hub 自动生成 | 2026-12-23 05:33:34 UTC | 201 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -104,23 +104,11 @@ proxy-groups:
   - 🇫🇷_FR_法国_IPV4
   - 🇺🇸_US_美国_IPV4 (14)
   - 🇺🇸_US_美国_IPV4 (16)
-  - 🇺🇸US_1881|534KB/s|B006-260618 [80759283c1d9]
   - 🇫🇷_FR_法国_IPV4 (2)
   - 🇺🇸_US_美国_IPV4 (17)
-  - 🇩🇪_DE_德国_IPV4
   - 🇫🇷_FR_法国_IPV4 (2) (2)
   - 🇺🇸_US_美国_IPV4 (3) (2)
   - 🇺🇸_US_美国_IPV4 (4) (2)
-  - 🇺🇸US_346|276KB/s|R002-260618 [20f46d23415f]
-  - 🇺🇸US_130|349KB/s|K001-260618 [2cd11cc46435]
-  - 🇺🇸US_217|325KB/s|R002-260618 [5ddfc840e409]
-  - 🇫🇷FR_70|279KB/s|R002-260618 [7d494a62719f]
-  - 🇺🇸US_61|313KB/s|K001-260618 [9990c2be1675]
-  - 🇫🇷FR_24|264KB/s|K001-260618 [9a8dac8547c0]
-  - 🇫🇷FR_38|280KB/s|K001-260618 [9d673739abfb]
-  - 🇺🇸US_280|262KB/s|K001-260618 [b2135d4066f1]
-  - 🇫🇷FR_33|280KB/s|R002-260618 [c7c5ec8a3672]
-  - 🇺🇸US_279|285KB/s|K001-260618 [fcd6c3f60621]
 - name: ♻️ 自动选择
   type: url-test
   url: https://cp.cloudflare.com/generate_204
@@ -144,23 +132,11 @@ proxy-groups:
   - 🇫🇷_FR_法国_IPV4
   - 🇺🇸_US_美国_IPV4 (14)
   - 🇺🇸_US_美国_IPV4 (16)
-  - 🇺🇸US_1881|534KB/s|B006-260618 [80759283c1d9]
   - 🇫🇷_FR_法国_IPV4 (2)
   - 🇺🇸_US_美国_IPV4 (17)
-  - 🇩🇪_DE_德国_IPV4
   - 🇫🇷_FR_法国_IPV4 (2) (2)
   - 🇺🇸_US_美国_IPV4 (3) (2)
   - 🇺🇸_US_美国_IPV4 (4) (2)
-  - 🇺🇸US_346|276KB/s|R002-260618 [20f46d23415f]
-  - 🇺🇸US_130|349KB/s|K001-260618 [2cd11cc46435]
-  - 🇺🇸US_217|325KB/s|R002-260618 [5ddfc840e409]
-  - 🇫🇷FR_70|279KB/s|R002-260618 [7d494a62719f]
-  - 🇺🇸US_61|313KB/s|K001-260618 [9990c2be1675]
-  - 🇫🇷FR_24|264KB/s|K001-260618 [9a8dac8547c0]
-  - 🇫🇷FR_38|280KB/s|K001-260618 [9d673739abfb]
-  - 🇺🇸US_280|262KB/s|K001-260618 [b2135d4066f1]
-  - 🇫🇷FR_33|280KB/s|R002-260618 [c7c5ec8a3672]
-  - 🇺🇸US_279|285KB/s|K001-260618 [fcd6c3f60621]
 - name: 🚑 故障转移
   type: fallback
   url: https://cp.cloudflare.com/generate_204
@@ -364,17 +340,6 @@ proxies:
   sni: bing.com
   alpn:
   - h3
-- name: 🇺🇸US_1881|534KB/s|B006-260618 [80759283c1d9]
-  server: 204.202.24.20
-  port: 35678
-  type: hysteria
-  up: '100'
-  down: '100'
-  udp: true
-  auth-str: ''
-  skip-cert-verify: true
-  alpn:
-  - h3
 - name: 🇫🇷_FR_法国_IPV4 (2)
   server: 163.172.117.163
   port: 36699
@@ -397,18 +362,6 @@ proxies:
   auth-str: github.com/Alvin9999-newpac/fanqiang
   skip-cert-verify: true
   sni: bing.com
-  alpn:
-  - h3
-- name: 🇩🇪_DE_德国_IPV4
-  server: 5.83.129.90
-  port: 54177
-  type: hysteria
-  up: '11'
-  down: '55'
-  udp: true
-  auth-str: dongtaiwang.com
-  skip-cert-verify: true
-  sni: apple.com
   alpn:
   - h3
 - name: 🇫🇷_FR_法国_IPV4 (2) (2)
@@ -445,115 +398,5 @@ proxies:
   auth-str: dongtaiwang.com
   skip-cert-verify: true
   sni: bing.com
-  alpn:
-  - h3
-- name: 🇺🇸US_346|276KB/s|R002-260618 [20f46d23415f]
-  server: 137.175.82.41
-  port: 20022
-  type: hysteria
-  up: '11'
-  down: '55'
-  udp: true
-  auth-str: ''
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: 🇺🇸US_130|349KB/s|K001-260618 [2cd11cc46435]
-  server: 38.6.222.132
-  port: 11008
-  type: hysteria
-  up: '11'
-  down: '55'
-  udp: true
-  auth-str: ''
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: 🇺🇸US_217|325KB/s|R002-260618 [5ddfc840e409]
-  server: 137.175.82.42
-  port: 20022
-  type: hysteria
-  up: '20'
-  down: '20'
-  udp: true
-  auth-str: ''
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: 🇫🇷FR_70|279KB/s|R002-260618 [7d494a62719f]
-  server: 195.154.44.227
-  port: 55668
-  type: hysteria
-  up: '20'
-  down: '20'
-  udp: true
-  auth-str: ''
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: 🇺🇸US_61|313KB/s|K001-260618 [9990c2be1675]
-  server: 137.175.82.43
-  port: 20022
-  type: hysteria
-  up: '20'
-  down: '20'
-  udp: true
-  auth-str: ''
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: 🇫🇷FR_24|264KB/s|K001-260618 [9a8dac8547c0]
-  server: 62.210.124.132
-  port: 24667
-  type: hysteria
-  up: '11'
-  down: '55'
-  udp: true
-  auth-str: ''
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: 🇫🇷FR_38|280KB/s|K001-260618 [9d673739abfb]
-  server: 163.172.117.163
-  port: 36699
-  type: hysteria
-  up: '11'
-  down: '55'
-  udp: true
-  auth-str: ''
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: 🇺🇸US_280|262KB/s|K001-260618 [b2135d4066f1]
-  server: 38.6.222.131
-  port: 11008
-  type: hysteria
-  up: '11'
-  down: '55'
-  udp: true
-  auth-str: ''
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: 🇫🇷FR_33|280KB/s|R002-260618 [c7c5ec8a3672]
-  server: 62.210.70.191
-  port: 24667
-  type: hysteria
-  up: '11'
-  down: '55'
-  udp: true
-  auth-str: ''
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: 🇺🇸US_279|285KB/s|K001-260618 [fcd6c3f60621]
-  server: 198.200.57.142
-  port: 22335
-  type: hysteria
-  up: '11'
-  down: '55'
-  udp: true
-  auth-str: ''
-  skip-cert-verify: true
   alpn:
   - h3
