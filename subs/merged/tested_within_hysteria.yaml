@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2026-12-23 05:46:04 UTC | 214 个节点
+# airport-hub 自动生成 | 2026-12-23 16:59:41 UTC | 247 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -94,7 +94,6 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (3)
   - 🇺🇸_US_美国_IPV4 (4)
   - 🇺🇸_US_美国_IPV4 (5)
-  - 🇺🇸_US_美国_IPV4 (7)
   - 🇺🇸_US_美国_IPV4 (8)
   - 🇺🇸_US_美国_IPV4 (9)
   - 🇺🇸_US_美国_IPV4 (10)
@@ -102,9 +101,14 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (12)
   - 🇺🇸_US_美国_IPV4 (13)
   - 🇺🇸_US_美国_IPV4 (14)
-  - 🇺🇸_US_美国_IPV4 (16)
-  - 🇫🇷_FR_法国_IPV4 (2)
+  - 🇫🇷_FR_法国_IPV4
+  - 🇺🇸_US_美国_IPV4 (15)
   - 🇺🇸_US_美国_IPV4 (17)
+  - 🇺🇸_US_美国_IPV4 (18)
+  - 🇺🇸_US_美国_IPV4 (19)
+  - 🇺🇸_US_美国_IPV4 (20)
+  - 🇫🇷_FR_法国_IPV4 (2)
+  - 🇺🇸_US_美国_IPV4 (21)
   - 🇫🇷_FR_法国_IPV4 (2) (2)
   - 🇺🇸_US_美国_IPV4 (3) (2)
   - 🇺🇸_US_美国_IPV4 (4) (2)
@@ -121,7 +125,6 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (3)
   - 🇺🇸_US_美国_IPV4 (4)
   - 🇺🇸_US_美国_IPV4 (5)
-  - 🇺🇸_US_美国_IPV4 (7)
   - 🇺🇸_US_美国_IPV4 (8)
   - 🇺🇸_US_美国_IPV4 (9)
   - 🇺🇸_US_美国_IPV4 (10)
@@ -129,9 +132,14 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (12)
   - 🇺🇸_US_美国_IPV4 (13)
   - 🇺🇸_US_美国_IPV4 (14)
-  - 🇺🇸_US_美国_IPV4 (16)
-  - 🇫🇷_FR_法国_IPV4 (2)
+  - 🇫🇷_FR_法国_IPV4
+  - 🇺🇸_US_美国_IPV4 (15)
   - 🇺🇸_US_美国_IPV4 (17)
+  - 🇺🇸_US_美国_IPV4 (18)
+  - 🇺🇸_US_美国_IPV4 (19)
+  - 🇺🇸_US_美国_IPV4 (20)
+  - 🇫🇷_FR_法国_IPV4 (2)
+  - 🇺🇸_US_美国_IPV4 (21)
   - 🇫🇷_FR_法国_IPV4 (2) (2)
   - 🇺🇸_US_美国_IPV4 (3) (2)
   - 🇺🇸_US_美国_IPV4 (4) (2)
@@ -218,7 +226,7 @@ proxies:
   sni: bing.com
   alpn:
   - h3
-- name: 🇺🇸_US_美国_IPV4 (7)
+- name: 🇺🇸_US_美国_IPV4 (8)
   server: 137.175.82.41
   port: 25674
   type: hysteria
@@ -230,7 +238,7 @@ proxies:
   sni: bing.com
   alpn:
   - h3
-- name: 🇺🇸_US_美国_IPV4 (8)
+- name: 🇺🇸_US_美国_IPV4 (9)
   server: 137.175.82.41
   port: 25673
   type: hysteria
@@ -242,7 +250,7 @@ proxies:
   sni: bing.com
   alpn:
   - h3
-- name: 🇺🇸_US_美国_IPV4 (9)
+- name: 🇺🇸_US_美国_IPV4 (10)
   server: 137.175.82.41
   port: 25672
   type: hysteria
@@ -254,7 +262,7 @@ proxies:
   sni: bing.com
   alpn:
   - h3
-- name: 🇺🇸_US_美国_IPV4 (10)
+- name: 🇺🇸_US_美国_IPV4 (11)
   server: 137.175.82.41
   port: 25671
   type: hysteria
@@ -266,7 +274,7 @@ proxies:
   sni: bing.com
   alpn:
   - h3
-- name: 🇺🇸_US_美国_IPV4 (11)
+- name: 🇺🇸_US_美国_IPV4 (12)
   server: 137.175.82.41
   port: 45678
   type: hysteria
@@ -278,7 +286,7 @@ proxies:
   sni: bing.com
   alpn:
   - h3
-- name: 🇺🇸_US_美国_IPV4 (12)
+- name: 🇺🇸_US_美国_IPV4 (13)
   server: 204.202.24.22
   port: 35678
   type: hysteria
@@ -290,7 +298,7 @@ proxies:
   sni: www.bing.com
   alpn:
   - h3
-- name: 🇺🇸_US_美国_IPV4 (13)
+- name: 🇺🇸_US_美国_IPV4 (14)
   server: 204.202.24.21
   port: 35678
   type: hysteria
@@ -302,7 +310,19 @@ proxies:
   sni: www.bing.com
   alpn:
   - h3
-- name: 🇺🇸_US_美国_IPV4 (14)
+- name: 🇫🇷_FR_法国_IPV4
+  server: 62.210.70.191
+  port: 33221
+  type: hysteria
+  up: '11'
+  down: '55'
+  udp: true
+  auth-str: dongtaiwang.com
+  skip-cert-verify: true
+  sni: bing.com
+  alpn:
+  - h3
+- name: 🇺🇸_US_美国_IPV4 (15)
   server: 204.202.24.20
   port: 35678
   type: hysteria
@@ -314,12 +334,48 @@ proxies:
   sni: www.bing.com
   alpn:
   - h3
-- name: 🇺🇸_US_美国_IPV4 (16)
+- name: 🇺🇸_US_美国_IPV4 (17)
   server: 137.175.82.42
   port: 20022
   type: hysteria
   up: '20'
   down: '20'
+  udp: true
+  auth-str: dongtaiwang.com
+  skip-cert-verify: true
+  sni: bing.com
+  alpn:
+  - h3
+- name: 🇺🇸_US_美国_IPV4 (18)
+  server: 137.175.82.41
+  port: 20022
+  type: hysteria
+  up: '11'
+  down: '55'
+  udp: true
+  auth-str: dongtaiwang.com
+  skip-cert-verify: true
+  sni: bing.com
+  alpn:
+  - h3
+- name: 🇺🇸_US_美国_IPV4 (19)
+  server: 38.6.222.132
+  port: 11008
+  type: hysteria
+  up: '11'
+  down: '55'
+  udp: true
+  auth-str: dongtaiwang.com
+  skip-cert-verify: true
+  sni: bing.com
+  alpn:
+  - h3
+- name: 🇺🇸_US_美国_IPV4 (20)
+  server: 38.6.222.131
+  port: 11008
+  type: hysteria
+  up: '11'
+  down: '55'
   udp: true
   auth-str: dongtaiwang.com
   skip-cert-verify: true
@@ -338,7 +394,7 @@ proxies:
   sni: bing.com
   alpn:
   - h3
-- name: 🇺🇸_US_美国_IPV4 (17)
+- name: 🇺🇸_US_美国_IPV4 (21)
   server: 198.200.57.142
   port: 22335
   type: hysteria

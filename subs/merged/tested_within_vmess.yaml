@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2026-12-23 05:46:04 UTC | 214 个节点
+# airport-hub 自动生成 | 2026-12-23 16:59:41 UTC | 247 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -151,10 +151,32 @@ proxy-groups:
   - AE阿拉伯(mibei77.com 米贝节点分享) (4)
   - AE阿拉伯(mibei77.com 米贝节点分享) (5)
   - 伊朗(mibei77.com 米贝节点分享)
-  - 瑞典(mibei77.com 米贝节点分享) (2)
-  - AE阿拉伯(mibei77.com 米贝节点分享) (9)
-  - 美国 加州
-  - 美国(yudou99.com 玉豆分享) (3)
+  - US美国(mibei77.com 米贝节点分享) (140)
+  - US美国(mibei77.com 米贝节点分享) (141)
+  - US美国(mibei77.com 米贝节点分享) (142)
+  - US美国(mibei77.com 米贝节点分享) (144)
+  - US美国(mibei77.com 米贝节点分享) (145)
+  - US美国(mibei77.com 米贝节点分享) (149)
+  - UA乌克兰(mibei77.com 米贝节点分享) (2)
+  - SG新加坡(mibei77.com 米贝节点分享) (8)
+  - GB英国(mibei77.com 米贝节点分享) (2)
+  - DE德国(mibei77.com 米贝节点分享) (10)
+  - AE阿拉伯(mibei77.com 米贝节点分享) (6)
+  - AE阿拉伯(mibei77.com 米贝节点分享) (7)
+  - 墨西哥(mibei77.com 米贝节点分享)
+  - 🇮🇹IT意大利
+  - 🇨🇦CA加拿大 (2)
+  - US美国(mibei77.com 米贝节点分享) (168)
+  - AE阿拉伯(mibei77.com 米贝节点分享) (12)
+  - 新西兰 V2CROSS.COM
+  - 英国 V2CROSS.COM
+  - DE VMESS-02 | free-nodes
+  - GB VMESS-03 | free-nodes
+  - 美国(yudou99.com 玉豆分享)
+  - 墨西哥(yudou99.com 玉豆分享)
+  - 美国(yudou99.com 玉豆分享) (5)
+  - 美国(yudou99.com 玉豆分享) (9)
+  - 美国(yudou99.com 玉豆分享) (10)
 - name: ♻️ 自动选择
   type: url-test
   url: https://cp.cloudflare.com/generate_204
@@ -225,10 +247,32 @@ proxy-groups:
   - AE阿拉伯(mibei77.com 米贝节点分享) (4)
   - AE阿拉伯(mibei77.com 米贝节点分享) (5)
   - 伊朗(mibei77.com 米贝节点分享)
-  - 瑞典(mibei77.com 米贝节点分享) (2)
-  - AE阿拉伯(mibei77.com 米贝节点分享) (9)
-  - 美国 加州
-  - 美国(yudou99.com 玉豆分享) (3)
+  - US美国(mibei77.com 米贝节点分享) (140)
+  - US美国(mibei77.com 米贝节点分享) (141)
+  - US美国(mibei77.com 米贝节点分享) (142)
+  - US美国(mibei77.com 米贝节点分享) (144)
+  - US美国(mibei77.com 米贝节点分享) (145)
+  - US美国(mibei77.com 米贝节点分享) (149)
+  - UA乌克兰(mibei77.com 米贝节点分享) (2)
+  - SG新加坡(mibei77.com 米贝节点分享) (8)
+  - GB英国(mibei77.com 米贝节点分享) (2)
+  - DE德国(mibei77.com 米贝节点分享) (10)
+  - AE阿拉伯(mibei77.com 米贝节点分享) (6)
+  - AE阿拉伯(mibei77.com 米贝节点分享) (7)
+  - 墨西哥(mibei77.com 米贝节点分享)
+  - 🇮🇹IT意大利
+  - 🇨🇦CA加拿大 (2)
+  - US美国(mibei77.com 米贝节点分享) (168)
+  - AE阿拉伯(mibei77.com 米贝节点分享) (12)
+  - 新西兰 V2CROSS.COM
+  - 英国 V2CROSS.COM
+  - DE VMESS-02 | free-nodes
+  - GB VMESS-03 | free-nodes
+  - 美国(yudou99.com 玉豆分享)
+  - 墨西哥(yudou99.com 玉豆分享)
+  - 美国(yudou99.com 玉豆分享) (5)
+  - 美国(yudou99.com 玉豆分享) (9)
+  - 美国(yudou99.com 玉豆分享) (10)
 - name: 🚑 故障转移
   type: fallback
   url: https://cp.cloudflare.com/generate_204
@@ -872,9 +916,19 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: 瑞典(mibei77.com 米贝节点分享) (2)
+- name: US美国(mibei77.com 米贝节点分享) (140)
   type: vmess
-  server: 151.247.88.69
+  server: 173.232.182.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: US美国(mibei77.com 米贝节点分享) (141)
+  type: vmess
+  server: 76.9.109.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -882,7 +936,147 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: AE阿拉伯(mibei77.com 米贝节点分享) (9)
+- name: US美国(mibei77.com 米贝节点分享) (142)
+  type: vmess
+  server: 173.232.182.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: US美国(mibei77.com 米贝节点分享) (144)
+  type: vmess
+  server: 158.173.6.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: US美国(mibei77.com 米贝节点分享) (145)
+  type: vmess
+  server: 173.232.182.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: US美国(mibei77.com 米贝节点分享) (149)
+  type: vmess
+  server: 40.27.216.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: UA乌克兰(mibei77.com 米贝节点分享) (2)
+  type: vmess
+  server: 188.191.111.58
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: SG新加坡(mibei77.com 米贝节点分享) (8)
+  type: vmess
+  server: 158.173.142.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: GB英国(mibei77.com 米贝节点分享) (2)
+  type: vmess
+  server: 82.153.62.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: DE德国(mibei77.com 米贝节点分享) (10)
+  type: vmess
+  server: 64.204.147.197
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: AE阿拉伯(mibei77.com 米贝节点分享) (6)
+  type: vmess
+  server: 151.247.88.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: AE阿拉伯(mibei77.com 米贝节点分享) (7)
+  type: vmess
+  server: 151.247.88.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: 墨西哥(mibei77.com 米贝节点分享)
+  type: vmess
+  server: 151.242.20.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: 🇮🇹IT意大利
+  type: vmess
+  server: 202.50.253.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: 🇨🇦CA加拿大 (2)
+  type: vmess
+  server: 178.93.212.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: US美国(mibei77.com 米贝节点分享) (168)
+  type: vmess
+  server: 173.232.182.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: AE阿拉伯(mibei77.com 米贝节点分享) (12)
   type: vmess
   server: 151.247.88.62
   port: 1270
@@ -892,9 +1086,19 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: 美国 加州
+- name: 新西兰 V2CROSS.COM
   type: vmess
-  server: 64.204.147.125
+  server: 202.50.253.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: 英国 V2CROSS.COM
+  type: vmess
+  server: 82.153.62.89
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -902,7 +1106,47 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: 美国(yudou99.com 玉豆分享) (3)
+- name: DE VMESS-02 | free-nodes
+  type: vmess
+  server: 64.204.147.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: GB VMESS-03 | free-nodes
+  type: vmess
+  server: 202.50.253.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: 美国(yudou99.com 玉豆分享)
+  type: vmess
+  server: 173.232.182.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: 墨西哥(yudou99.com 玉豆分享)
+  type: vmess
+  server: 151.242.20.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: 美国(yudou99.com 玉豆分享) (5)
   type: vmess
   server: 76.9.109.78
   port: 11371
@@ -915,3 +1159,23 @@ proxies:
   alpn:
   - h2
   - http/1.1
+- name: 美国(yudou99.com 玉豆分享) (9)
+  type: vmess
+  server: 40.27.216.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: 美国(yudou99.com 玉豆分享) (10)
+  type: vmess
+  server: 40.27.216.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
