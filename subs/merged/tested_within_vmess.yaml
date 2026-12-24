@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2026-12-24 11:09:43 UTC | 257 个节点
+# airport-hub 自动生成 | 2026-12-24 20:59:59 UTC | 252 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -160,7 +160,7 @@ proxy-groups:
   - UA乌克兰(mibei77.com 米贝节点分享) (2)
   - SG新加坡(mibei77.com 米贝节点分享) (8)
   - GB英国(mibei77.com 米贝节点分享) (2)
-  - DE德国(mibei77.com 米贝节点分享) (10)
+  - DE德国(mibei77.com 米贝节点分享) (9)
   - AE阿拉伯(mibei77.com 米贝节点分享) (6)
   - AE阿拉伯(mibei77.com 米贝节点分享) (7)
   - 墨西哥(mibei77.com 米贝节点分享)
@@ -168,15 +168,8 @@ proxy-groups:
   - 🇨🇦CA加拿大 (2)
   - US美国(mibei77.com 米贝节点分享) (168)
   - AE阿拉伯(mibei77.com 米贝节点分享) (12)
-  - 新西兰 V2CROSS.COM
-  - 英国 V2CROSS.COM
-  - DE VMESS-02 | free-nodes
-  - GB VMESS-03 | free-nodes
-  - 美国(yudou99.com 玉豆分享)
-  - 墨西哥(yudou99.com 玉豆分享)
-  - 美国(yudou99.com 玉豆分享) (5)
-  - 美国(yudou99.com 玉豆分享) (9)
-  - 美国(yudou99.com 玉豆分享) (10)
+  - GB VMESS-11 | free-nodes
+  - 美国(yudou99.com 玉豆分享) (4)
 - name: ♻️ 自动选择
   type: url-test
   url: https://cp.cloudflare.com/generate_204
@@ -256,7 +249,7 @@ proxy-groups:
   - UA乌克兰(mibei77.com 米贝节点分享) (2)
   - SG新加坡(mibei77.com 米贝节点分享) (8)
   - GB英国(mibei77.com 米贝节点分享) (2)
-  - DE德国(mibei77.com 米贝节点分享) (10)
+  - DE德国(mibei77.com 米贝节点分享) (9)
   - AE阿拉伯(mibei77.com 米贝节点分享) (6)
   - AE阿拉伯(mibei77.com 米贝节点分享) (7)
   - 墨西哥(mibei77.com 米贝节点分享)
@@ -264,15 +257,8 @@ proxy-groups:
   - 🇨🇦CA加拿大 (2)
   - US美国(mibei77.com 米贝节点分享) (168)
   - AE阿拉伯(mibei77.com 米贝节点分享) (12)
-  - 新西兰 V2CROSS.COM
-  - 英国 V2CROSS.COM
-  - DE VMESS-02 | free-nodes
-  - GB VMESS-03 | free-nodes
-  - 美国(yudou99.com 玉豆分享)
-  - 墨西哥(yudou99.com 玉豆分享)
-  - 美国(yudou99.com 玉豆分享) (5)
-  - 美国(yudou99.com 玉豆分享) (9)
-  - 美国(yudou99.com 玉豆分享) (10)
+  - GB VMESS-11 | free-nodes
+  - 美国(yudou99.com 玉豆分享) (4)
 - name: 🚑 故障转移
   type: fallback
   url: https://cp.cloudflare.com/generate_204
@@ -1006,7 +992,7 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: DE德国(mibei77.com 米贝节点分享) (10)
+- name: DE德国(mibei77.com 米贝节点分享) (9)
   type: vmess
   server: 64.204.147.197
   port: 1270
@@ -1086,9 +1072,9 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: 新西兰 V2CROSS.COM
+- name: GB VMESS-11 | free-nodes
   type: vmess
-  server: 202.50.253.33
+  server: 151.247.88.69
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1096,57 +1082,7 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: 英国 V2CROSS.COM
-  type: vmess
-  server: 82.153.62.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: DE VMESS-02 | free-nodes
-  type: vmess
-  server: 64.204.147.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: GB VMESS-03 | free-nodes
-  type: vmess
-  server: 202.50.253.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: 美国(yudou99.com 玉豆分享)
-  type: vmess
-  server: 173.232.182.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: 墨西哥(yudou99.com 玉豆分享)
-  type: vmess
-  server: 151.242.20.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: 美国(yudou99.com 玉豆分享) (5)
+- name: 美国(yudou99.com 玉豆分享) (4)
   type: vmess
   server: 76.9.109.78
   port: 11371
@@ -1159,23 +1095,3 @@ proxies:
   alpn:
   - h2
   - http/1.1
-- name: 美国(yudou99.com 玉豆分享) (9)
-  type: vmess
-  server: 40.27.216.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: 美国(yudou99.com 玉豆分享) (10)
-  type: vmess
-  server: 40.27.216.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
