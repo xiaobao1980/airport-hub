@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2026-12-25 02:07:17 UTC | 272 个节点
+# airport-hub 自动生成 | 2026-12-25 11:18:43 UTC | 236 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -110,7 +110,6 @@ proxy-groups:
   - 🇫🇷_FR_法国_IPV4 (2)
   - 🇺🇸_US_美国_IPV4 (21)
   - 🇫🇷_FR_法国_IPV4 (2) (2)
-  - 🇺🇸_US_美国_IPV4 (3) (2)
   - 🇺🇸_US_美国_IPV4 (4) (2)
 - name: ♻️ 自动选择
   type: url-test
@@ -141,7 +140,6 @@ proxy-groups:
   - 🇫🇷_FR_法国_IPV4 (2)
   - 🇺🇸_US_美国_IPV4 (21)
   - 🇫🇷_FR_法国_IPV4 (2) (2)
-  - 🇺🇸_US_美国_IPV4 (3) (2)
   - 🇺🇸_US_美国_IPV4 (4) (2)
 - name: 🚑 故障转移
   type: fallback
@@ -409,18 +407,6 @@ proxies:
 - name: 🇫🇷_FR_法国_IPV4 (2) (2)
   server: 62.210.28.175
   port: 24667
-  type: hysteria
-  up: '11'
-  down: '55'
-  udp: true
-  auth-str: dongtaiwang.com
-  skip-cert-verify: true
-  sni: bing.com
-  alpn:
-  - h3
-- name: 🇺🇸_US_美国_IPV4 (3) (2)
-  server: 137.175.82.44
-  port: 20022
   type: hysteria
   up: '11'
   down: '55'

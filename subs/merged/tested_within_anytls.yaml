@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2026-12-25 02:07:17 UTC | 272 个节点
+# airport-hub 自动生成 | 2026-12-25 11:18:43 UTC | 236 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -89,11 +89,8 @@ proxy-groups:
   - ♻️ 自动选择
   - 🚑 故障转移
   - DIRECT
-  - 🇹🇼_TW_台湾_IPV4
-  - 🇹🇼_TW_台湾_IPV4 (2)
   - 🇭🇰_HK_香港_IPV4
   - 🇭🇰HK香港丨yoyapai.com (2)
-  - TW台湾(mibei77.com 米贝节点分享)
 - name: ♻️ 自动选择
   type: url-test
   url: https://cp.cloudflare.com/generate_204
@@ -102,11 +99,8 @@ proxy-groups:
   timeout: 3000
   tolerance: 200
   proxies: &id001
-  - 🇹🇼_TW_台湾_IPV4
-  - 🇹🇼_TW_台湾_IPV4 (2)
   - 🇭🇰_HK_香港_IPV4
   - 🇭🇰HK香港丨yoyapai.com (2)
-  - TW台湾(mibei77.com 米贝节点分享)
 - name: 🚑 故障转移
   type: fallback
   url: https://cp.cloudflare.com/generate_204
@@ -130,22 +124,6 @@ proxy-groups:
   - 🚑 故障转移
   - DIRECT
 proxies:
-- name: 🇹🇼_TW_台湾_IPV4
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 0324fbc29561
-  udp: true
-  sni: px.ads.linkedin.com
-  skip-cert-verify: true
-- name: 🇹🇼_TW_台湾_IPV4 (2)
-  server: rtifgjdr.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 2902c46c8493
-  udp: true
-  sni: docs.microsoft.com
-  skip-cert-verify: true
 - name: 🇭🇰_HK_香港_IPV4
   server: ibsdsf.df6h451rh.xin
   port: 443
@@ -161,12 +139,4 @@ proxies:
   password: 0324fbc29561
   udp: true
   sni: images.ctfassets.net
-  skip-cert-verify: true
-- name: TW台湾(mibei77.com 米贝节点分享)
-  server: er8u54dh.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 2902c46c8493
-  udp: true
-  sni: px.ads.linkedin.com
   skip-cert-verify: true
