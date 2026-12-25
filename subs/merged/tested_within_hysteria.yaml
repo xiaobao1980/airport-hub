@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2026-12-25 11:18:43 UTC | 236 个节点
+# airport-hub 自动生成 | 2026-12-25 21:05:02 UTC | 250 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -108,8 +108,9 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (19)
   - 🇺🇸_US_美国_IPV4 (20)
   - 🇫🇷_FR_法国_IPV4 (2)
-  - 🇺🇸_US_美国_IPV4 (21)
+  - 🇺🇸_US_美国_IPV4 (16)
   - 🇫🇷_FR_法国_IPV4 (2) (2)
+  - 🇺🇸_US_美国_IPV4 (3) (2)
   - 🇺🇸_US_美国_IPV4 (4) (2)
 - name: ♻️ 自动选择
   type: url-test
@@ -138,8 +139,9 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (19)
   - 🇺🇸_US_美国_IPV4 (20)
   - 🇫🇷_FR_法国_IPV4 (2)
-  - 🇺🇸_US_美国_IPV4 (21)
+  - 🇺🇸_US_美国_IPV4 (16)
   - 🇫🇷_FR_法国_IPV4 (2) (2)
+  - 🇺🇸_US_美国_IPV4 (3) (2)
   - 🇺🇸_US_美国_IPV4 (4) (2)
 - name: 🚑 故障转移
   type: fallback
@@ -392,7 +394,7 @@ proxies:
   sni: bing.com
   alpn:
   - h3
-- name: 🇺🇸_US_美国_IPV4 (21)
+- name: 🇺🇸_US_美国_IPV4 (16)
   server: 198.200.57.142
   port: 22335
   type: hysteria
@@ -407,6 +409,18 @@ proxies:
 - name: 🇫🇷_FR_法国_IPV4 (2) (2)
   server: 62.210.28.175
   port: 24667
+  type: hysteria
+  up: '11'
+  down: '55'
+  udp: true
+  auth-str: dongtaiwang.com
+  skip-cert-verify: true
+  sni: bing.com
+  alpn:
+  - h3
+- name: 🇺🇸_US_美国_IPV4 (3) (2)
+  server: 137.175.82.44
+  port: 20022
   type: hysteria
   up: '11'
   down: '55'
