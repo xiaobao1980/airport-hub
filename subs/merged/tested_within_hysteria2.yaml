@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2026-12-23 16:59:41 UTC | 247 个节点
+# airport-hub 自动生成 | 2026-12-26 19:54:28 UTC | 240 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -89,7 +89,8 @@ proxy-groups:
   - ♻️ 自动选择
   - 🚑 故障转移
   - DIRECT
-  - 🇺🇸_US_美国_IPV4 (6)
+  - 泰国(mibei77.com 米贝节点分享)
+  - JP日本(mibei77.com 米贝节点分享) (7)
 - name: ♻️ 自动选择
   type: url-test
   url: https://cp.cloudflare.com/generate_204
@@ -98,7 +99,8 @@ proxy-groups:
   timeout: 3000
   tolerance: 200
   proxies: &id001
-  - 🇺🇸_US_美国_IPV4 (6)
+  - 泰国(mibei77.com 米贝节点分享)
+  - JP日本(mibei77.com 米贝节点分享) (7)
 - name: 🚑 故障转移
   type: fallback
   url: https://cp.cloudflare.com/generate_204
@@ -122,11 +124,17 @@ proxy-groups:
   - 🚑 故障转移
   - DIRECT
 proxies:
-- name: 🇺🇸_US_美国_IPV4 (6)
-  server: 132.145.137.155
-  port: 51000
+- name: 泰国(mibei77.com 米贝节点分享)
+  server: hy0.kipfel.dev
+  port: 33000
   type: hysteria2
-  password: fa7b6d8d-ace2-4721-ada4-520dec6d21b4
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
   udp: true
-  sni: cn.cremedelamer.com
-  skip-cert-verify: true
+  sni: hy0.kipfel.dev
+- name: JP日本(mibei77.com 米贝节点分享) (7)
+  server: hy2.kipfel.dev
+  port: 33000
+  type: hysteria2
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
+  udp: true
+  sni: hy2.kipfel.dev

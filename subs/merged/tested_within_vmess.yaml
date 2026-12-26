@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2026-12-26 10:47:40 UTC | 244 个节点
+# airport-hub 自动生成 | 2026-12-26 19:54:28 UTC | 240 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -157,38 +157,32 @@ proxy-groups:
   - 🇺🇸US美国 (2)
   - 🇨🇦CA加拿大 (2)
   - 🇮🇹IT意大利 (2)
-  - US美国(mibei77.com 米贝节点分享) (138)
-  - US美国(mibei77.com 米贝节点分享) (139)
-  - US美国(mibei77.com 米贝节点分享) (141)
-  - US美国(mibei77.com 米贝节点分享) (144)
-  - UA乌克兰(mibei77.com 米贝节点分享) (2)
-  - SG新加坡(mibei77.com 米贝节点分享) (8)
-  - GB英国(mibei77.com 米贝节点分享) (2)
+  - 🇳🇬NG尼日利亚
+  - 🇮🇹IT意大利 (3)
+  - US美国(mibei77.com 米贝节点分享) (170)
+  - US美国(mibei77.com 米贝节点分享) (171)
+  - US美国(mibei77.com 米贝节点分享) (172)
+  - JP日本(mibei77.com 米贝节点分享) (9)
   - DE德国(mibei77.com 米贝节点分享) (9)
-  - AE阿拉伯(mibei77.com 米贝节点分享) (6)
-  - AE阿拉伯(mibei77.com 米贝节点分享) (7)
-  - 墨西哥(mibei77.com 米贝节点分享)
-  - US美国(mibei77.com 米贝节点分享) (174)
-  - US美国(mibei77.com 米贝节点分享) (175)
-  - US美国(mibei77.com 米贝节点分享) (176)
-  - US美国(mibei77.com 米贝节点分享) (177)
-  - US美国(mibei77.com 米贝节点分享) (178)
-  - US美国(mibei77.com 米贝节点分享) (179)
-  - US美国(mibei77.com 米贝节点分享) (180)
-  - US美国(mibei77.com 米贝节点分享) (181)
-  - US美国(mibei77.com 米贝节点分享) (182)
-  - US美国(mibei77.com 米贝节点分享) (183)
-  - 墨西哥(mibei77.com 米贝节点分享) (2)
-  - GB英国(mibei77.com 米贝节点分享) (5)
-  - AE阿拉伯(mibei77.com 米贝节点分享) (9)
-  - AE阿拉伯(mibei77.com 米贝节点分享) (10)
+  - DE德国(mibei77.com 米贝节点分享) (10)
+  - DE德国(mibei77.com 米贝节点分享) (11)
+  - DE德国(mibei77.com 米贝节点分享) (12)
+  - DE德国(mibei77.com 米贝节点分享) (13)
+  - DE德国(mibei77.com 米贝节点分享) (15)
+  - 巴西(mibei77.com 米贝节点分享)
+  - 巴西(mibei77.com 米贝节点分享) (2)
+  - 巴西(mibei77.com 米贝节点分享) (4)
+  - 巴西(mibei77.com 米贝节点分享) (8)
+  - 巴西(mibei77.com 米贝节点分享) (9)
+  - 德国_黑森州_06
+  - 德国_黑森州_10
+  - 新加坡_NorthWest_02
   - 比利时(mibei77.com 米贝节点分享)
-  - 尼日利亚(mibei77.com 米贝节点分享)
-  - 以色列(mibei77.com 米贝节点分享) (4)
+  - 以色列(mibei77.com 米贝节点分享) (3)
   - GB英国(mibei77.com 米贝节点分享) (6)
-  - NL荷兰(mibei77.com 米贝节点分享) (16)
-  - US美国(mibei77.com 米贝节点分享) (189)
-  - 美国(yudou99.com 玉豆分享) (10)
+  - NL荷兰(mibei77.com 米贝节点分享) (17)
+  - US美国(mibei77.com 米贝节点分享) (183)
+  - 美国(yudou99.com 玉豆分享) (11)
 - name: ♻️ 自动选择
   type: url-test
   url: https://cp.cloudflare.com/generate_204
@@ -265,38 +259,32 @@ proxy-groups:
   - 🇺🇸US美国 (2)
   - 🇨🇦CA加拿大 (2)
   - 🇮🇹IT意大利 (2)
-  - US美国(mibei77.com 米贝节点分享) (138)
-  - US美国(mibei77.com 米贝节点分享) (139)
-  - US美国(mibei77.com 米贝节点分享) (141)
-  - US美国(mibei77.com 米贝节点分享) (144)
-  - UA乌克兰(mibei77.com 米贝节点分享) (2)
-  - SG新加坡(mibei77.com 米贝节点分享) (8)
-  - GB英国(mibei77.com 米贝节点分享) (2)
+  - 🇳🇬NG尼日利亚
+  - 🇮🇹IT意大利 (3)
+  - US美国(mibei77.com 米贝节点分享) (170)
+  - US美国(mibei77.com 米贝节点分享) (171)
+  - US美国(mibei77.com 米贝节点分享) (172)
+  - JP日本(mibei77.com 米贝节点分享) (9)
   - DE德国(mibei77.com 米贝节点分享) (9)
-  - AE阿拉伯(mibei77.com 米贝节点分享) (6)
-  - AE阿拉伯(mibei77.com 米贝节点分享) (7)
-  - 墨西哥(mibei77.com 米贝节点分享)
-  - US美国(mibei77.com 米贝节点分享) (174)
-  - US美国(mibei77.com 米贝节点分享) (175)
-  - US美国(mibei77.com 米贝节点分享) (176)
-  - US美国(mibei77.com 米贝节点分享) (177)
-  - US美国(mibei77.com 米贝节点分享) (178)
-  - US美国(mibei77.com 米贝节点分享) (179)
-  - US美国(mibei77.com 米贝节点分享) (180)
-  - US美国(mibei77.com 米贝节点分享) (181)
-  - US美国(mibei77.com 米贝节点分享) (182)
-  - US美国(mibei77.com 米贝节点分享) (183)
-  - 墨西哥(mibei77.com 米贝节点分享) (2)
-  - GB英国(mibei77.com 米贝节点分享) (5)
-  - AE阿拉伯(mibei77.com 米贝节点分享) (9)
-  - AE阿拉伯(mibei77.com 米贝节点分享) (10)
+  - DE德国(mibei77.com 米贝节点分享) (10)
+  - DE德国(mibei77.com 米贝节点分享) (11)
+  - DE德国(mibei77.com 米贝节点分享) (12)
+  - DE德国(mibei77.com 米贝节点分享) (13)
+  - DE德国(mibei77.com 米贝节点分享) (15)
+  - 巴西(mibei77.com 米贝节点分享)
+  - 巴西(mibei77.com 米贝节点分享) (2)
+  - 巴西(mibei77.com 米贝节点分享) (4)
+  - 巴西(mibei77.com 米贝节点分享) (8)
+  - 巴西(mibei77.com 米贝节点分享) (9)
+  - 德国_黑森州_06
+  - 德国_黑森州_10
+  - 新加坡_NorthWest_02
   - 比利时(mibei77.com 米贝节点分享)
-  - 尼日利亚(mibei77.com 米贝节点分享)
-  - 以色列(mibei77.com 米贝节点分享) (4)
+  - 以色列(mibei77.com 米贝节点分享) (3)
   - GB英国(mibei77.com 米贝节点分享) (6)
-  - NL荷兰(mibei77.com 米贝节点分享) (16)
-  - US美国(mibei77.com 米贝节点分享) (189)
-  - 美国(yudou99.com 玉豆分享) (10)
+  - NL荷兰(mibei77.com 米贝节点分享) (17)
+  - US美国(mibei77.com 米贝节点分享) (183)
+  - 美国(yudou99.com 玉豆分享) (11)
 - name: 🚑 故障转移
   type: fallback
   url: https://cp.cloudflare.com/generate_204
@@ -998,29 +986,9 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: US美国(mibei77.com 米贝节点分享) (138)
+- name: 🇳🇬NG尼日利亚
   type: vmess
-  server: 173.232.182.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: US美国(mibei77.com 米贝节点分享) (139)
-  type: vmess
-  server: 173.232.182.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: US美国(mibei77.com 米贝节点分享) (141)
-  type: vmess
-  server: 173.232.182.114
+  server: 31.57.98.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1028,9 +996,9 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: US美国(mibei77.com 米贝节点分享) (144)
+- name: 🇮🇹IT意大利 (3)
   type: vmess
-  server: 40.27.216.51
+  server: 202.50.253.69
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1038,9 +1006,9 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: UA乌克兰(mibei77.com 米贝节点分享) (2)
+- name: US美国(mibei77.com 米贝节点分享) (170)
   type: vmess
-  server: 188.191.111.58
+  server: 68.67.199.44
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1048,9 +1016,9 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: SG新加坡(mibei77.com 米贝节点分享) (8)
+- name: US美国(mibei77.com 米贝节点分享) (171)
   type: vmess
-  server: 158.173.142.8
+  server: 188.208.48.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1058,9 +1026,19 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: GB英国(mibei77.com 米贝节点分享) (2)
+- name: US美国(mibei77.com 米贝节点分享) (172)
   type: vmess
-  server: 82.153.62.42
+  server: 188.208.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: JP日本(mibei77.com 米贝节点分享) (9)
+  type: vmess
+  server: 87.229.48.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1070,37 +1048,7 @@ proxies:
   tls: true
 - name: DE德国(mibei77.com 米贝节点分享) (9)
   type: vmess
-  server: 64.204.147.197
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: AE阿拉伯(mibei77.com 米贝节点分享) (6)
-  type: vmess
-  server: 151.247.88.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: AE阿拉伯(mibei77.com 米贝节点分享) (7)
-  type: vmess
-  server: 151.247.88.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: 墨西哥(mibei77.com 米贝节点分享)
-  type: vmess
-  server: 151.242.20.33
+  server: 64.204.147.69
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1108,9 +1056,9 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: US美国(mibei77.com 米贝节点分享) (174)
+- name: DE德国(mibei77.com 米贝节点分享) (10)
   type: vmess
-  server: 176.126.194.35
+  server: 185.176.204.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1118,9 +1066,59 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: US美国(mibei77.com 米贝节点分享) (175)
+- name: DE德国(mibei77.com 米贝节点分享) (11)
   type: vmess
-  server: 76.9.109.42
+  server: 64.204.147.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: DE德国(mibei77.com 米贝节点分享) (12)
+  type: vmess
+  server: 64.204.147.251
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: DE德国(mibei77.com 米贝节点分享) (13)
+  type: vmess
+  server: 64.204.147.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: DE德国(mibei77.com 米贝节点分享) (15)
+  type: vmess
+  server: 64.204.147.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: 巴西(mibei77.com 米贝节点分享)
+  type: vmess
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: 巴西(mibei77.com 米贝节点分享) (2)
+  type: vmess
+  server: 151.244.213.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1128,99 +1126,9 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: US美国(mibei77.com 米贝节点分享) (176)
+- name: 巴西(mibei77.com 米贝节点分享) (4)
   type: vmess
-  server: 173.232.182.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: US美国(mibei77.com 米贝节点分享) (177)
-  type: vmess
-  server: 76.9.109.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: US美国(mibei77.com 米贝节点分享) (178)
-  type: vmess
-  server: 173.232.182.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: US美国(mibei77.com 米贝节点分享) (179)
-  type: vmess
-  server: 76.9.109.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: US美国(mibei77.com 米贝节点分享) (180)
-  type: vmess
-  server: 40.27.216.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: US美国(mibei77.com 米贝节点分享) (181)
-  type: vmess
-  server: 40.27.216.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: US美国(mibei77.com 米贝节点分享) (182)
-  type: vmess
-  server: 185.122.130.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: US美国(mibei77.com 米贝节点分享) (183)
-  type: vmess
-  server: 185.122.130.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: 墨西哥(mibei77.com 米贝节点分享) (2)
-  type: vmess
-  server: 151.242.20.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: GB英国(mibei77.com 米贝节点分享) (5)
-  type: vmess
-  server: 82.153.62.169
+  server: 151.244.213.51
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1228,9 +1136,29 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: AE阿拉伯(mibei77.com 米贝节点分享) (9)
+- name: 巴西(mibei77.com 米贝节点分享) (8)
   type: vmess
-  server: 151.247.88.71
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: 巴西(mibei77.com 米贝节点分享) (9)
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: 德国_黑森州_06
+  type: vmess
+  server: 64.204.147.71
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1238,9 +1166,19 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: AE阿拉伯(mibei77.com 米贝节点分享) (10)
+- name: 德国_黑森州_10
   type: vmess
-  server: 151.247.88.15
+  server: 151.242.31.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: 新加坡_NorthWest_02
+  type: vmess
+  server: 91.124.168.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1258,17 +1196,7 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: 尼日利亚(mibei77.com 米贝节点分享)
-  type: vmess
-  server: 31.57.98.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: 以色列(mibei77.com 米贝节点分享) (4)
+- name: 以色列(mibei77.com 米贝节点分享) (3)
   type: vmess
   server: 79.176.255.6
   port: 11371
@@ -1288,7 +1216,7 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: NL荷兰(mibei77.com 米贝节点分享) (16)
+- name: NL荷兰(mibei77.com 米贝节点分享) (17)
   type: vmess
   server: 217.217.212.51
   port: 11371
@@ -1298,7 +1226,7 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: US美国(mibei77.com 米贝节点分享) (189)
+- name: US美国(mibei77.com 米贝节点分享) (183)
   type: vmess
   server: 185.230.230.17
   port: 1270
@@ -1308,7 +1236,7 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: 美国(yudou99.com 玉豆分享) (10)
+- name: 美国(yudou99.com 玉豆分享) (11)
   type: vmess
   server: 76.9.109.78
   port: 11371

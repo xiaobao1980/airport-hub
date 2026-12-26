@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2026-12-26 10:47:40 UTC | 244 个节点
+# airport-hub 自动生成 | 2026-12-26 19:54:28 UTC | 240 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -89,8 +89,10 @@ proxy-groups:
   - ♻️ 自动选择
   - 🚑 故障转移
   - DIRECT
-  - DE德国(mibei77.com 米贝节点分享) (12)
-  - GB英国(mibei77.com 米贝节点分享) (7)
+  - GB英国(mibei77.com 米贝节点分享) (3)
+  - GB英国(mibei77.com 米贝节点分享) (4)
+  - DE德国(mibei77.com 米贝节点分享) (7)
+  - US美国(mibei77.com 米贝节点分享) (169)
 - name: ♻️ 自动选择
   type: url-test
   url: https://cp.cloudflare.com/generate_204
@@ -99,8 +101,10 @@ proxy-groups:
   timeout: 3000
   tolerance: 200
   proxies: &id001
-  - DE德国(mibei77.com 米贝节点分享) (12)
-  - GB英国(mibei77.com 米贝节点分享) (7)
+  - GB英国(mibei77.com 米贝节点分享) (3)
+  - GB英国(mibei77.com 米贝节点分享) (4)
+  - DE德国(mibei77.com 米贝节点分享) (7)
+  - US美国(mibei77.com 米贝节点分享) (169)
 - name: 🚑 故障转移
   type: fallback
   url: https://cp.cloudflare.com/generate_204
@@ -124,16 +128,28 @@ proxy-groups:
   - 🚑 故障转移
   - DIRECT
 proxies:
-- name: DE德国(mibei77.com 米贝节点分享) (12)
-  server: de004.fjolskylduoryggisverndar.com
-  port: 443
-  type: anytls
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  udp: true
-- name: GB英国(mibei77.com 米贝节点分享) (7)
+- name: GB英国(mibei77.com 米贝节点分享) (3)
   server: gb011.fjolskylduoryggisverndar.com
   port: 443
   type: anytls
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   udp: true
   sni: gb011.fjolskylduoryggisverndar.com
+- name: GB英国(mibei77.com 米贝节点分享) (4)
+  server: gb011.fjolskylduoryggisverndar.com
+  port: 443
+  type: anytls
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  udp: true
+- name: DE德国(mibei77.com 米贝节点分享) (7)
+  server: de004.fjolskylduoryggisverndar.com
+  port: 443
+  type: anytls
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  udp: true
+- name: US美国(mibei77.com 米贝节点分享) (169)
+  server: us010.fjolskylduoryggisverndar.com
+  port: 443
+  type: anytls
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  udp: true

@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2026-12-26 10:47:40 UTC | 244 个节点
+# airport-hub 自动生成 | 2026-12-26 19:54:28 UTC | 240 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -89,7 +89,8 @@ proxy-groups:
   - ♻️ 自动选择
   - 🚑 故障转移
   - DIRECT
-  - 🇬🇧_GB_英国
+  - 香港_Kowloon_02
+  - 日本_Tokyo_01
 - name: ♻️ 自动选择
   type: url-test
   url: https://cp.cloudflare.com/generate_204
@@ -98,7 +99,8 @@ proxy-groups:
   timeout: 3000
   tolerance: 200
   proxies: &id001
-  - 🇬🇧_GB_英国
+  - 香港_Kowloon_02
+  - 日本_Tokyo_01
 - name: 🚑 故障转移
   type: fallback
   url: https://cp.cloudflare.com/generate_204
@@ -122,10 +124,20 @@ proxy-groups:
   - 🚑 故障转移
   - DIRECT
 proxies:
-- name: 🇬🇧_GB_英国
-  server: 178.79.139.233
-  port: 443
+- name: 香港_Kowloon_02
+  server: 152.175.12.244
+  port: 55619
   type: trojan
-  password: 1ccce299-713e-466a-ba1e-0f2cef5ae0da
+  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
   udp: true
+  servername: www.biliimg.com
+  skip-cert-verify: true
+- name: 日本_Tokyo_01
+  server: sclass-c2.catcat321.com
+  port: 20003
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  udp: true
+  servername: sclass-c2.catcat321.com
+  client-fingerprint: chrome
   skip-cert-verify: true
