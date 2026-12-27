@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2026-12-27 10:56:28 UTC | 245 个节点
+# airport-hub 自动生成 | 2026-12-27 20:20:10 UTC | 248 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -151,14 +151,14 @@ proxy-groups:
   - AE阿拉伯(mibei77.com 米贝节点分享) (4)
   - AE阿拉伯(mibei77.com 米贝节点分享) (5)
   - 伊朗(mibei77.com 米贝节点分享)
-  - 🇩🇪DE德国
+  - 🇳🇬NG尼日利亚
   - 🇮🇹IT意大利
   - 🇺🇸US美国
   - 🇺🇸US美国 (2)
   - 🇨🇦CA加拿大 (2)
   - 🇮🇹IT意大利 (2)
-  - 🇳🇬NG尼日利亚
   - 🇮🇹IT意大利 (3)
+  - 🇩🇪DE德国
   - US美国(mibei77.com 米贝节点分享) (170)
   - US美国(mibei77.com 米贝节点分享) (171)
   - US美国(mibei77.com 米贝节点分享) (172)
@@ -174,14 +174,18 @@ proxy-groups:
   - 巴西(mibei77.com 米贝节点分享) (4)
   - 巴西(mibei77.com 米贝节点分享) (8)
   - 巴西(mibei77.com 米贝节点分享) (9)
-  - 德国_黑森州_06
-  - 德国_黑森州_10
+  - US美国(mibei77.com 米贝节点分享) (183)
+  - MX墨西哥(mibei77.com 米贝节点分享) (3)
+  - GB英国(mibei77.com 米贝节点分享) (6)
+  - BR巴西(mibei77.com 米贝节点分享)
+  - BR巴西(mibei77.com 米贝节点分享) (4)
+  - 伊朗(mibei77.com 米贝节点分享) (2)
+  - 伊朗(mibei77.com 米贝节点分享) (3)
   - 新加坡_NorthWest_02
   - 比利时(mibei77.com 米贝节点分享)
   - 以色列(mibei77.com 米贝节点分享) (3)
-  - GB英国(mibei77.com 米贝节点分享) (6)
-  - NL荷兰(mibei77.com 米贝节点分享) (17)
-  - US美国(mibei77.com 米贝节点分享) (183)
+  - GB英国(mibei77.com 米贝节点分享) (7)
+  - US美国(mibei77.com 米贝节点分享) (192)
   - 美国(yudou99.com 玉豆分享) (11)
 - name: ♻️ 自动选择
   type: url-test
@@ -253,14 +257,14 @@ proxy-groups:
   - AE阿拉伯(mibei77.com 米贝节点分享) (4)
   - AE阿拉伯(mibei77.com 米贝节点分享) (5)
   - 伊朗(mibei77.com 米贝节点分享)
-  - 🇩🇪DE德国
+  - 🇳🇬NG尼日利亚
   - 🇮🇹IT意大利
   - 🇺🇸US美国
   - 🇺🇸US美国 (2)
   - 🇨🇦CA加拿大 (2)
   - 🇮🇹IT意大利 (2)
-  - 🇳🇬NG尼日利亚
   - 🇮🇹IT意大利 (3)
+  - 🇩🇪DE德国
   - US美国(mibei77.com 米贝节点分享) (170)
   - US美国(mibei77.com 米贝节点分享) (171)
   - US美国(mibei77.com 米贝节点分享) (172)
@@ -276,14 +280,18 @@ proxy-groups:
   - 巴西(mibei77.com 米贝节点分享) (4)
   - 巴西(mibei77.com 米贝节点分享) (8)
   - 巴西(mibei77.com 米贝节点分享) (9)
-  - 德国_黑森州_06
-  - 德国_黑森州_10
+  - US美国(mibei77.com 米贝节点分享) (183)
+  - MX墨西哥(mibei77.com 米贝节点分享) (3)
+  - GB英国(mibei77.com 米贝节点分享) (6)
+  - BR巴西(mibei77.com 米贝节点分享)
+  - BR巴西(mibei77.com 米贝节点分享) (4)
+  - 伊朗(mibei77.com 米贝节点分享) (2)
+  - 伊朗(mibei77.com 米贝节点分享) (3)
   - 新加坡_NorthWest_02
   - 比利时(mibei77.com 米贝节点分享)
   - 以色列(mibei77.com 米贝节点分享) (3)
-  - GB英国(mibei77.com 米贝节点分享) (6)
-  - NL荷兰(mibei77.com 米贝节点分享) (17)
-  - US美国(mibei77.com 米贝节点分享) (183)
+  - GB英国(mibei77.com 米贝节点分享) (7)
+  - US美国(mibei77.com 米贝节点分享) (192)
   - 美国(yudou99.com 玉豆分享) (11)
 - name: 🚑 故障转移
   type: fallback
@@ -928,17 +936,19 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: 🇩🇪DE德国
+- name: 🇳🇬NG尼日利亚
   type: vmess
-  server: 57.131.151.126
-  port: 4443
-  uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903
+  server: 31.57.98.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
+  servername: xmfhlpy.com
+  tls: true
 - name: 🇮🇹IT意大利
   type: vmess
-  server: 202.50.253.96
+  server: 202.50.253.69
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -986,19 +996,9 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: 🇳🇬NG尼日利亚
-  type: vmess
-  server: 31.57.98.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
 - name: 🇮🇹IT意大利 (3)
   type: vmess
-  server: 202.50.253.69
+  server: 202.50.253.96
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1006,6 +1006,14 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
+- name: 🇩🇪DE德国
+  type: vmess
+  server: 57.131.151.126
+  port: 4443
+  uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903
+  alterId: 0
+  cipher: auto
+  udp: true
 - name: US美国(mibei77.com 米贝节点分享) (170)
   type: vmess
   server: 68.67.199.44
@@ -1156,9 +1164,9 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: 德国_黑森州_06
+- name: US美国(mibei77.com 米贝节点分享) (183)
   type: vmess
-  server: 64.204.147.71
+  server: 151.244.213.26
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1166,9 +1174,59 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: 德国_黑森州_10
+- name: MX墨西哥(mibei77.com 米贝节点分享) (3)
   type: vmess
-  server: 151.242.31.105
+  server: 151.242.20.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: GB英国(mibei77.com 米贝节点分享) (6)
+  type: vmess
+  server: 82.153.62.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: BR巴西(mibei77.com 米贝节点分享)
+  type: vmess
+  server: 151.244.213.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: BR巴西(mibei77.com 米贝节点分享) (4)
+  type: vmess
+  server: 151.244.213.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: 伊朗(mibei77.com 米贝节点分享) (2)
+  type: vmess
+  server: 151.244.213.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  servername: xmfhlpy.com
+  tls: true
+- name: 伊朗(mibei77.com 米贝节点分享) (3)
+  type: vmess
+  server: 151.244.213.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1206,7 +1264,7 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: GB英国(mibei77.com 米贝节点分享) (6)
+- name: GB英国(mibei77.com 米贝节点分享) (7)
   type: vmess
   server: 82.153.62.98
   port: 1270
@@ -1216,17 +1274,7 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: NL荷兰(mibei77.com 米贝节点分享) (17)
-  type: vmess
-  server: 217.217.212.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  servername: xmfhlpy.com
-  tls: true
-- name: US美国(mibei77.com 米贝节点分享) (183)
+- name: US美国(mibei77.com 米贝节点分享) (192)
   type: vmess
   server: 185.230.230.17
   port: 1270

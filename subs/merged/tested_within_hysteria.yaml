@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2026-12-27 10:56:28 UTC | 245 个节点
+# airport-hub 自动生成 | 2026-12-27 20:20:10 UTC | 248 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -108,6 +108,7 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (19)
   - 🇺🇸_US_美国_IPV4 (20)
   - 🇫🇷_FR_法国_IPV4 (2)
+  - 🇺🇸_US_美国_IPV4 (16)
   - 🇫🇷_FR_法国_IPV4 (2) (2)
   - 🇺🇸_US_美国_IPV4 (3) (2)
   - 🇺🇸_US_美国_IPV4 (4) (2)
@@ -138,6 +139,7 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (19)
   - 🇺🇸_US_美国_IPV4 (20)
   - 🇫🇷_FR_法国_IPV4 (2)
+  - 🇺🇸_US_美国_IPV4 (16)
   - 🇫🇷_FR_法国_IPV4 (2) (2)
   - 🇺🇸_US_美国_IPV4 (3) (2)
   - 🇺🇸_US_美国_IPV4 (4) (2)
@@ -388,6 +390,18 @@ proxies:
   down: '55'
   udp: true
   auth-str: dongtaiwang.com
+  skip-cert-verify: true
+  sni: bing.com
+  alpn:
+  - h3
+- name: 🇺🇸_US_美国_IPV4 (16)
+  server: 198.200.57.142
+  port: 22335
+  type: hysteria
+  up: '11'
+  down: '55'
+  udp: true
+  auth-str: github.com/Alvin9999-newpac/fanqiang
   skip-cert-verify: true
   sni: bing.com
   alpn:
