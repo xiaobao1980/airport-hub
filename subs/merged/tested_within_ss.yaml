@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2026-12-27 01:09:54 UTC | 299 个节点
+# airport-hub 自动生成 | 2026-12-27 10:56:28 UTC | 245 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -120,7 +120,6 @@ proxy-groups:
   - DE德国(mibei77.com 米贝节点分享) (2)
   - CA加拿大(mibei77.com 米贝节点分享) (8)
   - 意大利(mibei77.com 米贝节点分享) (3)
-  - 🇮🇪IE爱尔兰丨yoyapai.com
   - US美国(mibei77.com 米贝节点分享) (174)
   - GB英国(mibei77.com 米贝节点分享) (5)
   - 巴西(mibei77.com 米贝节点分享) (3)
@@ -166,7 +165,6 @@ proxy-groups:
   - DE德国(mibei77.com 米贝节点分享) (2)
   - CA加拿大(mibei77.com 米贝节点分享) (8)
   - 意大利(mibei77.com 米贝节点分享) (3)
-  - 🇮🇪IE爱尔兰丨yoyapai.com
   - US美国(mibei77.com 米贝节点分享) (174)
   - GB英国(mibei77.com 米贝节点分享) (5)
   - 巴西(mibei77.com 米贝节点分享) (3)
@@ -412,13 +410,6 @@ proxies:
   port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇪IE爱尔兰丨yoyapai.com
-  type: ss
-  server: 54.195.132.67
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: VuOgWqU2a8Ew0W8VwTVzXC/gevVkZKdzHxXmEnfrC4Y=
   udp: true
 - name: US美国(mibei77.com 米贝节点分享) (174)
   type: ss

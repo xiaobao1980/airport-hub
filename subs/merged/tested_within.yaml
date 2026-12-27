@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2026-12-27 01:09:54 UTC | 299 个节点
+# airport-hub 自动生成 | 2026-12-27 10:56:28 UTC | 245 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -118,14 +118,10 @@ proxy-groups:
   - 🇳🇿NZ新西兰丨yoyapai.com
   - 🇺🇸US美国丨
   - 🇮🇹IT意大利丨yoyapai.com (5)
-  - 🇨🇦CA加拿大丨yoyapai.com (14)
-  - ❓未知丨yoyapai.com (9)
   - 🇪🇸ES西班牙丨yoyapai.com
-  - ❓未知丨yoyapai.com (10)
   - 🇯🇵JP日本丨yoyapai.com (2)
   - 🇸🇬SG新加坡丨yoyapai.com (3)
   - 🇪🇸ES西班牙丨
-  - US美国(mibei77.com 米贝节点分享)
   - US美国(mibei77.com 米贝节点分享) (3)
   - US美国(mibei77.com 米贝节点分享) (4)
   - US美国(mibei77.com 米贝节点分享) (5)
@@ -138,6 +134,7 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (12)
   - US美国(mibei77.com 米贝节点分享) (13)
   - US美国(mibei77.com 米贝节点分享) (14)
+  - US美国(mibei77.com 米贝节点分享) (16)
   - US美国(mibei77.com 米贝节点分享) (17)
   - US美国(mibei77.com 米贝节点分享) (18)
   - US美国(mibei77.com 米贝节点分享) (19)
@@ -153,6 +150,7 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (30)
   - US美国(mibei77.com 米贝节点分享) (31)
   - US美国(mibei77.com 米贝节点分享) (32)
+  - US美国(mibei77.com 米贝节点分享) (33)
   - US美国(mibei77.com 米贝节点分享) (34)
   - US美国(mibei77.com 米贝节点分享) (35)
   - US美国(mibei77.com 米贝节点分享) (36)
@@ -165,6 +163,7 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (46)
   - US美国(mibei77.com 米贝节点分享) (47)
   - US美国(mibei77.com 米贝节点分享) (49)
+  - US美国(mibei77.com 米贝节点分享) (50)
   - US美国(mibei77.com 米贝节点分享) (51)
   - US美国(mibei77.com 米贝节点分享) (52)
   - US美国(mibei77.com 米贝节点分享) (53)
@@ -179,10 +178,12 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (69)
   - US美国(mibei77.com 米贝节点分享) (70)
   - US美国(mibei77.com 米贝节点分享) (71)
+  - US美国(mibei77.com 米贝节点分享) (72)
   - US美国(mibei77.com 米贝节点分享) (73)
   - US美国(mibei77.com 米贝节点分享) (74)
   - US美国(mibei77.com 米贝节点分享) (75)
   - US美国(mibei77.com 米贝节点分享) (77)
+  - US美国(mibei77.com 米贝节点分享) (78)
   - US美国(mibei77.com 米贝节点分享) (79)
   - US美国(mibei77.com 米贝节点分享) (80)
   - US美国(mibei77.com 米贝节点分享) (81)
@@ -210,7 +211,8 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (106)
   - US美国(mibei77.com 米贝节点分享) (107)
   - US美国(mibei77.com 米贝节点分享) (108)
-  - US美国(mibei77.com 米贝节点分享) (111)
+  - US美国(mibei77.com 米贝节点分享) (109)
+  - US美国(mibei77.com 米贝节点分享) (110)
   - US美国(mibei77.com 米贝节点分享) (112)
   - US美国(mibei77.com 米贝节点分享) (113)
   - US美国(mibei77.com 米贝节点分享) (114)
@@ -219,6 +221,7 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (117)
   - US美国(mibei77.com 米贝节点分享) (118)
   - US美国(mibei77.com 米贝节点分享) (119)
+  - US美国(mibei77.com 米贝节点分享) (120)
   - US美国(mibei77.com 米贝节点分享) (124)
   - SG新加坡(mibei77.com 米贝节点分享)
   - SG新加坡(mibei77.com 米贝节点分享) (2)
@@ -235,6 +238,7 @@ proxy-groups:
   - CA加拿大(mibei77.com 米贝节点分享) (4)
   - CA加拿大(mibei77.com 米贝节点分享) (5)
   - CA加拿大(mibei77.com 米贝节点分享) (6)
+  - CA加拿大(mibei77.com 米贝节点分享) (7)
   - CA加拿大(mibei77.com 米贝节点分享) (8)
   - CA加拿大(mibei77.com 米贝节点分享) (9)
   - AE阿拉伯(mibei77.com 米贝节点分享)
@@ -246,82 +250,33 @@ proxy-groups:
   - 意大利(mibei77.com 米贝节点分享) (3)
   - 伊朗(mibei77.com 米贝节点分享)
   - 🇫🇷_FR_法国_IPV4 (2)
-  - 🇺🇸_US_美国_IPV4 (16)
   - 🇫🇷_FR_法国_IPV4 (2) (2)
   - 🇺🇸_US_美国_IPV4 (3) (2)
   - 🇺🇸_US_美国_IPV4 (4) (2)
   - 🇩🇪DE德国
-  - 🇨🇦CA加拿大丨yoyapai.com (16)
   - 🇮🇹IT意大利
   - ❓未知丨yoyapai.com (15)
   - 🇺🇸US美国
   - 🇺🇸US美国 (2)
   - 🇨🇦CA加拿大 (2)
   - 🇮🇹IT意大利 (2)
-  - ❓未知丨yoyapai.com (16)
-  - 🇮🇪IE爱尔兰丨yoyapai.com
   - 🇳🇬NG尼日利亚
-  - ❓未知丨yoyapai.com (19)
   - 🇮🇹IT意大利 (3)
-  - US美国(mibei77.com 米贝节点分享) (127)
-  - US美国(mibei77.com 米贝节点分享) (130)
-  - US美国(mibei77.com 米贝节点分享) (133)
-  - US美国(mibei77.com 米贝节点分享) (136)
-  - US美国(mibei77.com 米贝节点分享) (137)
   - US美国(mibei77.com 米贝节点分享) (141)
-  - US美国(mibei77.com 米贝节点分享) (143)
-  - US美国(mibei77.com 米贝节点分享) (144)
-  - US美国(mibei77.com 米贝节点分享) (146)
-  - US美国(mibei77.com 米贝节点分享) (147)
-  - US美国(mibei77.com 米贝节点分享) (148)
-  - US美国(mibei77.com 米贝节点分享) (149)
-  - US美国(mibei77.com 米贝节点分享) (150)
-  - US美国(mibei77.com 米贝节点分享) (151)
-  - US美国(mibei77.com 米贝节点分享) (152)
   - US美国(mibei77.com 米贝节点分享) (153)
   - US美国(mibei77.com 米贝节点分享) (154)
-  - US美国(mibei77.com 米贝节点分享) (155)
-  - US美国(mibei77.com 米贝节点分享) (156)
   - US美国(mibei77.com 米贝节点分享) (157)
   - US美国(mibei77.com 米贝节点分享) (158)
   - RU俄罗斯(mibei77.com 米贝节点分享)
   - PL波兰(mibei77.com 米贝节点分享) (4)
   - NL荷兰(mibei77.com 米贝节点分享)
-  - NL荷兰(mibei77.com 米贝节点分享) (2)
-  - JP日本(mibei77.com 米贝节点分享) (4)
-  - JP日本(mibei77.com 米贝节点分享) (6)
   - GB英国(mibei77.com 米贝节点分享) (3)
   - GB英国(mibei77.com 米贝节点分享) (4)
-  - FR法国(mibei77.com 米贝节点分享) (2)
-  - FR法国(mibei77.com 米贝节点分享) (3)
   - DE德国(mibei77.com 米贝节点分享) (4)
   - DE德国(mibei77.com 米贝节点分享) (5)
-  - DE德国(mibei77.com 米贝节点分享) (6)
   - DE德国(mibei77.com 米贝节点分享) (7)
-  - CA加拿大(mibei77.com 米贝节点分享) (10)
-  - AE阿拉伯(mibei77.com 米贝节点分享) (6)
-  - 以色列(mibei77.com 米贝节点分享)
   - 西班牙(mibei77.com 米贝节点分享)
-  - US美国(mibei77.com 米贝节点分享) (159)
-  - US美国(mibei77.com 米贝节点分享) (161)
-  - US美国(mibei77.com 米贝节点分享) (162)
-  - US美国(mibei77.com 米贝节点分享) (163)
-  - US美国(mibei77.com 米贝节点分享) (164)
-  - US美国(mibei77.com 米贝节点分享) (165)
-  - US美国(mibei77.com 米贝节点分享) (166)
-  - US美国(mibei77.com 米贝节点分享) (167)
-  - US美国(mibei77.com 米贝节点分享) (168)
-  - 拉脱维亚(mibei77.com 米贝节点分享)
-  - 芬兰(mibei77.com 米贝节点分享)
   - 芬兰(mibei77.com 米贝节点分享) (2)
-  - NL荷兰(mibei77.com 米贝节点分享) (4)
-  - NL荷兰(mibei77.com 米贝节点分享) (5)
-  - NL荷兰(mibei77.com 米贝节点分享) (6)
-  - NL荷兰(mibei77.com 米贝节点分享) (7)
-  - NL荷兰(mibei77.com 米贝节点分享) (8)
-  - NL荷兰(mibei77.com 米贝节点分享) (9)
-  - NL荷兰(mibei77.com 米贝节点分享) (10)
-  - NL荷兰(mibei77.com 米贝节点分享) (11)
   - DE德国(mibei77.com 米贝节点分享) (8)
   - US美国(mibei77.com 米贝节点分享) (169)
   - US美国(mibei77.com 米贝节点分享) (170)
@@ -329,7 +284,6 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (172)
   - US美国(mibei77.com 米贝节点分享) (173)
   - US美国(mibei77.com 米贝节点分享) (174)
-  - 泰国(mibei77.com 米贝节点分享)
   - RU俄罗斯(mibei77.com 米贝节点分享) (2)
   - JP日本(mibei77.com 米贝节点分享) (7)
   - JP日本(mibei77.com 米贝节点分享) (8)
@@ -340,7 +294,6 @@ proxy-groups:
   - DE德国(mibei77.com 米贝节点分享) (11)
   - DE德国(mibei77.com 米贝节点分享) (12)
   - DE德国(mibei77.com 米贝节点分享) (13)
-  - DE德国(mibei77.com 米贝节点分享) (14)
   - DE德国(mibei77.com 米贝节点分享) (15)
   - 巴西(mibei77.com 米贝节点分享)
   - 巴西(mibei77.com 米贝节点分享) (2)
@@ -364,30 +317,23 @@ proxy-groups:
   - 新加坡_NorthWest_02
   - 以色列_特拉维夫区_01
   - 比利时(mibei77.com 米贝节点分享)
-  - 乌克兰(mibei77.com 米贝节点分享) (2)
   - 以色列(mibei77.com 米贝节点分享) (3)
-  - AU澳大利亚(mibei77.com 米贝节点分享)
   - CA加拿大(mibei77.com 米贝节点分享) (13)
-  - FR法国(mibei77.com 米贝节点分享) (4)
   - GB英国(mibei77.com 米贝节点分享) (6)
-  - NL荷兰(mibei77.com 米贝节点分享) (13)
+  - NL荷兰(mibei77.com 米贝节点分享) (14)
   - NL荷兰(mibei77.com 米贝节点分享) (17)
-  - RU俄罗斯(mibei77.com 米贝节点分享) (3)
-  - US美国(mibei77.com 米贝节点分享) (176)
-  - US美国(mibei77.com 米贝节点分享) (177)
-  - US美国(mibei77.com 米贝节点分享) (178)
-  - US美国(mibei77.com 米贝节点分享) (182)
   - US美国(mibei77.com 米贝节点分享) (183)
   - 以色列+V2CROSS.COM
   - 美国(yudou99.com 玉豆分享) (3)
   - 美国(yudou99.com 玉豆分享) (5)
-  - 德国(yudou99.com 玉豆分享)
+  - 美国(yudou99.com 玉豆分享) (6)
   - 美国(yudou99.com 玉豆分享) (8)
   - 美国(yudou99.com 玉豆分享) (11)
   - 美国(yudou99.com 玉豆分享) (13)
   - 美国(yudou99.com 玉豆分享) (15)
   - 美国(yudou99.com 玉豆分享) (16)
   - 加拿大(yudou99.com 玉豆分享) (2)
+  - 加拿大(yudou99.com 玉豆分享) (3)
 - name: ♻️ 自动选择
   type: url-test
   url: https://cp.cloudflare.com/generate_204
@@ -425,14 +371,10 @@ proxy-groups:
   - 🇳🇿NZ新西兰丨yoyapai.com
   - 🇺🇸US美国丨
   - 🇮🇹IT意大利丨yoyapai.com (5)
-  - 🇨🇦CA加拿大丨yoyapai.com (14)
-  - ❓未知丨yoyapai.com (9)
   - 🇪🇸ES西班牙丨yoyapai.com
-  - ❓未知丨yoyapai.com (10)
   - 🇯🇵JP日本丨yoyapai.com (2)
   - 🇸🇬SG新加坡丨yoyapai.com (3)
   - 🇪🇸ES西班牙丨
-  - US美国(mibei77.com 米贝节点分享)
   - US美国(mibei77.com 米贝节点分享) (3)
   - US美国(mibei77.com 米贝节点分享) (4)
   - US美国(mibei77.com 米贝节点分享) (5)
@@ -445,6 +387,7 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (12)
   - US美国(mibei77.com 米贝节点分享) (13)
   - US美国(mibei77.com 米贝节点分享) (14)
+  - US美国(mibei77.com 米贝节点分享) (16)
   - US美国(mibei77.com 米贝节点分享) (17)
   - US美国(mibei77.com 米贝节点分享) (18)
   - US美国(mibei77.com 米贝节点分享) (19)
@@ -460,6 +403,7 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (30)
   - US美国(mibei77.com 米贝节点分享) (31)
   - US美国(mibei77.com 米贝节点分享) (32)
+  - US美国(mibei77.com 米贝节点分享) (33)
   - US美国(mibei77.com 米贝节点分享) (34)
   - US美国(mibei77.com 米贝节点分享) (35)
   - US美国(mibei77.com 米贝节点分享) (36)
@@ -472,6 +416,7 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (46)
   - US美国(mibei77.com 米贝节点分享) (47)
   - US美国(mibei77.com 米贝节点分享) (49)
+  - US美国(mibei77.com 米贝节点分享) (50)
   - US美国(mibei77.com 米贝节点分享) (51)
   - US美国(mibei77.com 米贝节点分享) (52)
   - US美国(mibei77.com 米贝节点分享) (53)
@@ -486,10 +431,12 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (69)
   - US美国(mibei77.com 米贝节点分享) (70)
   - US美国(mibei77.com 米贝节点分享) (71)
+  - US美国(mibei77.com 米贝节点分享) (72)
   - US美国(mibei77.com 米贝节点分享) (73)
   - US美国(mibei77.com 米贝节点分享) (74)
   - US美国(mibei77.com 米贝节点分享) (75)
   - US美国(mibei77.com 米贝节点分享) (77)
+  - US美国(mibei77.com 米贝节点分享) (78)
   - US美国(mibei77.com 米贝节点分享) (79)
   - US美国(mibei77.com 米贝节点分享) (80)
   - US美国(mibei77.com 米贝节点分享) (81)
@@ -517,7 +464,8 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (106)
   - US美国(mibei77.com 米贝节点分享) (107)
   - US美国(mibei77.com 米贝节点分享) (108)
-  - US美国(mibei77.com 米贝节点分享) (111)
+  - US美国(mibei77.com 米贝节点分享) (109)
+  - US美国(mibei77.com 米贝节点分享) (110)
   - US美国(mibei77.com 米贝节点分享) (112)
   - US美国(mibei77.com 米贝节点分享) (113)
   - US美国(mibei77.com 米贝节点分享) (114)
@@ -526,6 +474,7 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (117)
   - US美国(mibei77.com 米贝节点分享) (118)
   - US美国(mibei77.com 米贝节点分享) (119)
+  - US美国(mibei77.com 米贝节点分享) (120)
   - US美国(mibei77.com 米贝节点分享) (124)
   - SG新加坡(mibei77.com 米贝节点分享)
   - SG新加坡(mibei77.com 米贝节点分享) (2)
@@ -542,6 +491,7 @@ proxy-groups:
   - CA加拿大(mibei77.com 米贝节点分享) (4)
   - CA加拿大(mibei77.com 米贝节点分享) (5)
   - CA加拿大(mibei77.com 米贝节点分享) (6)
+  - CA加拿大(mibei77.com 米贝节点分享) (7)
   - CA加拿大(mibei77.com 米贝节点分享) (8)
   - CA加拿大(mibei77.com 米贝节点分享) (9)
   - AE阿拉伯(mibei77.com 米贝节点分享)
@@ -553,82 +503,33 @@ proxy-groups:
   - 意大利(mibei77.com 米贝节点分享) (3)
   - 伊朗(mibei77.com 米贝节点分享)
   - 🇫🇷_FR_法国_IPV4 (2)
-  - 🇺🇸_US_美国_IPV4 (16)
   - 🇫🇷_FR_法国_IPV4 (2) (2)
   - 🇺🇸_US_美国_IPV4 (3) (2)
   - 🇺🇸_US_美国_IPV4 (4) (2)
   - 🇩🇪DE德国
-  - 🇨🇦CA加拿大丨yoyapai.com (16)
   - 🇮🇹IT意大利
   - ❓未知丨yoyapai.com (15)
   - 🇺🇸US美国
   - 🇺🇸US美国 (2)
   - 🇨🇦CA加拿大 (2)
   - 🇮🇹IT意大利 (2)
-  - ❓未知丨yoyapai.com (16)
-  - 🇮🇪IE爱尔兰丨yoyapai.com
   - 🇳🇬NG尼日利亚
-  - ❓未知丨yoyapai.com (19)
   - 🇮🇹IT意大利 (3)
-  - US美国(mibei77.com 米贝节点分享) (127)
-  - US美国(mibei77.com 米贝节点分享) (130)
-  - US美国(mibei77.com 米贝节点分享) (133)
-  - US美国(mibei77.com 米贝节点分享) (136)
-  - US美国(mibei77.com 米贝节点分享) (137)
   - US美国(mibei77.com 米贝节点分享) (141)
-  - US美国(mibei77.com 米贝节点分享) (143)
-  - US美国(mibei77.com 米贝节点分享) (144)
-  - US美国(mibei77.com 米贝节点分享) (146)
-  - US美国(mibei77.com 米贝节点分享) (147)
-  - US美国(mibei77.com 米贝节点分享) (148)
-  - US美国(mibei77.com 米贝节点分享) (149)
-  - US美国(mibei77.com 米贝节点分享) (150)
-  - US美国(mibei77.com 米贝节点分享) (151)
-  - US美国(mibei77.com 米贝节点分享) (152)
   - US美国(mibei77.com 米贝节点分享) (153)
   - US美国(mibei77.com 米贝节点分享) (154)
-  - US美国(mibei77.com 米贝节点分享) (155)
-  - US美国(mibei77.com 米贝节点分享) (156)
   - US美国(mibei77.com 米贝节点分享) (157)
   - US美国(mibei77.com 米贝节点分享) (158)
   - RU俄罗斯(mibei77.com 米贝节点分享)
   - PL波兰(mibei77.com 米贝节点分享) (4)
   - NL荷兰(mibei77.com 米贝节点分享)
-  - NL荷兰(mibei77.com 米贝节点分享) (2)
-  - JP日本(mibei77.com 米贝节点分享) (4)
-  - JP日本(mibei77.com 米贝节点分享) (6)
   - GB英国(mibei77.com 米贝节点分享) (3)
   - GB英国(mibei77.com 米贝节点分享) (4)
-  - FR法国(mibei77.com 米贝节点分享) (2)
-  - FR法国(mibei77.com 米贝节点分享) (3)
   - DE德国(mibei77.com 米贝节点分享) (4)
   - DE德国(mibei77.com 米贝节点分享) (5)
-  - DE德国(mibei77.com 米贝节点分享) (6)
   - DE德国(mibei77.com 米贝节点分享) (7)
-  - CA加拿大(mibei77.com 米贝节点分享) (10)
-  - AE阿拉伯(mibei77.com 米贝节点分享) (6)
-  - 以色列(mibei77.com 米贝节点分享)
   - 西班牙(mibei77.com 米贝节点分享)
-  - US美国(mibei77.com 米贝节点分享) (159)
-  - US美国(mibei77.com 米贝节点分享) (161)
-  - US美国(mibei77.com 米贝节点分享) (162)
-  - US美国(mibei77.com 米贝节点分享) (163)
-  - US美国(mibei77.com 米贝节点分享) (164)
-  - US美国(mibei77.com 米贝节点分享) (165)
-  - US美国(mibei77.com 米贝节点分享) (166)
-  - US美国(mibei77.com 米贝节点分享) (167)
-  - US美国(mibei77.com 米贝节点分享) (168)
-  - 拉脱维亚(mibei77.com 米贝节点分享)
-  - 芬兰(mibei77.com 米贝节点分享)
   - 芬兰(mibei77.com 米贝节点分享) (2)
-  - NL荷兰(mibei77.com 米贝节点分享) (4)
-  - NL荷兰(mibei77.com 米贝节点分享) (5)
-  - NL荷兰(mibei77.com 米贝节点分享) (6)
-  - NL荷兰(mibei77.com 米贝节点分享) (7)
-  - NL荷兰(mibei77.com 米贝节点分享) (8)
-  - NL荷兰(mibei77.com 米贝节点分享) (9)
-  - NL荷兰(mibei77.com 米贝节点分享) (10)
-  - NL荷兰(mibei77.com 米贝节点分享) (11)
   - DE德国(mibei77.com 米贝节点分享) (8)
   - US美国(mibei77.com 米贝节点分享) (169)
   - US美国(mibei77.com 米贝节点分享) (170)
@@ -636,7 +537,6 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (172)
   - US美国(mibei77.com 米贝节点分享) (173)
   - US美国(mibei77.com 米贝节点分享) (174)
-  - 泰国(mibei77.com 米贝节点分享)
   - RU俄罗斯(mibei77.com 米贝节点分享) (2)
   - JP日本(mibei77.com 米贝节点分享) (7)
   - JP日本(mibei77.com 米贝节点分享) (8)
@@ -647,7 +547,6 @@ proxy-groups:
   - DE德国(mibei77.com 米贝节点分享) (11)
   - DE德国(mibei77.com 米贝节点分享) (12)
   - DE德国(mibei77.com 米贝节点分享) (13)
-  - DE德国(mibei77.com 米贝节点分享) (14)
   - DE德国(mibei77.com 米贝节点分享) (15)
   - 巴西(mibei77.com 米贝节点分享)
   - 巴西(mibei77.com 米贝节点分享) (2)
@@ -671,30 +570,23 @@ proxy-groups:
   - 新加坡_NorthWest_02
   - 以色列_特拉维夫区_01
   - 比利时(mibei77.com 米贝节点分享)
-  - 乌克兰(mibei77.com 米贝节点分享) (2)
   - 以色列(mibei77.com 米贝节点分享) (3)
-  - AU澳大利亚(mibei77.com 米贝节点分享)
   - CA加拿大(mibei77.com 米贝节点分享) (13)
-  - FR法国(mibei77.com 米贝节点分享) (4)
   - GB英国(mibei77.com 米贝节点分享) (6)
-  - NL荷兰(mibei77.com 米贝节点分享) (13)
+  - NL荷兰(mibei77.com 米贝节点分享) (14)
   - NL荷兰(mibei77.com 米贝节点分享) (17)
-  - RU俄罗斯(mibei77.com 米贝节点分享) (3)
-  - US美国(mibei77.com 米贝节点分享) (176)
-  - US美国(mibei77.com 米贝节点分享) (177)
-  - US美国(mibei77.com 米贝节点分享) (178)
-  - US美国(mibei77.com 米贝节点分享) (182)
   - US美国(mibei77.com 米贝节点分享) (183)
   - 以色列+V2CROSS.COM
   - 美国(yudou99.com 玉豆分享) (3)
   - 美国(yudou99.com 玉豆分享) (5)
-  - 德国(yudou99.com 玉豆分享)
+  - 美国(yudou99.com 玉豆分享) (6)
   - 美国(yudou99.com 玉豆分享) (8)
   - 美国(yudou99.com 玉豆分享) (11)
   - 美国(yudou99.com 玉豆分享) (13)
   - 美国(yudou99.com 玉豆分享) (15)
   - 美国(yudou99.com 玉豆分享) (16)
   - 加拿大(yudou99.com 玉豆分享) (2)
+  - 加拿大(yudou99.com 玉豆分享) (3)
 - name: 🚑 故障转移
   type: fallback
   url: https://cp.cloudflare.com/generate_204
@@ -1014,31 +906,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦CA加拿大丨yoyapai.com (14)
-  server: 104.21.70.21
-  port: 8080
-  type: vless
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
-  udp: true
-  servername: xstack.mahanfixe.workers.dev
-  network: ws
-  ws-opts:
-    path: /xiron
-    headers:
-      Host: xstack.mahanfixe.workers.dev
-- name: ❓未知丨yoyapai.com (9)
-  server: 104.17.136.102
-  port: 2087
-  type: vless
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: rezanoori4295.pages.dev
 - name: 🇪🇸ES西班牙丨yoyapai.com
   server: 196.196.148.85
   port: 443
@@ -1051,20 +918,6 @@ proxies:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
   tls: true
-- name: ❓未知丨yoyapai.com (10)
-  server: 172.67.74.177
-  port: 2083
-  type: vless
-  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
-  udp: true
-  servername: edge.yzkvm.top
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: edge.yzkvm.top
 - name: 🇯🇵JP日本丨yoyapai.com (2)
   type: ss
   server: 47.91.15.175
@@ -1094,20 +947,6 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: US美国(mibei77.com 米贝节点分享)
-  server: help1.digikala-aparat-zula.com
-  port: 443
-  type: vless
-  uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
-  udp: true
-  servername: wallweb8.pages.dev
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb8.pages.dev
 - name: US美国(mibei77.com 米贝节点分享) (3)
   type: ss
   server: 158.173.4.209
@@ -1204,6 +1043,19 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: US美国(mibei77.com 米贝节点分享) (16)
+  server: 173.232.182.169
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
 - name: US美国(mibei77.com 米贝节点分享) (17)
   server: 173.232.182.115
   port: 52014
@@ -1360,6 +1212,19 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
+- name: US美国(mibei77.com 米贝节点分享) (33)
+  server: 173.232.182.61
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
 - name: US美国(mibei77.com 米贝节点分享) (34)
   type: vmess
   server: 76.9.109.78
@@ -1493,6 +1358,19 @@ proxies:
   udp: true
   servername: cloudflare.com
   client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+- name: US美国(mibei77.com 米贝节点分享) (50)
+  server: 76.9.109.79
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  servername: cloudflare.com
+  client-fingerprint: random
   flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -1656,6 +1534,19 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   tls: true
+- name: US美国(mibei77.com 米贝节点分享) (72)
+  server: 173.232.182.97
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
 - name: US美国(mibei77.com 米贝节点分享) (73)
   type: vmess
   server: 173.232.182.98
@@ -1701,6 +1592,19 @@ proxies:
   cipher: auto
   udp: true
   servername: xmfhlpy.com
+  tls: true
+- name: US美国(mibei77.com 米贝节点分享) (78)
+  server: 76.9.109.79
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
   tls: true
 - name: US美国(mibei77.com 米贝节点分享) (79)
   type: vmess
@@ -1993,20 +1897,32 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   tls: true
-- name: US美国(mibei77.com 米贝节点分享) (111)
-  server: saas.sin.fan
-  port: 443
+- name: US美国(mibei77.com 米贝节点分享) (109)
+  server: 173.232.182.169
+  port: 52014
   type: vless
-  uuid: d37de7be-856f-42f4-878c-2690d6a1de89
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
-  servername: 21646cee.kendo.ccwu.cc
-  tls: true
+  servername: cloudflare.com
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 21646cee.kendo.ccwu.cc
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+- name: US美国(mibei77.com 米贝节点分享) (110)
+  server: 173.232.182.25
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
 - name: US美国(mibei77.com 米贝节点分享) (112)
   type: vmess
   server: 173.232.182.35
@@ -2094,6 +2010,19 @@ proxies:
   udp: true
   servername: cloudflare.com
   client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+- name: US美国(mibei77.com 米贝节点分享) (120)
+  server: 173.232.182.160
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  servername: cloudflare.com
+  client-fingerprint: random
   flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -2250,6 +2179,19 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   tls: true
+- name: CA加拿大(mibei77.com 米贝节点分享) (7)
+  server: 173.232.182.61
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
 - name: CA加拿大(mibei77.com 米贝节点分享) (8)
   type: ss
   server: 202.50.253.128
@@ -2368,18 +2310,6 @@ proxies:
   sni: bing.com
   alpn:
   - h3
-- name: 🇺🇸_US_美国_IPV4 (16)
-  server: 198.200.57.142
-  port: 22335
-  type: hysteria
-  up: '11'
-  down: '55'
-  udp: true
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  skip-cert-verify: true
-  sni: bing.com
-  alpn:
-  - h3
 - name: 🇫🇷_FR_法国_IPV4 (2) (2)
   server: 62.210.28.175
   port: 24667
@@ -2424,22 +2354,6 @@ proxies:
   alterId: 0
   cipher: auto
   udp: true
-- name: 🇨🇦CA加拿大丨yoyapai.com (16)
-  server: 162.159.135.42
-  port: 443
-  type: vless
-  uuid: 507753ba-d5f4-4f42-94f1-050b3400410f
-  udp: true
-  servername: god.god-3490e3.workers.dev
-  tls: true
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: god.god-3490e3.workers.dev
 - name: 🇮🇹IT意大利
   type: vmess
   server: 202.50.253.96
@@ -2503,29 +2417,6 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: ❓未知丨yoyapai.com (16)
-  server: 104.26.0.1
-  port: 443
-  type: vless
-  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
-  udp: true
-  servername: ezaccess-project-f62c30.pages.dev
-  tls: true
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-    headers:
-      Host: ezaccess-project-f62c30.pages.dev
-- name: 🇮🇪IE爱尔兰丨yoyapai.com
-  type: ss
-  server: 54.195.132.67
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: VuOgWqU2a8Ew0W8VwTVzXC/gevVkZKdzHxXmEnfrC4Y=
-  udp: true
 - name: 🇳🇬NG尼日利亚
   type: vmess
   server: 31.57.98.15
@@ -2536,18 +2427,6 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: ❓未知丨yoyapai.com (19)
-  server: 108.181.14.35
-  port: 443
-  type: vless
-  uuid: 0c537c79-8bf2-450b-a713-6cbe938df91c
-  udp: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: grv-cXqC1lkiff7RHIdylDZXBFowubLzG7i9CndZjgg
-    short-id: f31e089fd01a4285
-  tls: true
 - name: 🇮🇹IT意大利 (3)
   type: vmess
   server: 202.50.253.69
@@ -2557,67 +2436,6 @@ proxies:
   cipher: auto
   udp: true
   servername: xmfhlpy.com
-  tls: true
-- name: US美国(mibei77.com 米贝节点分享) (127)
-  server: 188.114.98.112
-  port: 80
-  type: vless
-  uuid: 0991a0c4-0ee5-4213-af89-7ad589f853f3
-  udp: true
-  network: ws
-  ws-opts:
-    path: /ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY?ed=2560
-    headers:
-      Host: elenaaaaaaaaaa.cloudns.pro.
-- name: US美国(mibei77.com 米贝节点分享) (130)
-  server: 8.35.211.73
-  port: 2087
-  type: vless
-  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
-  udp: true
-  servername: d39333476.pages.dev
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /resource
-    headers:
-      Host: d39333476.pages.dev
-- name: US美国(mibei77.com 米贝节点分享) (133)
-  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
-  port: 443
-  type: vless
-  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
-  udp: true
-  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
-  tls: true
-  network: ws
-  ws-opts:
-    path: /vless
-- name: US美国(mibei77.com 米贝节点分享) (136)
-  server: 45.88.183.55
-  port: 443
-  type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  servername: bdc5a0t.lt3.h1clayd.click
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  tls: true
-- name: US美国(mibei77.com 米贝节点分享) (137)
-  server: 196.196.148.187
-  port: 443
-  type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  udp: true
-  servername: 33999at.de22.hopnode.icu
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
-    short-id: 217d9020b82aa769
   tls: true
 - name: US美国(mibei77.com 米贝节点分享) (141)
   server: 196.196.148.227
@@ -2631,129 +2449,6 @@ proxies:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
     short-id: 5d790b096b251cd7
   tls: true
-- name: US美国(mibei77.com 米贝节点分享) (143)
-  server: 104.18.26.217
-  port: 443
-  type: vless
-  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
-  udp: true
-  servername: wallweb6.pages.dev
-  tls: true
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: wallweb6.pages.dev
-- name: US美国(mibei77.com 米贝节点分享) (144)
-  server: 194.87.71.141
-  port: 443
-  type: vless
-  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
-  udp: true
-  servername: cf-1rm.pages.dev
-  tls: true
-  network: ws
-  ws-opts:
-    path: /flow=-udp443
-    headers:
-      Host: cf-1rm.pages.dev
-- name: US美国(mibei77.com 米贝节点分享) (146)
-  server: 66.154.108.187
-  port: 443
-  type: vless
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  servername: v5-4b5.pages.dev
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v5-4b5.pages.dev
-- name: US美国(mibei77.com 米贝节点分享) (147)
-  server: 188.114.97.6
-  port: 2087
-  type: vless
-  uuid: 50414e45-4c5f-5a45-5553-6f51879c0594
-  udp: true
-  servername: levikoconfig.levikogjgfdd.ir
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: levikoconfig.levikogjgfdd.ir
-- name: US美国(mibei77.com 米贝节点分享) (148)
-  server: 104.17.140.132
-  port: 2087
-  type: vless
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  servername: tvvtvtv.pages.dev
-  tls: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: tvvtvtv.pages.dev
-- name: US美国(mibei77.com 米贝节点分享) (149)
-  server: 188.114.97.6
-  port: 443
-  type: vless
-  uuid: 1043634e-8d9d-4736-83fa-f14ddc9d464c
-  udp: true
-  servername: dfsuporte.garena.com.ex33r.eu.cc
-  tls: true
-  network: ws
-  ws-opts:
-    path: id-amz
-    headers:
-      Host: dfsuporte.garena.com.ex33r.eu.cc
-- name: US美国(mibei77.com 米贝节点分享) (150)
-  server: 107.189.17.141
-  port: 443
-  type: vless
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-  udp: true
-  servername: app-base-njw3ky.pages.dev
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws?ip=107.189.17.141:443
-    headers:
-      Host: app-base-njw3ky.pages.dev
-- name: US美国(mibei77.com 米贝节点分享) (151)
-  server: 104.17.140.24
-  port: 2053
-  type: vless
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  servername: tvvtvtv.pages.dev
-  tls: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: tvvtvtv.pages.dev
-- name: US美国(mibei77.com 米贝节点分享) (152)
-  server: 130.17.13.115
-  port: 443
-  type: vless
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-  udp: true
-  servername: app-base-njw3ky.pages.dev
-  tls: true
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /ws?ip=130.17.13.115:443
-    headers:
-      Host: app-base-njw3ky.pages.dev
 - name: US美国(mibei77.com 米贝节点分享) (153)
   server: icook.hk
   port: 443
@@ -2786,33 +2481,6 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: US美国(mibei77.com 米贝节点分享) (155)
-  server: www.fiverr.com
-  port: 443
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  servername: xx.jimobenpao.com
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: US美国(mibei77.com 米贝节点分享) (156)
-  server: spsudu.pages.dev
-  port: 443
-  type: vless
-  uuid: 57715fc4-f787-4e90-9eb2-53fa515fbf37
-  udp: true
-  servername: spsudu.pages.dev
-  tls: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: spsudu.pages.dev
 - name: US美国(mibei77.com 米贝节点分享) (157)
   server: 173.245.49.24
   port: 443
@@ -2884,46 +2552,6 @@ proxies:
     public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
     short-id: 217d9020b82aa769
   tls: true
-- name: NL荷兰(mibei77.com 米贝节点分享) (2)
-  server: 104.168.152.26
-  port: 443
-  type: vless
-  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
-  udp: true
-  servername: cf-1rm.pages.dev
-  tls: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: cf-1rm.pages.dev
-- name: JP日本(mibei77.com 米贝节点分享) (4)
-  server: 154.31.112.237
-  port: 26418
-  type: vless
-  uuid: ab2a5cc0-11d1-4bc4-a9d4-b5654ad18dc4
-  udp: true
-  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
-- name: JP日本(mibei77.com 米贝节点分享) (6)
-  server: 104.16.218.131
-  port: 2083
-  type: vless
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  servername: tvvtvtv.pages.dev
-  tls: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: tvvtvtv.pages.dev
 - name: GB英国(mibei77.com 米贝节点分享) (3)
   server: gb011.fjolskylduoryggisverndar.com
   port: 443
@@ -2937,32 +2565,6 @@ proxies:
   type: anytls
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   udp: true
-- name: FR法国(mibei77.com 米贝节点分享) (2)
-  server: 188.114.97.6
-  port: 443
-  type: vless
-  uuid: 87c467e9-f0af-4b03-8fbd-65fd375d3a26
-  udp: true
-  servername: pmpmppm.pages.dev
-  tls: true
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: pmpmppm.pages.dev
-- name: FR法国(mibei77.com 米贝节点分享) (3)
-  server: 188.114.97.6
-  port: 443
-  type: vless
-  uuid: 63ec2a82-e47c-4782-a89e-9aca2baf17ef
-  udp: true
-  servername: quiz.int.vidio.com.ex33r.eu.cc
-  tls: true
-  network: ws
-  ws-opts:
-    path: /id-pusat
-    headers:
-      Host: quiz.int.vidio.com.ex33r.eu.cc
 - name: DE德国(mibei77.com 米贝节点分享) (4)
   server: 157.22.192.234
   port: 443
@@ -2989,66 +2591,12 @@ proxies:
     public-key: vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs
     short-id: 793396d68d218397
   tls: true
-- name: DE德国(mibei77.com 米贝节点分享) (6)
-  server: 159.195.248.130
-  port: 443
-  type: vless
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  servername: tvvtvtv.pages.dev
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: tvvtvtv.pages.dev
 - name: DE德国(mibei77.com 米贝节点分享) (7)
   server: de004.fjolskylduoryggisverndar.com
   port: 443
   type: anytls
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   udp: true
-- name: CA加拿大(mibei77.com 米贝节点分享) (10)
-  server: 172.64.149.88
-  port: 443
-  type: vless
-  uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
-  udp: true
-  servername: top-e4s.pages.dev
-  tls: true
-  client-fingerprint: unsafe
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: top-e4s.pages.dev
-- name: AE阿拉伯(mibei77.com 米贝节点分享) (6)
-  server: 66.151.43.131
-  port: 443
-  type: vless
-  uuid: 62b94836-6a13-433f-958c-f40362e9c272
-  udp: true
-  servername: xinlove.pages.dev
-  tls: true
-  network: ws
-  ws-opts:
-    path: /proxyip=147.90.229.229,147.90.229.226,146.185.156.65,2.56.212.172,81.22.132.136,188.226.164.231,188.226.171.114,77.83.85.158
-    headers:
-      Host: xinlove.pages.dev
-- name: 以色列(mibei77.com 米贝节点分享)
-  server: 33999at.de22.hopnode.icu
-  port: 443
-  type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  udp: true
-  servername: 33999at.de22.hopnode.icu
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
-    short-id: 217d9020b82aa769
-  tls: true
 - name: 西班牙(mibei77.com 米贝节点分享)
   server: 196.196.148.227
   port: 443
@@ -3061,158 +2609,6 @@ proxies:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
     short-id: 5d790b096b251cd7
   tls: true
-- name: US美国(mibei77.com 米贝节点分享) (159)
-  server: 172.64.83.74
-  port: 8443
-  type: vless
-  uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce
-  udp: true
-  servername: shshjsidi.pages.dev
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: shshjsidi.pages.dev
-- name: US美国(mibei77.com 米贝节点分享) (161)
-  server: 172.67.163.224
-  port: 2087
-  type: vless
-  uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce
-  udp: true
-  servername: shshjsidi.pages.dev
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: shshjsidi.pages.dev
-- name: US美国(mibei77.com 米贝节点分享) (162)
-  server: 172.67.154.181
-  port: 8443
-  type: vless
-  uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce
-  udp: true
-  servername: shshjsidi.pages.dev
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: shshjsidi.pages.dev
-- name: US美国(mibei77.com 米贝节点分享) (163)
-  server: 172.67.163.125
-  port: 2087
-  type: vless
-  uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce
-  udp: true
-  servername: shshjsidi.pages.dev
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: shshjsidi.pages.dev
-- name: US美国(mibei77.com 米贝节点分享) (164)
-  server: 172.64.83.92
-  port: 2087
-  type: vless
-  uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce
-  udp: true
-  servername: shshjsidi.pages.dev
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: shshjsidi.pages.dev
-- name: US美国(mibei77.com 米贝节点分享) (165)
-  server: 172.67.154.42
-  port: 2083
-  type: vless
-  uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce
-  udp: true
-  servername: shshjsidi.pages.dev
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: shshjsidi.pages.dev
-- name: US美国(mibei77.com 米贝节点分享) (166)
-  server: 172.64.83.172
-  port: 2087
-  type: vless
-  uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce
-  udp: true
-  servername: shshjsidi.pages.dev
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: shshjsidi.pages.dev
-- name: US美国(mibei77.com 米贝节点分享) (167)
-  server: 172.67.251.135
-  port: 8443
-  type: vless
-  uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce
-  udp: true
-  servername: shshjsidi.pages.dev
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: shshjsidi.pages.dev
-- name: US美国(mibei77.com 米贝节点分享) (168)
-  server: 172.67.156.86
-  port: 443
-  type: vless
-  uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce
-  udp: true
-  servername: shshjsidi.pages.dev
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: shshjsidi.pages.dev
-- name: 拉脱维亚(mibei77.com 米贝节点分享)
-  server: 195.123.213.218
-  port: 443
-  type: vless
-  uuid: d59ebc9b-7dbb-4794-a033-c6688b986d70
-  udp: true
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw
-    short-id: 3893b2c91ed5b2e3
-  tls: true
-- name: 芬兰(mibei77.com 米贝节点分享)
-  server: cf.3666888.xyz
-  port: 443
-  type: vless
-  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
-  udp: true
-  servername: cf-1rm.pages.dev
-  tls: true
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: cf-1rm.pages.dev
 - name: 芬兰(mibei77.com 米贝节点分享) (2)
   server: 6eceedt.tr2.safetunn.shop
   port: 443
@@ -3226,110 +2622,6 @@ proxies:
     public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
     short-id: 35743ad235e9b7aa
   tls: true
-- name: NL荷兰(mibei77.com 米贝节点分享) (4)
-  server: spacex.com
-  port: 443
-  type: vless
-  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
-  udp: true
-  servername: wallweb6.pages.dev
-  tls: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb6.pages.dev
-- name: NL荷兰(mibei77.com 米贝节点分享) (5)
-  server: 104.17.177.160
-  port: 8443
-  type: vless
-  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
-  udp: true
-  servername: edge-fef90023.pages.dev
-  tls: true
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: edge-fef90023.pages.dev
-- name: NL荷兰(mibei77.com 米贝节点分享) (6)
-  server: 104.21.93.170
-  port: 443
-  type: vless
-  uuid: 48cfe81c-3f0b-457f-b740-fbbfc6f679aa
-  udp: true
-  servername: worker3.jegakey970.workers.dev
-  tls: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.jegakey970.workers.dev
-- name: NL荷兰(mibei77.com 米贝节点分享) (7)
-  server: 188.114.99.137
-  port: 8443
-  type: vless
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  udp: true
-  servername: vp17.1145678.xyz
-  tls: true
-  network: ws
-  ws-opts:
-    path: /class/toolfp=chrome
-    headers:
-      Host: vp17.1145678.xyz
-- name: NL荷兰(mibei77.com 米贝节点分享) (8)
-  server: epam.com
-  port: 443
-  type: vless
-  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
-  udp: true
-  servername: wallweb6.pages.dev
-  tls: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb6.pages.dev
-- name: NL荷兰(mibei77.com 米贝节点分享) (9)
-  server: 104.19.52.70
-  port: 8443
-  type: vless
-  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
-  udp: true
-  servername: edge-fef90023.pages.dev
-  tls: true
-  network: ws
-  ws-opts:
-    path: /fp=firefox
-    headers:
-      Host: edge-fef90023.pages.dev
-- name: NL荷兰(mibei77.com 米贝节点分享) (10)
-  server: 172.67.76.230
-  port: 2083
-  type: vless
-  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
-  udp: true
-  servername: edge-fef90023.pages.dev
-  tls: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: edge-fef90023.pages.dev
-- name: NL荷兰(mibei77.com 米贝节点分享) (11)
-  server: saas.sin.fan
-  port: 443
-  type: vless
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  servername: v1-24z.pages.dev
-  tls: true
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: v1-24z.pages.dev
 - name: DE德国(mibei77.com 米贝节点分享) (8)
   server: 153.56.231.178
   port: 443
@@ -3398,13 +2690,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 泰国(mibei77.com 米贝节点分享)
-  server: hy0.kipfel.dev
-  port: 33000
-  type: hysteria2
-  password: 21a94b87-449a-4542-8537-af5f97599d5b
-  udp: true
-  sni: hy0.kipfel.dev
 - name: RU俄罗斯(mibei77.com 米贝节点分享) (2)
   server: 138.16.185.27
   port: 443
@@ -3504,19 +2789,6 @@ proxies:
   cipher: auto
   udp: true
   servername: xmfhlpy.com
-  tls: true
-- name: DE德国(mibei77.com 米贝节点分享) (14)
-  server: 64.204.147.25
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
   tls: true
 - name: DE德国(mibei77.com 米贝节点分享) (15)
   type: vmess
@@ -3758,20 +3030,6 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: 乌克兰(mibei77.com 米贝节点分享) (2)
-  server: 91.196.163.185
-  port: 443
-  type: vless
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  udp: true
-  servername: uk1.connectsuite.org
-  tls: true
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /cdn-cgi/ws
-    headers:
-      Host: uk1.connectsuite.org
 - name: 以色列(mibei77.com 米贝节点分享) (3)
   type: vmess
   server: 79.176.255.6
@@ -3782,24 +3040,6 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: AU澳大利亚(mibei77.com 米贝节点分享)
-  server: 103.224.84.7
-  port: 443
-  type: vless
-  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-  udp: true
-  servername: 1.proxy2.us.ci.
-  tls: true
-  client-fingerprint: ios
-  alpn:
-  - h3
-  - h2
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: 1.proxy2.us.ci.
 - name: CA加拿大(mibei77.com 米贝节点分享) (13)
   server: 199.19.77.70
   port: 443
@@ -3813,19 +3053,6 @@ proxies:
     public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
     short-id: 495b02e4ce9bacd3
   tls: true
-- name: FR法国(mibei77.com 米贝节点分享) (4)
-  server: 188.114.97.6
-  port: 443
-  type: vless
-  uuid: 4bde8d55-d91c-45e9-9b36-e6448a194527
-  udp: true
-  servername: dfsuporte.garena.com.ex33r.eu.cc
-  tls: true
-  network: ws
-  ws-opts:
-    path: /sg-amz
-    headers:
-      Host: dfsuporte.garena.com.ex33r.eu.cc
 - name: GB英国(mibei77.com 米贝节点分享) (6)
   type: vmess
   server: 82.153.62.98
@@ -3836,18 +3063,18 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: NL荷兰(mibei77.com 米贝节点分享) (13)
-  server: 196.196.148.187
+- name: NL荷兰(mibei77.com 米贝节点分享) (14)
+  server: 104.171.135.229
   port: 443
   type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  uuid: Fluffy_VPN-Oth8rOq3
   udp: true
-  servername: 33999at.de22.hopnode.icu
-  client-fingerprint: random
+  servername: absolute-disaster.org
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
-    short-id: 217d9020b82aa769
+    public-key: mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0
+    short-id: ''
   tls: true
 - name: NL荷兰(mibei77.com 米贝节点分享) (17)
   type: vmess
@@ -3859,71 +3086,6 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: RU俄罗斯(mibei77.com 米贝节点分享) (3)
-  server: 45.15.179.54
-  port: 443
-  type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  tls: true
-- name: US美国(mibei77.com 米贝节点分享) (176)
-  server: nuclear.us.kg
-  port: 443
-  type: vless
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
-  udp: true
-  servername: nuclear.us.kg
-  tls: true
-  network: ws
-  ws-opts:
-    path: /free/1.226.227.169:50001
-    headers:
-      Host: nuclear.us.kg
-- name: US美国(mibei77.com 米贝节点分享) (177)
-  server: 104.18.190.52
-  port: 8443
-  type: vless
-  uuid: 8895be79-9817-4011-b81a-14a35a3d328e
-  udp: true
-  servername: wallweb-boi.pages.dev
-  tls: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb-boi.pages.dev
-- name: US美国(mibei77.com 米贝节点分享) (178)
-  server: 104.18.12.229
-  port: 8443
-  type: vless
-  uuid: 1753c03f-39c4-4bf2-ae83-38e90c847e8e
-  udp: true
-  servername: ydyg0908.mynameiszt.eu.org
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ydyg0908.mynameiszt.eu.org
-- name: US美国(mibei77.com 米贝节点分享) (182)
-  server: 194.147.173.117
-  port: 443
-  type: vless
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  udp: true
-  servername: uk1.connectsuite.org
-  tls: true
-  network: ws
-  ws-opts:
-    path: /cdn-cgi/ws
-    headers:
-      Host: uk1.connectsuite.org
 - name: US美国(mibei77.com 米贝节点分享) (183)
   type: vmess
   server: 185.230.230.17
@@ -3972,22 +3134,19 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   tls: true
-- name: 德国(yudou99.com 玉豆分享)
-  server: 147.90.14.132
-  port: 443
+- name: 美国(yudou99.com 玉豆分享) (6)
+  server: 173.232.182.88
+  port: 52014
   type: vless
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
-  servername: app-base-njw3ky.pages.dev
-  tls: true
+  servername: cloudflare.com
   client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /ws?ip=147.90.14.132:443
-    headers:
-      Host: app-base-njw3ky.pages.dev
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
 - name: 美国(yudou99.com 玉豆分享) (8)
   server: 40.27.216.70
   port: 52014
@@ -4061,6 +3220,19 @@ proxies:
   udp: true
   servername: cloudflare.com
   client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  tls: true
+- name: 加拿大(yudou99.com 玉豆分享) (3)
+  server: 178.93.212.61
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  servername: cloudflare.com
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
