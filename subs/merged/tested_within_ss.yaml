@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2026-12-26 19:54:28 UTC | 240 个节点
+# airport-hub 自动生成 | 2026-12-27 01:09:54 UTC | 299 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -99,6 +99,7 @@ proxy-groups:
   - ❓未知丨yoyapai.com (4)
   - 🇳🇿NZ新西兰丨yoyapai.com
   - 🇮🇹IT意大利丨yoyapai.com (5)
+  - 🇯🇵JP日本丨yoyapai.com (2)
   - US美国(mibei77.com 米贝节点分享) (3)
   - US美国(mibei77.com 米贝节点分享) (4)
   - US美国(mibei77.com 米贝节点分享) (5)
@@ -144,6 +145,7 @@ proxy-groups:
   - ❓未知丨yoyapai.com (4)
   - 🇳🇿NZ新西兰丨yoyapai.com
   - 🇮🇹IT意大利丨yoyapai.com (5)
+  - 🇯🇵JP日本丨yoyapai.com (2)
   - US美国(mibei77.com 米贝节点分享) (3)
   - US美国(mibei77.com 米贝节点分享) (4)
   - US美国(mibei77.com 米贝节点分享) (5)
@@ -263,6 +265,13 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵JP日本丨yoyapai.com (2)
+  type: ss
+  server: 47.91.15.175
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
 - name: US美国(mibei77.com 米贝节点分享) (3)
   type: ss

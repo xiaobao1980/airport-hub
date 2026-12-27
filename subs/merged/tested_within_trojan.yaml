@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2026-12-26 19:54:28 UTC | 240 个节点
+# airport-hub 自动生成 | 2026-12-27 01:09:54 UTC | 299 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -89,7 +89,6 @@ proxy-groups:
   - ♻️ 自动选择
   - 🚑 故障转移
   - DIRECT
-  - 香港_Kowloon_02
   - 日本_Tokyo_01
 - name: ♻️ 自动选择
   type: url-test
@@ -99,7 +98,6 @@ proxy-groups:
   timeout: 3000
   tolerance: 200
   proxies: &id001
-  - 香港_Kowloon_02
   - 日本_Tokyo_01
 - name: 🚑 故障转移
   type: fallback
@@ -124,14 +122,6 @@ proxy-groups:
   - 🚑 故障转移
   - DIRECT
 proxies:
-- name: 香港_Kowloon_02
-  server: 152.175.12.244
-  port: 55619
-  type: trojan
-  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
-  udp: true
-  servername: www.biliimg.com
-  skip-cert-verify: true
 - name: 日本_Tokyo_01
   server: sclass-c2.catcat321.com
   port: 20003
