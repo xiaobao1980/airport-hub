@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2026-12-29 00:25:41 UTC | 325 个节点
+# airport-hub 自动生成 | 2026-12-29 11:58:37 UTC | 254 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -113,27 +113,29 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (85)
   - SG新加坡(mibei77.com 米贝节点分享)
   - SG新加坡(mibei77.com 米贝节点分享) (2)
-  - PL波兰(mibei77.com 米贝节点分享) (2)
+  - PL波兰(mibei77.com 米贝节点分享)
   - MX墨西哥(mibei77.com 米贝节点分享)
   - MX墨西哥(mibei77.com 米贝节点分享) (2)
   - KR韩国(mibei77.com 米贝节点分享) (2)
   - DE德国(mibei77.com 米贝节点分享) (2)
   - CA加拿大(mibei77.com 米贝节点分享) (8)
   - 意大利(mibei77.com 米贝节点分享) (3)
-  - GB英国(mibei77.com 米贝节点分享) (2)
-  - 巴西(mibei77.com 米贝节点分享)
+  - 🇮🇪IE爱尔兰丨yoyapai.com
   - 巴西(mibei77.com 米贝节点分享) (4)
   - 巴西(mibei77.com 米贝节点分享) (5)
   - 巴西(mibei77.com 米贝节点分享) (6)
-  - US美国(mibei77.com 米贝节点分享) (160)
-  - US美国(mibei77.com 米贝节点分享) (161)
-  - US美国(mibei77.com 米贝节点分享) (163)
-  - US美国(mibei77.com 米贝节点分享) (165)
+  - 巴西(mibei77.com 米贝节点分享) (9)
+  - GB英国(mibei77.com 米贝节点分享) (2)
+  - US美国(mibei77.com 米贝节点分享) (150)
+  - US美国(mibei77.com 米贝节点分享) (151)
+  - US美国(mibei77.com 米贝节点分享) (153)
+  - US美国(mibei77.com 米贝节点分享) (155)
+  - 伊朗(mibei77.com 米贝节点分享) (3)
+  - 伊朗(mibei77.com 米贝节点分享) (4)
   - 伊朗(mibei77.com 米贝节点分享) (5)
-  - 伊朗(mibei77.com 米贝节点分享) (6)
-  - 伊朗(mibei77.com 米贝节点分享) (7)
-  - GB英国(mibei77.com 米贝节点分享) (8)
-  - GB英国(mibei77.com 米贝节点分享) (10)
+  - GB英国(mibei77.com 米贝节点分享) (7)
+  - GB英国(mibei77.com 米贝节点分享) (9)
+  - GB英国(mibei77.com 米贝节点分享) (11)
 - name: ♻️ 自动选择
   type: url-test
   url: https://cp.cloudflare.com/generate_204
@@ -166,27 +168,29 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (85)
   - SG新加坡(mibei77.com 米贝节点分享)
   - SG新加坡(mibei77.com 米贝节点分享) (2)
-  - PL波兰(mibei77.com 米贝节点分享) (2)
+  - PL波兰(mibei77.com 米贝节点分享)
   - MX墨西哥(mibei77.com 米贝节点分享)
   - MX墨西哥(mibei77.com 米贝节点分享) (2)
   - KR韩国(mibei77.com 米贝节点分享) (2)
   - DE德国(mibei77.com 米贝节点分享) (2)
   - CA加拿大(mibei77.com 米贝节点分享) (8)
   - 意大利(mibei77.com 米贝节点分享) (3)
-  - GB英国(mibei77.com 米贝节点分享) (2)
-  - 巴西(mibei77.com 米贝节点分享)
+  - 🇮🇪IE爱尔兰丨yoyapai.com
   - 巴西(mibei77.com 米贝节点分享) (4)
   - 巴西(mibei77.com 米贝节点分享) (5)
   - 巴西(mibei77.com 米贝节点分享) (6)
-  - US美国(mibei77.com 米贝节点分享) (160)
-  - US美国(mibei77.com 米贝节点分享) (161)
-  - US美国(mibei77.com 米贝节点分享) (163)
-  - US美国(mibei77.com 米贝节点分享) (165)
+  - 巴西(mibei77.com 米贝节点分享) (9)
+  - GB英国(mibei77.com 米贝节点分享) (2)
+  - US美国(mibei77.com 米贝节点分享) (150)
+  - US美国(mibei77.com 米贝节点分享) (151)
+  - US美国(mibei77.com 米贝节点分享) (153)
+  - US美国(mibei77.com 米贝节点分享) (155)
+  - 伊朗(mibei77.com 米贝节点分享) (3)
+  - 伊朗(mibei77.com 米贝节点分享) (4)
   - 伊朗(mibei77.com 米贝节点分享) (5)
-  - 伊朗(mibei77.com 米贝节点分享) (6)
-  - 伊朗(mibei77.com 米贝节点分享) (7)
-  - GB英国(mibei77.com 米贝节点分享) (8)
-  - GB英国(mibei77.com 米贝节点分享) (10)
+  - GB英国(mibei77.com 米贝节点分享) (7)
+  - GB英国(mibei77.com 米贝节点分享) (9)
+  - GB英国(mibei77.com 米贝节点分享) (11)
 - name: 🚑 故障转移
   type: fallback
   url: https://cp.cloudflare.com/generate_204
@@ -378,7 +382,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: PL波兰(mibei77.com 米贝节点分享) (2)
+- name: PL波兰(mibei77.com 米贝节点分享)
   type: ss
   server: 202.50.253.27
   port: 2999
@@ -427,6 +431,41 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇮🇪IE爱尔兰丨yoyapai.com
+  type: ss
+  server: 34.241.106.94
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: X3BKGcxUgHYKThDsyocjD2kSDROVnl2/RH69/uzLH58=
+  udp: true
+- name: 巴西(mibei77.com 米贝节点分享) (4)
+  type: ss
+  server: 151.244.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 巴西(mibei77.com 米贝节点分享) (5)
+  type: ss
+  server: 151.244.213.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 巴西(mibei77.com 米贝节点分享) (6)
+  type: ss
+  server: 151.244.213.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 巴西(mibei77.com 米贝节点分享) (9)
+  type: ss
+  server: 151.244.213.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: GB英国(mibei77.com 米贝节点分享) (2)
   type: ss
   server: 82.153.62.145
@@ -434,93 +473,72 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 巴西(mibei77.com 米贝节点分享)
-  type: ss
-  server: 151.244.213.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 巴西(mibei77.com 米贝节点分享) (4)
-  type: ss
-  server: 151.244.213.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 巴西(mibei77.com 米贝节点分享) (5)
-  type: ss
-  server: 151.244.213.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 巴西(mibei77.com 米贝节点分享) (6)
-  type: ss
-  server: 151.244.213.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US美国(mibei77.com 米贝节点分享) (160)
+- name: US美国(mibei77.com 米贝节点分享) (150)
   type: ss
   server: 157.254.25.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: US美国(mibei77.com 米贝节点分享) (161)
+- name: US美国(mibei77.com 米贝节点分享) (151)
   type: ss
   server: 64.204.147.216
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: US美国(mibei77.com 米贝节点分享) (163)
+- name: US美国(mibei77.com 米贝节点分享) (153)
   type: ss
   server: 64.204.147.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: US美国(mibei77.com 米贝节点分享) (165)
+- name: US美国(mibei77.com 米贝节点分享) (155)
   type: ss
   server: 157.254.25.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 伊朗(mibei77.com 米贝节点分享) (5)
+- name: 伊朗(mibei77.com 米贝节点分享) (3)
   type: ss
   server: 151.244.213.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 伊朗(mibei77.com 米贝节点分享) (6)
+- name: 伊朗(mibei77.com 米贝节点分享) (4)
   type: ss
   server: 151.244.213.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 伊朗(mibei77.com 米贝节点分享) (7)
+- name: 伊朗(mibei77.com 米贝节点分享) (5)
   type: ss
   server: 151.244.213.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: GB英国(mibei77.com 米贝节点分享) (8)
+- name: GB英国(mibei77.com 米贝节点分享) (7)
   type: ss
   server: 185.116.173.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: GB英国(mibei77.com 米贝节点分享) (10)
+- name: GB英国(mibei77.com 米贝节点分享) (9)
   type: ss
   server: 185.116.173.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: GB英国(mibei77.com 米贝节点分享) (11)
+  type: ss
+  server: 82.153.62.181
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
