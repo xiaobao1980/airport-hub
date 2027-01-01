@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2027-01-01 12:07:07 UTC | 108 个节点
+# airport-hub 自动生成 | 2027-01-01 21:56:27 UTC | 84 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -90,23 +90,16 @@ proxy-groups:
   - 🚑 故障转移
   - DIRECT
   - 🇩🇪DE德国丨yoyapai.com
-  - ❓未知丨yoyapai.com (9)
-  - ❓未知丨yoyapai.com (10)
   - ❓未知丨yoyapai.com (11)
-  - 🇮🇹IT意大利丨yoyapai.com
-  - 🇮🇹IT意大利丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (12)
   - ❓未知丨yoyapai.com (13)
-  - 🇮🇹IT意大利丨yoyapai.com (3)
+  - 🇮🇹IT意大利丨yoyapai.com
+  - 🇮🇹IT意大利丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (14)
+  - ❓未知丨yoyapai.com (15)
+  - 🇮🇹IT意大利丨yoyapai.com (3)
+  - ❓未知丨yoyapai.com (16)
   - 🇯🇵JP日本丨yoyapai.com (2)
-  - 巴西(mibei77.com 米贝节点分享) (4)
-  - 伊朗(mibei77.com 米贝节点分享)
-  - 伊朗(mibei77.com 米贝节点分享) (2)
-  - 伊朗(mibei77.com 米贝节点分享) (3)
-  - 巴西(mibei77.com 米贝节点分享) (6)
-  - 巴西(mibei77.com 米贝节点分享) (7)
-  - 巴西(mibei77.com 米贝节点分享) (8)
 - name: ♻️ 自动选择
   type: url-test
   url: https://cp.cloudflare.com/generate_204
@@ -116,23 +109,16 @@ proxy-groups:
   tolerance: 200
   proxies: &id001
   - 🇩🇪DE德国丨yoyapai.com
-  - ❓未知丨yoyapai.com (9)
-  - ❓未知丨yoyapai.com (10)
   - ❓未知丨yoyapai.com (11)
-  - 🇮🇹IT意大利丨yoyapai.com
-  - 🇮🇹IT意大利丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (12)
   - ❓未知丨yoyapai.com (13)
-  - 🇮🇹IT意大利丨yoyapai.com (3)
+  - 🇮🇹IT意大利丨yoyapai.com
+  - 🇮🇹IT意大利丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (14)
+  - ❓未知丨yoyapai.com (15)
+  - 🇮🇹IT意大利丨yoyapai.com (3)
+  - ❓未知丨yoyapai.com (16)
   - 🇯🇵JP日本丨yoyapai.com (2)
-  - 巴西(mibei77.com 米贝节点分享) (4)
-  - 伊朗(mibei77.com 米贝节点分享)
-  - 伊朗(mibei77.com 米贝节点分享) (2)
-  - 伊朗(mibei77.com 米贝节点分享) (3)
-  - 巴西(mibei77.com 米贝节点分享) (6)
-  - 巴西(mibei77.com 米贝节点分享) (7)
-  - 巴西(mibei77.com 米贝节点分享) (8)
 - name: 🚑 故障转移
   type: fallback
   url: https://cp.cloudflare.com/generate_204
@@ -163,21 +149,21 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ❓未知丨yoyapai.com (9)
+- name: ❓未知丨yoyapai.com (11)
   type: ss
   server: 202.50.253.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ❓未知丨yoyapai.com (10)
+- name: ❓未知丨yoyapai.com (12)
   type: ss
   server: 202.50.253.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ❓未知丨yoyapai.com (11)
+- name: ❓未知丨yoyapai.com (13)
   type: ss
   server: 202.50.253.36
   port: 19999
@@ -198,14 +184,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ❓未知丨yoyapai.com (12)
+- name: ❓未知丨yoyapai.com (14)
   type: ss
   server: 202.50.253.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ❓未知丨yoyapai.com (13)
+- name: ❓未知丨yoyapai.com (15)
   type: ss
   server: 202.50.253.63
   port: 19999
@@ -219,7 +205,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ❓未知丨yoyapai.com (14)
+- name: ❓未知丨yoyapai.com (16)
   type: ss
   server: 202.50.253.99
   port: 19999
@@ -232,53 +218,4 @@ proxies:
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-  udp: true
-- name: 巴西(mibei77.com 米贝节点分享) (4)
-  type: ss
-  server: 151.244.213.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 伊朗(mibei77.com 米贝节点分享)
-  type: ss
-  server: 151.244.213.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 伊朗(mibei77.com 米贝节点分享) (2)
-  type: ss
-  server: 151.244.213.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 伊朗(mibei77.com 米贝节点分享) (3)
-  type: ss
-  server: 151.244.213.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 巴西(mibei77.com 米贝节点分享) (6)
-  type: ss
-  server: 151.244.213.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 巴西(mibei77.com 米贝节点分享) (7)
-  type: ss
-  server: 151.244.213.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 巴西(mibei77.com 米贝节点分享) (8)
-  type: ss
-  server: 151.244.213.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true

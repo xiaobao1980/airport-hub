@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2027-01-01 12:07:07 UTC | 108 个节点
+# airport-hub 自动生成 | 2027-01-01 21:56:27 UTC | 84 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -98,12 +98,12 @@ proxy-groups:
   - 🇮🇹IT意大利 (2)
   - 🇮🇹IT意大利 (3)
   - 🇳🇬NG尼日利亚
-  - 🇩🇪DE德国
-  - 德国_黑森州_01
-  - 意大利_Lombardy_03
-  - 英国 V2CROSS.COM
+  - 🇩🇪DE德国 (2)
+  - 意大利_Lombardy_01
+  - 意大利_Lombardy_02
+  - 意大利_Lombardy_05
   - 新加坡(yudou99.com 玉豆分享)
-  - 美国(yudou99.com 玉豆分享) (27)
+  - 美国(yudou99.com 玉豆分享) (29)
 - name: ♻️ 自动选择
   type: url-test
   url: https://cp.cloudflare.com/generate_204
@@ -121,12 +121,12 @@ proxy-groups:
   - 🇮🇹IT意大利 (2)
   - 🇮🇹IT意大利 (3)
   - 🇳🇬NG尼日利亚
-  - 🇩🇪DE德国
-  - 德国_黑森州_01
-  - 意大利_Lombardy_03
-  - 英国 V2CROSS.COM
+  - 🇩🇪DE德国 (2)
+  - 意大利_Lombardy_01
+  - 意大利_Lombardy_02
+  - 意大利_Lombardy_05
   - 新加坡(yudou99.com 玉豆分享)
-  - 美国(yudou99.com 玉豆分享) (27)
+  - 美国(yudou99.com 玉豆分享) (29)
 - name: 🚑 故障转移
   type: fallback
   url: https://cp.cloudflare.com/generate_204
@@ -240,7 +240,7 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: 🇩🇪DE德国
+- name: 🇩🇪DE德国 (2)
   type: vmess
   server: 151.242.31.125
   port: 1270
@@ -250,30 +250,30 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: 德国_黑森州_01
+- name: 意大利_Lombardy_01
   type: vmess
-  server: 64.204.147.62
-  port: 1270
+  server: 202.50.253.87
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: 意大利_Lombardy_03
+- name: 意大利_Lombardy_02
   type: vmess
-  server: 185.164.175.44
-  port: 1270
+  server: 202.50.253.60
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: 英国 V2CROSS.COM
+- name: 意大利_Lombardy_05
   type: vmess
-  server: 82.153.62.171
-  port: 1270
+  server: 185.164.175.33
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -290,7 +290,7 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   tls: true
-- name: 美国(yudou99.com 玉豆分享) (27)
+- name: 美国(yudou99.com 玉豆分享) (29)
   type: vmess
   server: 76.9.109.78
   port: 11371
