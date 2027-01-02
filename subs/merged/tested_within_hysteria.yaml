@@ -1,4 +1,4 @@
-# airport-hub 自动生成 | 2027-01-01 21:56:27 UTC | 84 个节点
+# airport-hub 自动生成 | 2027-01-02 02:26:29 UTC | 101 个节点
 mixed-port: 7890
 ipv6: true
 allow-lan: true
@@ -105,8 +105,6 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (15)
   - 🇺🇸_US_美国_IPV4 (17)
   - 🇺🇸_US_美国_IPV4 (18)
-  - 🇺🇸_US_美国_IPV4 (19)
-  - 🇺🇸_US_美国_IPV4 (20)
 - name: ♻️ 自动选择
   type: url-test
   url: https://cp.cloudflare.com/generate_204
@@ -131,8 +129,6 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (15)
   - 🇺🇸_US_美国_IPV4 (17)
   - 🇺🇸_US_美国_IPV4 (18)
-  - 🇺🇸_US_美国_IPV4 (19)
-  - 🇺🇸_US_美国_IPV4 (20)
 - name: 🚑 故障转移
   type: fallback
   url: https://cp.cloudflare.com/generate_204
@@ -339,30 +335,6 @@ proxies:
 - name: 🇺🇸_US_美国_IPV4 (18)
   server: 137.175.82.41
   port: 20022
-  type: hysteria
-  up: '11'
-  down: '55'
-  udp: true
-  auth-str: dongtaiwang.com
-  skip-cert-verify: true
-  sni: bing.com
-  alpn:
-  - h3
-- name: 🇺🇸_US_美国_IPV4 (19)
-  server: 38.6.222.132
-  port: 11008
-  type: hysteria
-  up: '11'
-  down: '55'
-  udp: true
-  auth-str: dongtaiwang.com
-  skip-cert-verify: true
-  sni: bing.com
-  alpn:
-  - h3
-- name: 🇺🇸_US_美国_IPV4 (20)
-  server: 38.6.222.131
-  port: 11008
   type: hysteria
   up: '11'
   down: '55'
